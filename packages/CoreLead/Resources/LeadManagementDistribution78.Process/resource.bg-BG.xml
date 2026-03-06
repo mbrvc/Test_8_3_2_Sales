@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddReminder.Caption" Value="Добави напомняне за собственика" />
+			<Item Name="BaseElements.AddReminder.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.AddReminder.Parameters.EntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.AddReminder.Parameters.FilterEntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordAddMode.Caption" Value="Режим на добавяне на запис" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordDefValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordId.Caption" Value="Създаден идентификатор на запис" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Предаване към отдел Продажби" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Не се интересува" />
+			<Item Name="BaseElements.ConditionalFlowCreateReminder.Caption" Value="Ново напомняне" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="Не" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Условен поток 1" />
+			<Item Name="BaseElements.DistributionLeadPage.Caption" Value="Страница за дистрибуция" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.ClientUnitSchemaUId.Caption" Value="Модул" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntityId.Caption" Value="Обект" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntitySchemaUId.Caption" Value="Обектна схема" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntryPointId.Caption" Value="Входна точка" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.InformationOnStep.Caption" Value="Информация за стъпка" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.IsRunning.Caption" Value="В процес на изпълнение" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.LeadId.Caption" Value="Нужда" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.LeadOwnerId.Caption" Value="Собственик на нужда" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Module.Caption" Value="Картов модул" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.OpportunityDepartment.Caption" Value="Отдел Продажби" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.OwnerId.Caption" Value="Собственик" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.PressedButtonCode.Caption" Value="Код на бутона, който потребителят е кликнал" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.Caption" Value="Препоръка" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.DisplayValue" Value="Дистрибутирай нужда и определи стратегия за обгрижване на нужда" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.Value" Value="Дистрибутирай нужда и определи стратегия за подхранване на нужда" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.RemindToOwner.Caption" Value="Напомни на собственика" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Result.Caption" Value="Резултат от дистрибуцията" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.ShowExecutionPage.Caption" Value="Покажи автоматично страницата за изпълнение" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Template.Caption" Value="Шаблон" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Title.Caption" Value="Заглавие" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Title.Value" Value="Страница за дистрибуция" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Url.Caption" Value="Url" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.UseCardProcessModule.Caption" Value="Използвай стандартен генератор на страници" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="Посочена ли е нуждата?" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Променен етап на нуждата" />
+			<Item Name="BaseElements.LinkLeadToProcess.Caption" Value="Свържи процеса с нужда" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntityId.Caption" Value="Обект" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntitySchemaId.Caption" Value="Обектна схема" />
+			<Item Name="BaseElements.ReadLeadContact.Caption" Value="Прочети нуждата на контакт" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.CanReadUncommitedData.Caption" Value="Прочети некачените данни" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Прочети нуждата" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Прочети некачените данни" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.ReadLeadType.Caption" Value="Прочети клиентска нужда" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.CanReadUncommitedData.Caption" Value="Прочети некачените данни" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.SaveLeadByDefault.Caption" Value="Промени данните по подразбиране" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.EntitySchemaUId.Caption" Value="Обект" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.IsMatchConditions.Caption" Value="Ако обектът отговаря на следните условия" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.RecordColumnValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.SaveLeadHandoff.Caption" Value="Задай етап &quot;Предаване към отдел Продажби&quot;" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.EntitySchemaUId.Caption" Value="Обект" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.IsMatchConditions.Caption" Value="Ако обектът отговаря на следните условия" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.RecordColumnValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Caption" Value="Задай етап и &quot;Не се интересувам&quot; зрялост на нуждата" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.EntitySchemaUId.Caption" Value="Обект" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.IsMatchConditions.Caption" Value="Ако обектът отговаря на следните условия" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.RecordColumnValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.SequenceFlow10.Caption" Value="Дистрибутирай по-късно" />
+			<Item Name="BaseElements.TerminateHandoff.Caption" Value="Предаване към отдел Продажби" />
+			<Item Name="BaseElements.TerminateLeadIsNotSet.Caption" Value="Нуждата не е посочена" />
+			<Item Name="Caption" Value="Дистрибуция на нужда 7.8.0" />
+			<Item Name="LaneSets.LeadDistributionProcess.Caption" Value="Процес на дистрибуция на нужда 7.8.0" />
+			<Item Name="LaneSets.LeadDistributionProcess.Lanes.LeadDistribution.Caption" Value="Дистрибуция на нужда 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.CreateReminder.Caption" Value="Създай напомняне за собственика" />
+			<Item Name="Parameters.CreateReminder.DisplayValue" Value="[#Distribution page.Remind owner#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Нужда" />
+			<Item Name="Parameters.NotificationTemplate.Caption" Value="Шаблон за напомняне" />
+			<Item Name="Parameters.NotificationTemplate.DisplayValue" Value="Нуждата от {0} от контакта {1} бе пристъпена към предаване" />
+			<Item Name="Parameters.NotificationTemplate.Value" Value="Нуждата от {0} от контакта {1} бе пристъпена към предаване" />
+			<Item Name="Parameters.ResponsibleId.Caption" Value="Собственик на нужда" />
+			<Item Name="Parameters.ResponsibleId.DisplayValue" Value="[#Distribution page.Lead owner#]" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="невярно" />
+		</Items>
+	</Group>
+</Resources>

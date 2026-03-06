@@ -1,0 +1,28 @@
+﻿{
+  "Descriptor": {
+    "UId": "485ebea3-a283-485b-8e75-c425855b9c61",
+    "Name": "PRMPortal_SysPortal",
+    "ModifiedOnUtc": "\/Date(1482504674000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "ebe236ab-e6c0-4155-981e-59a2c6800c8c",
+      "Name": "SysPortal"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "3ed83510-e90b-4113-8b62-ad7ddb9e8b85",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

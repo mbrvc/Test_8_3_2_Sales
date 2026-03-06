@@ -1,0 +1,334 @@
+= MetaData.Schema.UId "3fd4e44d-f373-4dea-8263-6bcfb3f64d26"
+= MetaData.Schema.A2 "PRMTransaction"
+= MetaData.Schema.A5 "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e"
+= MetaData.Schema.B6 "62e2670f-4c32-43aa-bc37-36955a5d8127"
+= MetaData.Schema.EG1.UId "9552baed-3ff9-4e81-bb39-5af02d90244e"
+= MetaData.Schema.EG1.A2 "PRMTransactionEventsProcess"
+= MetaData.Schema.EG1.A5 "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e"
++ MetaData.Schema.EG1.B1 {
+  "UId": "7771f5f4-8170-40b2-a8b4-2b07afdbab36",
+  "A2": "UpdateFundAmount",
+  "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "C1": "void",
+  "C4": "Guid fundId = Entity.GetTypedColumnValue<Guid>(\"FundId\");\nEntitySchema fundSchema = UserConnection.EntitySchemaManager.GetInstanceByName(\"Fund\");\nEntity fundEntity = fundSchema.CreateEntity(UserConnection);\nfundEntity.UseAdminRights = false;\nif (!fundEntity.FetchFromDB(fundId)) {\n\treturn;\n}\ndouble fundAmount = fundEntity.GetTypedColumnValue<double>(\"Amount\");\nfundEntity.SetColumnValue(\"Amount\", fundAmount + transactionAmount);\nfundEntity.Save();",
+  "C6": [],
+  "C7": [
+    {
+      "UId": "533bf81f-6a63-48dd-be3e-37d8a421dccd",
+      "A2": "transactionAmount",
+      "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+      "AA2": "double"
+    }
+  ]
+}
++ MetaData.Schema.EG1.B1 {
+  "UId": "9d96d60b-7197-4893-a368-b3739355ccdc",
+  "A2": "OnTransactionInserting",
+  "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "C1": "void",
+  "C4": "Guid typeId = Entity.GetTypedColumnValue<Guid>(\"TransactionTypeId\");\ndouble transactionAmount = Entity.GetTypedColumnValue<double>(\"Amount\");\nif (typeId == null) {\n\treturn;\n}\nif (Guid.Equals(PRMBaseConstants.CreditTransactionType, typeId)) {\n\ttransactionAmount = Math.Abs(transactionAmount);\n}\nif (Guid.Equals(PRMBaseConstants.DebitTransactionType, typeId)) {\n\ttransactionAmount = -1 * Math.Abs(transactionAmount);\n}\nEntity.SetColumnValue(\"Amount\", transactionAmount);\nUpdateFundAmount(transactionAmount);",
+  "C6": [],
+  "C7": []
+}
++ MetaData.Schema.EG1.B1 {
+  "UId": "4bce6f6d-b279-4262-a1f8-1d32411483b8",
+  "A2": "OnTransactionDeleting",
+  "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "C1": "void",
+  "C4": "Guid typeId = Entity.GetTypedColumnValue<Guid>(\"TransactionTypeId\");\ndouble transactionAmount = Entity.GetTypedColumnValue<double>(\"Amount\");\nif (typeId == null) {\n\treturn;\n}\nif (Guid.Equals(PRMBaseConstants.CreditTransactionType, typeId)) {\n\ttransactionAmount = -1 * Math.Abs(transactionAmount);\n}\nif (Guid.Equals(PRMBaseConstants.DebitTransactionType, typeId)) {\n\ttransactionAmount = Math.Abs(transactionAmount);\n}\nUpdateFundAmount(transactionAmount);",
+  "C6": [],
+  "C7": []
+}
+~ MetaData.Schema.EG1.B1 ["c0d8bba4-dffd-407d-80c4-96eab1dee3b7","17949479-4e70-4e31-a9f7-fa66642f5d70","78f61ec9-4082-4591-8a60-4d04f119d4d0","b7ab00fa-78f2-45c8-bfbd-45c87419f931","01ff42c7-a838-4ed1-bace-6944b39c75f5","fe742d1c-4346-4cc5-894e-217df991856c","214cb6df-1a0d-41cb-9c18-868aae8d679c","238d7cd6-4f2b-4326-8116-cce53b7df4b5","742e6cb7-e7ee-49aa-9b39-4bada7c5eb7c","6c21eae7-c982-48db-9278-fdc86adbddc8","7771f5f4-8170-40b2-a8b4-2b07afdbab36","9d96d60b-7197-4893-a368-b3739355ccdc","4bce6f6d-b279-4262-a1f8-1d32411483b8","b74defb2-0455-4137-8ae8-3cfe18ee79dc"]
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
++ MetaData.Schema.EG1.BK3 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaLaneSet",
+  "UId": "169c6f5d-4f12-4f4e-bb3a-6fdd40c711cf",
+  "A2": "LaneSet1",
+  "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "BL3": "0;5",
+  "BL6": "LaneSet",
+  "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+  "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+  "BM1": 0,
+  "BM3": "0;400",
+  "BM4": [
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+      "UId": "77ca8132-d513-4801-8a3c-b06564d4a857",
+      "A2": "Lane1",
+      "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+      "IL2": "169c6f5d-4f12-4f4e-bb3a-6fdd40c711cf",
+      "BL6": "Lane",
+      "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+      "CD1": [],
+      "CD2": [],
+      "CD4": "169c6f5d-4f12-4f4e-bb3a-6fdd40c711cf",
+      "CD6": "700;400",
+      "CD7": []
+    }
+  ]
+}
+~ MetaData.Schema.EG1.BK3 ["619c2403-5046-4076-b4ec-5421200d9785","169c6f5d-4f12-4f4e-bb3a-6fdd40c711cf"]
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+  "UId": "716b39c0-c5c1-4fe0-a532-6b7a1b404ad7",
+  "A2": "PRMTransactionInsertingEventSubProcess",
+  "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "IL2": "77ca8132-d513-4801-8a3c-b06564d4a857",
+  "BL3": "74;80",
+  "BL6": "EventSubProcess",
+  "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+  "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+  "BL9": "EntitySchemaManager",
+  "BN1": true,
+  "BN2": "305;300",
+  "BP2": [],
+  "CK1": true,
+  "CK2": [
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+      "UId": "648688a0-bb91-4abe-97d8-273af32e5130",
+      "A2": "PRMTransactionInsertingScriptTask",
+      "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+      "IL2": "716b39c0-c5c1-4fe0-a532-6b7a1b404ad7",
+      "BL3": "162;122",
+      "BL6": "Task",
+      "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+      "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+      "BL9": "EntitySchemaManager",
+      "BP2": [],
+      "CL2": "FFFFFFFF",
+      "CH1": "if (UserConnection.GetIsFeatureEnabled(\"SyncOppWithFund\")) {\n\tOnTransactionInserting();\n}\nreturn true;"
+    },
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+      "UId": "cc8805a5-d83a-48b0-806e-f14c52b8202c",
+      "A2": "PRMTransactionInsertingStartMessage",
+      "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+      "IL2": "716b39c0-c5c1-4fe0-a532-6b7a1b404ad7",
+      "BL3": "65;136",
+      "BL6": "Event",
+      "BL7": "02340c80-8e75-4f7a-917b-04125bc07192",
+      "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+      "BL9": "EntitySchemaManager",
+      "FC1": [],
+      "ED1": false,
+      "CJ1": "PRMTransactionInserting"
+    }
+  ],
+  "CK3": []
+}
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+  "UId": "a7837f4b-403e-4655-8457-3b0cef567271",
+  "A2": "PRMTransactionDeletingEventSubProcess",
+  "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "IL2": "77ca8132-d513-4801-8a3c-b06564d4a857",
+  "BL3": "76;400",
+  "BL6": "EventSubProcess",
+  "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+  "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+  "BL9": "EntitySchemaManager",
+  "BN1": true,
+  "BN2": "300;300",
+  "BP2": [],
+  "CK1": true,
+  "CK2": [
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+      "UId": "b10c2a6e-bf03-47ba-baef-582ce20271db",
+      "A2": "PRMTransactionDeletingStartMessage",
+      "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+      "IL2": "a7837f4b-403e-4655-8457-3b0cef567271",
+      "BL3": "49;122",
+      "BL6": "Event",
+      "BL7": "02340c80-8e75-4f7a-917b-04125bc07192",
+      "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+      "BL9": "EntitySchemaManager",
+      "FC1": [],
+      "ED1": false,
+      "CJ1": "PRMTransactionDeleting"
+    },
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+      "UId": "59ce3af1-8c73-4cdd-b777-299fae5fc397",
+      "A2": "PRMTransactionDeletingScriptTask",
+      "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+      "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+      "IL2": "a7837f4b-403e-4655-8457-3b0cef567271",
+      "BL3": "160;108",
+      "BL6": "Task",
+      "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+      "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+      "BL9": "EntitySchemaManager",
+      "BP2": [],
+      "CL2": "FFFFFFFF",
+      "CH1": "if (UserConnection.GetIsFeatureEnabled(\"SyncOppWithFund\")) {\n\tOnTransactionDeleting();\n}\nreturn true;"
+    }
+  ],
+  "CK3": []
+}
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+  "UId": "87d90e39-64d6-4a58-88f5-548fd363fade",
+  "A2": "SequenceFlow1",
+  "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "BL6": "SequenceFlow",
+  "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+  "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+  "BL9": "EntitySchemaManager",
+  "CI1": "cc8805a5-d83a-48b0-806e-f14c52b8202c",
+  "CI2": "648688a0-bb91-4abe-97d8-273af32e5130",
+  "CI3": "null",
+  "CI5": "FF939598",
+  "CI6": 1,
+  "CI7": "1;0",
+  "CI8": "-1;0"
+}
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+  "UId": "3944ae4f-138a-4d93-b679-6e17ed14d5fa",
+  "A2": "SequenceFlow2",
+  "A3": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A4": "9552baed-3ff9-4e81-bb39-5af02d90244e",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "BL6": "SequenceFlow",
+  "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+  "BL8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+  "BL9": "EntitySchemaManager",
+  "CI1": "b10c2a6e-bf03-47ba-baef-582ce20271db",
+  "CI2": "59ce3af1-8c73-4cdd-b777-299fae5fc397",
+  "CI3": "null",
+  "CI5": "FF939598",
+  "CI6": 1,
+  "CI7": "1;0",
+  "CI8": "-1;0"
+}
+~ MetaData.Schema.EG1.BK4 ["08594d74-60b0-45ce-bf17-bac1a8b127f7","90027ac8-c9c3-4d21-a4f9-da1cde752cd1","5f3bfbbe-1820-44ca-92f1-6f993169b2dd","dbf48103-dcf6-4f53-a052-d727a95ea0b4","716b39c0-c5c1-4fe0-a532-6b7a1b404ad7","a7837f4b-403e-4655-8457-3b0cef567271","f0646c74-f291-474f-9a10-143ee868f1c9","8140d7e7-fb91-4999-8347-543345440efb","db2f2393-5d29-47cf-a756-8e26392d342f","60ca0a5b-c2b5-4ee3-acd8-f25e9e91ec44","7feb971a-3b75-486d-bb0b-92352f82a420","2f317c63-b9de-4594-befc-1e8413c1ddfe","87d90e39-64d6-4a58-88f5-548fd363fade","3944ae4f-138a-4d93-b679-6e17ed14d5fa","8a5a0739-a2a3-4581-9476-2909c2e98c39","a53d2c03-849b-47b6-9032-066c63d26056","76ca325d-c9c6-4992-b7d6-11b890506ae3"]
++ MetaData.Schema.D15 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D2 {
+  "UId": "5f2fbe25-b461-458b-90cc-f306506a7b24",
+  "A2": "Amount",
+  "A3": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A4": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6",
+  "E2": 1
+}
++ MetaData.Schema.D2 {
+  "UId": "64288f0c-505b-466c-98d2-ab5cadbd6f0c",
+  "A2": "Date",
+  "A3": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A4": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "S2": "d21e9ef4-c064-4012-b286-fa1a8171da44",
+  "E12": {
+    "FB1": 3,
+    "FB2": "d7c295d3-3146-4ee1-ac49-3a7bd0edc45d"
+  }
+}
++ MetaData.Schema.D2 {
+  "UId": "4243678b-b970-429d-94d2-70f7b5888882",
+  "A2": "RecordId",
+  "A3": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A4": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "S2": "23018567-a13c-4320-8687-fd6f9e3699bd"
+}
++ MetaData.Schema.D2 {
+  "UId": "d21c3641-3022-44c4-9a79-34df75905602",
+  "A2": "EntityId",
+  "A3": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A4": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "S2": "23018567-a13c-4320-8687-fd6f9e3699bd"
+}
++ MetaData.Schema.D2 {
+  "UId": "1a4672d4-ea8a-4ecc-9d96-afe7fcf6dd42",
+  "A2": "Description",
+  "A3": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A4": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "S2": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+}
++ MetaData.Schema.D2 {
+  "UId": "f5c3767a-15e0-4e59-8252-165a7f19d80e",
+  "A2": "Fund",
+  "A3": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A4": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A5": "e3f6af0f-4ac0-46d1-b2e6-e18d10bd5c8e",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "9a734110-378e-4108-9383-726930984f2e",
+  "E2": 1,
+  "E6": true,
+  "E17": "FundId",
+  "E18": "FundName"
+}
++ MetaData.Schema.D2 {
+  "UId": "50b2e5f6-9b51-4954-9f99-3571ebbed2c1",
+  "A2": "Partnership",
+  "A3": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A4": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A5": "1b540174-2dfe-4dee-ae21-9985404549f1",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "f247949a-7c07-4fc7-9a6a-31940b457e5d",
+  "E2": 1,
+  "E6": true,
+  "E17": "PartnershipId",
+  "E18": "PartnershipName"
+}
++ MetaData.Schema.D2 {
+  "UId": "101f0411-c552-42d7-aada-843a28e74f5a",
+  "A2": "TransactionType",
+  "A3": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A4": "3fd4e44d-f373-4dea-8263-6bcfb3f64d26",
+  "A5": "f43a6760-9275-4070-90a5-eacccad59d8c",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "49361e32-f6a5-4eb0-b0b2-7e13b1e2ed30",
+  "E2": 1,
+  "E6": true,
+  "E17": "TransactionTypeId",
+  "E18": "TransactionTypeName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","5f2fbe25-b461-458b-90cc-f306506a7b24","64288f0c-505b-466c-98d2-ab5cadbd6f0c","4243678b-b970-429d-94d2-70f7b5888882","d21c3641-3022-44c4-9a79-34df75905602","1a4672d4-ea8a-4ecc-9d96-afe7fcf6dd42","f5c3767a-15e0-4e59-8252-165a7f19d80e","50b2e5f6-9b51-4954-9f99-3571ebbed2c1","101f0411-c552-42d7-aada-843a28e74f5a"]
+= MetaData.Schema.D20.A2 "PRMTransactionEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

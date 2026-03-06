@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AttachLeadToProcessScriptTask.Caption" Value="Привязать Лид к процессу" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Caption" Value="Ожидать продажу" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Parameters.LeadId.Caption" Value="Лид" />
+			<Item Name="BaseElements.ConditionalFlowAwaitingSales.Caption" Value="Ожидание продажи" />
+			<Item Name="BaseElements.ConditionalFlowDistribution.Caption" Value="Распределение" />
+			<Item Name="BaseElements.ConditionalFlowHandoff.Caption" Value="Перевод в продажу" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Отвязать Лид от процесса" />
+			<Item Name="BaseElements.DistributionSubProcess.Caption" Value="Распределить" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.CreateReminder.Caption" Value="Создавать напоминание ответственному" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.LeadId.Caption" Value="Лид" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.NotificationTemplate.Caption" Value="Шаблон напоминания" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ResponsibleId.Caption" Value="Ответственный по лиду" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="BaseElements.ExclusiveGatewayStage.Caption" Value="Какая стадия лида?" />
+			<Item Name="BaseElements.HandoffSubProcess.Caption" Value="Перевести в продажу" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.FeedMessage.Caption" Value="Заголовок сообщения в Ленте" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.LeadId.Caption" Value="Лид" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.OpenTaskPage.Caption" Value="Открыть страницу" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.UsePreconfiguredPage.Caption" Value="Use preconfigured page" />
+			<Item Name="BaseElements.QualificationSubProcess.Caption" Value="Квалифицировать" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.AccountId.Caption" Value="Квалифицирован как контрагент" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.ContactId.Caption" Value="Квалифицирован как контакт" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.CreateAccountOnQualification.Caption" Value="Создать нового контрагента при квалификации Лида" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadId.Caption" Value="Лид" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwner.Caption" Value="LeadOwner" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadQualificationPassed.Caption" Value="LeadQualificationPassed" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Читать данные лида" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Имя колонки для агрегирующей функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Выполнять &quot;грязное чтение&quot;" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Учитывать время в фильтре" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Источник данных фильтров" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Перечень колонок для чтения" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Тип агрегирующей функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Не читать отображаемые значения колонок Справочников" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Количество записей для чтения" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Порядок сортировки колонок" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Читать первые" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Коллекция записей" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Количество записей" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Первый элемент результирующей коллекции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Результирующая коллекция" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Количество прочитанных записей" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Тип результата" />
+			<Item Name="Caption" Value="Управление лидом 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Caption" Value="Процесс управления лидом 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Lanes.LeadManagementLane.Caption" Value="Управление лидом 7.8.0" />
+			<Item Name="NotificationCaption.Caption" Value="Управление лидом 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Лид" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="false" />
+		</Items>
+	</Group>
+</Resources>

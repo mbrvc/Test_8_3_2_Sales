@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pl-PL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAccountScriptTask.Caption" Value="Utwórz lub zaktualizuj kontrahenta zgodnie z wynikiem kwalifikacji" />
+			<Item Name="BaseElements.ChangeContactAccount.Caption" Value="Połącz kontakt z kontrahentem" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.DataSourceFilters.Caption" Value="Filtry źródła danych" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.EntitySchemaUId.Caption" Value="Obiekt" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.IsMatchConditions.Caption" Value="Jeśli obiekt spełnia następujące warunki" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.RecordColumnValues.Caption" Value="Ustaw wartości kolumn" />
+			<Item Name="BaseElements.ChangeContactScriptTask.Caption" Value="Utwórz lub zaktualizuj kontakt zgodnie z wynikami kwalifikacji" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Caption" Value="Kwalifikacja pozytywna - prawda" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.DataSourceFilters.Caption" Value="Filtry źródła danych" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.EntitySchemaUId.Caption" Value="Obiekt" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.IsMatchConditions.Caption" Value="Jeśli obiekt spełnia następujące warunki" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.RecordColumnValues.Caption" Value="Ustaw wartości kolumn" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Caption" Value="Etap prowadzenia - przekazanie do sprzedaży" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.DataSourceFilters.Caption" Value="Filtry źródła danych" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.EntitySchemaUId.Caption" Value="Obiekt" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.IsMatchConditions.Caption" Value="Jeśli obiekt spełnia następujące warunki" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.RecordColumnValues.Caption" Value="Ustaw wartości kolumn" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Tak" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="Nie" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Tak" />
+			<Item Name="BaseElements.ExclusiveGatewayAccountConnection.Caption" Value="Połączyć kontakt z kontrahentem?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="Czy lead został określony?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsQualificationPassed.Caption" Value="Czy kwalifikacja została zaliczona?" />
+			<Item Name="BaseElements.ExclusiveGatewayQualifiedAccount.Caption" Value="Kontahent istnieje?" />
+			<Item Name="BaseElements.LinkAccountToLead.Caption" Value="Połącz konto z leadem" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.DataSourceFilters.Caption" Value="Filtry źródła danych" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.EntitySchemaUId.Caption" Value="Obiekt" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.IsMatchConditions.Caption" Value="Jeśli obiekt spełnia następujące warunki" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.RecordColumnValues.Caption" Value="Ustaw wartości kolumn" />
+			<Item Name="BaseElements.LinkContactToLead.Caption" Value="Połącz kontakt z leadem" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.DataSourceFilters.Caption" Value="Filtry źródła danych" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.EntitySchemaUId.Caption" Value="Obiekt" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.IsMatchConditions.Caption" Value="Jeśli obiekt spełnia następujące warunki" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.RecordColumnValues.Caption" Value="Ustaw wartości kolumn" />
+			<Item Name="BaseElements.QualifiedAccountExistsSequenceFlow.Caption" Value="Tak" />
+			<Item Name="BaseElements.QualifiedContactExistsSequenceFlow.Caption" Value="Kontakt istnieje" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Odczyt danych leada" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Nazwa kolumny funkcji agregującej" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Przeczytaj niezatwierdzone dane" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Uwzględnij czas w filtrze" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Źródło danych filtrów" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Kolumny do odczytu" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Typ funkcji agregującej" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Nie czytaj wyświetlanych wartości kolumn wyszukiwania" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Liczba rekordów do odczytania" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Kolejność kolumn" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Najpierw odczyt" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Zbiór rekordów" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Liczba rekordów" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Wynik funkcji" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Pierwsza pozycja wynikowego zestawu" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Powstała kolekcja" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Wynik funkcji" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Wynik funkcji" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Liczba odczytanych rekordów" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Typ wyniku" />
+			<Item Name="BaseElements.ReadSystemSettings.Caption" Value="Odczyt ustawień systemowych" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.AggregationColumnName.Caption" Value="Nazwa kolumny funkcji agregującej" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.CanReadUncommitedData.Caption" Value="Przeczytaj niezatwierdzone dane" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ConsiderTimeInFilter.Caption" Value="Uwzględnij czas w filtrze" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.DataSourceFilters.Caption" Value="Źródło danych filtrów" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.EntityColumnMetaPathes.Caption" Value="Kolumny do odczytu" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.FunctionType.Caption" Value="Typ funkcji agregującej" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.IgnoreDisplayValues.Caption" Value="Nie czytaj wyświetlanych wartości kolumn wyszukiwania" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.NumberOfRecords.Caption" Value="Liczba rekordów do odczytania" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.OrderInfo.Caption" Value="Kolejność kolumn" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ReadSomeTopRecords.Caption" Value="Najpierw odczyt" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultCompositeObjectList.Caption" Value="Zbiór rekordów" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultCount.Caption" Value="Liczba rekordów" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultDateTimeFunction.Caption" Value="Wynik funkcji" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultEntity.Caption" Value="Pierwsza pozycja wynikowego zestawu" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultEntityCollection.Caption" Value="Powstała kolekcja" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultFloatFunction.Caption" Value="Wynik funkcji" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultIntegerFunction.Caption" Value="Wynik funkcji" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultRowsCount.Caption" Value="Liczba odczytanych rekordów" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultType.Caption" Value="Typ wyniku" />
+			<Item Name="BaseElements.TerminateQualified.Caption" Value="Zakwalifikowane leady" />
+			<Item Name="Caption" Value="Kwalifikacja potencjalnego klienta 7.8.0" />
+			<Item Name="LaneSets.LeadQualificationProcess.Caption" Value="Proces kwalifikacji leadów" />
+			<Item Name="LaneSets.LeadQualificationProcess.Lanes.LeadQualification.Caption" Value="Kwalifikacja potencjalnego klienta" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.AccountId.Caption" Value="Zakwalifikuj jako konto" />
+			<Item Name="Parameters.ContactId.Caption" Value="Zakwalifikowany jako kontakt" />
+			<Item Name="Parameters.CreateAccountOnQualification.Caption" Value="Utwórz nowego Kontrahenta w wyniki kwalifikacji leadu" />
+			<Item Name="Parameters.CreateAccountOnQualification.DisplayValue" Value="[#Read system settings.First item of resulting collection.Logic value#]" />
+			<Item Name="Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="Parameters.LeadAccountCategory.DisplayValue" Value="[#Read lead data.First item of resulting collection.Category#]" />
+			<Item Name="Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="Parameters.LeadAccountId.DisplayValue" Value="[#Read lead data.First item of resulting collection.Account#]" />
+			<Item Name="Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="Parameters.LeadAccountName.DisplayValue" Value="[#Read lead data.First item of resulting collection.Account name#]" />
+			<Item Name="Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="Parameters.LeadAddress.DisplayValue" Value="[#Read lead data.First item of resulting collection.Street#]" />
+			<Item Name="Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="Parameters.LeadAddressType.DisplayValue" Value="[#Read lead data.First item of resulting collection.Address type#]" />
+			<Item Name="Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="Parameters.LeadAnnualRevenue.DisplayValue" Value="[#Read lead data.First item of resulting collection.Annual revenue#]" />
+			<Item Name="Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="Parameters.LeadBusinessPhone.DisplayValue" Value="[#Read lead data.First item of resulting collection.Business phone#]" />
+			<Item Name="Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="Parameters.LeadCity.DisplayValue" Value="[#Read lead data.First item of resulting collection.City#]" />
+			<Item Name="Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="Parameters.LeadContactId.DisplayValue" Value="[#Read lead data.First item of resulting collection.Contact#]" />
+			<Item Name="Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="Parameters.LeadContactName.DisplayValue" Value="[#Read lead data.First item of resulting collection.Contact name#]" />
+			<Item Name="Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="Parameters.LeadCountry.DisplayValue" Value="[#Read lead data.First item of resulting collection.Country#]" />
+			<Item Name="Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="Parameters.LeadDear.DisplayValue" Value="[#Read lead data.First item of resulting collection.Recipient's name#]" />
+			<Item Name="Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="Parameters.LeadDecisionRole.DisplayValue" Value="[#Read lead data.First item of resulting collection.Role#]" />
+			<Item Name="Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="Parameters.LeadDepartment.DisplayValue" Value="[#Read lead data.First item of resulting collection.Department#]" />
+			<Item Name="Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="Parameters.LeadEmail.DisplayValue" Value="[#Read lead data.First item of resulting collection.Email#]" />
+			<Item Name="Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="Parameters.LeadEmployeesNumber.DisplayValue" Value="[#Read lead data.First item of resulting collection.No. of employees#]" />
+			<Item Name="Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="Parameters.LeadFax.DisplayValue" Value="[#Read lead data.First item of resulting collection.Fax#]" />
+			<Item Name="Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="Parameters.LeadFullJobTitle.DisplayValue" Value="[#Read lead data.First item of resulting collection.Full job title#]" />
+			<Item Name="Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="Parameters.LeadGender.DisplayValue" Value="[#Read lead data.First item of resulting collection.Gender#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Leady" />
+			<Item Name="Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="Parameters.LeadIndustry.DisplayValue" Value="[#Read lead data.First item of resulting collection.Industry#]" />
+			<Item Name="Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="Parameters.LeadJob.DisplayValue" Value="[#Read lead data.First item of resulting collection.Job title#]" />
+			<Item Name="Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="Parameters.LeadMobilePhone.DisplayValue" Value="[#Read lead data.First item of resulting collection.Mobile phone#]" />
+			<Item Name="Parameters.LeadOwner.Caption" Value="LeadOwner" />
+			<Item Name="Parameters.LeadOwner.DisplayValue" Value="[#Read lead data.First item of resulting collection.Owner#]" />
+			<Item Name="Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="Parameters.LeadOwnership.DisplayValue" Value="[#Read lead data.First item of resulting collection.Business entity#]" />
+			<Item Name="Parameters.LeadQualificationPassed.Caption" Value="LeadQualificationPassed" />
+			<Item Name="Parameters.LeadQualificationPassed.DisplayValue" Value="[#Read lead data.First item of resulting collection.Qualification passed#]" />
+			<Item Name="Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="Parameters.LeadRegion.DisplayValue" Value="[#Read lead data.First item of resulting collection.State/province#]" />
+			<Item Name="Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="Parameters.LeadSalutation.DisplayValue" Value="[#Read lead data.First item of resulting collection.Salutation#]" />
+			<Item Name="Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="Parameters.LeadWebsite.DisplayValue" Value="[#Read lead data.First item of resulting collection.Web#]" />
+			<Item Name="Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="Parameters.LeadZip.DisplayValue" Value="[#Read lead data.First item of resulting collection.ZIP/postal code#]" />
+		</Items>
+	</Group>
+</Resources>

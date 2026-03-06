@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ja-JP">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="ステージが変更されました" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="変更された案件ステージ" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="案件意思決定者、インフルエンサー、連絡先を指定してください" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. 詳細な意思決定マップを作成します。 &#xA;2. 意思決定者のリストを指定し、新しい連絡先がある場合は追加します。" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="案件意思決定者を指定" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="案件意思決定者を指定" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="案件データを読み込む" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="意思決定者を特定する" />
+			<Item Name="LaneSets.IdDecisionMakers.Caption" Value="意思決定者を特定する" />
+			<Item Name="LaneSets.IdDecisionMakers.Lanes.SalesManager.Caption" Value="営業担当者" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="現在の営業案件" />
+			<Item Name="Parameters.MainContact.Caption" Value="代表連絡先" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="ステージが変更されました" />
+		</Items>
+	</Group>
+</Resources>

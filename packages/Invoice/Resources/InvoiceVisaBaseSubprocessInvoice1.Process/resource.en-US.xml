@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="New approval" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="Record adding mode" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="Created record Id" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Approval granted" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="Cancel all previous approvals" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Granted approval found" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Parameters not passed" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Consider previous approval" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Error" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="Find positive approval" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.DisplayValue" Value="Id" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.DisplayValue" Value="1" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Specify result" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Specify result" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Specify result" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Specify result" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Specify result" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Process start" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Approval granted" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="Approval granted" />
+			<Item Name="BaseElements.VisaApprovedEvent.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;c6f014b8-ea54-4f62-b765-e0d577a801dc&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,uId:&quot;9ca638a0-4a6a-448e-9418-a2de47386a8a&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;58ebe36e-7384-4abd-b09c-407c6f508a4d&quot;,caption:&quot;Status&quot;,referenceSchemaUId:&quot;66c8f5ac-57d2-4fe8-95a0-89a98e37f57f&quot;,dataValueType:{id:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,name:&quot;Lookup&quot;,isNumeric:false,editor:{controlTypeName:&quot;LookupEdit&quot;,controlXType:&quot;lookupedit&quot;},useClientEncoding:true}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Parameter&quot;,dataValueType:{id:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,name:&quot;Lookup&quot;,isNumeric:false,editor:{controlTypeName:&quot;LookupEdit&quot;,controlXType:&quot;lookupedit&quot;},useClientEncoding:true},parameterValues:[{displayValue:&quot;&amp;quot;Positive&amp;quot;&quot;,parameterValue:&quot;&amp;quot;e79facb3-3c32-43e7-a59e-12ba125e6132&amp;quot;&quot;}]}},{_isFilter:true,_filterSchemaUId:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,uId:&quot;cdcdae87-0576-47d7-b0cc-c0eced9f0063&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;c7d206aa-401c-4095-ba43-757c8f1914e9&quot;,caption:&quot;Canceled&quot;,dataValueType:{id:&quot;90b65bf8-0ffc-4141-8779-2420877af907&quot;,name:&quot;Boolean&quot;,isNumeric:false,editor:{controlTypeName:&quot;CheckBox&quot;,controlXType:&quot;checkbox&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Parameter&quot;,dataValueType:{id:&quot;90b65bf8-0ffc-4141-8779-2420877af907&quot;,name:&quot;Boolean&quot;,isNumeric:false,editor:{controlTypeName:&quot;CheckBox&quot;,controlXType:&quot;checkbox&quot;},useClientEncoding:false},parameterValues:[{parameterValue:&quot;false&quot;}]}}]}" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.DisplayValue" Value="[#New approval.Created record Id#]" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Approval canceled" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="Approval canceled" />
+			<Item Name="BaseElements.VisaCanceledEvent.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;74742b14-1d74-4ec7-90ea-91e36e4e0254&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,uId:&quot;9d522176-afea-4238-92f6-af2b615dff00&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;c7d206aa-401c-4095-ba43-757c8f1914e9&quot;,caption:&quot;Canceled&quot;,dataValueType:{id:&quot;90b65bf8-0ffc-4141-8779-2420877af907&quot;,name:&quot;Boolean&quot;,isNumeric:false,editor:{controlTypeName:&quot;CheckBox&quot;,controlXType:&quot;checkbox&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Parameter&quot;,dataValueType:{id:&quot;90b65bf8-0ffc-4141-8779-2420877af907&quot;,name:&quot;Boolean&quot;,isNumeric:false,editor:{controlTypeName:&quot;CheckBox&quot;,controlXType:&quot;checkbox&quot;},useClientEncoding:false},parameterValues:[{parameterValue:&quot;true&quot;}]}}]}" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.DisplayValue" Value="[#New approval.Created record Id#]" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Approval rejected" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="Approval rejected" />
+			<Item Name="BaseElements.VisaRejectedEvent.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;dfcd61a9-4a65-45f1-a0fc-baadb54f99be&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,uId:&quot;68833a80-dd97-494e-a864-7994c5a1db47&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;58ebe36e-7384-4abd-b09c-407c6f508a4d&quot;,caption:&quot;Status&quot;,referenceSchemaUId:&quot;66c8f5ac-57d2-4fe8-95a0-89a98e37f57f&quot;,dataValueType:{id:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,name:&quot;Lookup&quot;,isNumeric:false,editor:{controlTypeName:&quot;LookupEdit&quot;,controlXType:&quot;lookupedit&quot;},useClientEncoding:true}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Parameter&quot;,dataValueType:{id:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,name:&quot;Lookup&quot;,isNumeric:false,editor:{controlTypeName:&quot;LookupEdit&quot;,controlXType:&quot;lookupedit&quot;},useClientEncoding:true},parameterValues:[{displayValue:&quot;&amp;quot;Negative&amp;quot;&quot;,parameterValue:&quot;&amp;quot;a93ab0b9-ca36-4b95-9b23-e01aa169c338&amp;quot;&quot;}]}},{_isFilter:true,_filterSchemaUId:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,uId:&quot;8b7435ac-0271-4e79-88b1-fe0238cb1cc7&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;c7d206aa-401c-4095-ba43-757c8f1914e9&quot;,caption:&quot;Canceled&quot;,dataValueType:{id:&quot;90b65bf8-0ffc-4141-8779-2420877af907&quot;,name:&quot;Boolean&quot;,isNumeric:false,editor:{controlTypeName:&quot;CheckBox&quot;,controlXType:&quot;checkbox&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Parameter&quot;,dataValueType:{id:&quot;90b65bf8-0ffc-4141-8779-2420877af907&quot;,name:&quot;Boolean&quot;,isNumeric:false,editor:{controlTypeName:&quot;CheckBox&quot;,controlXType:&quot;checkbox&quot;},useClientEncoding:false},parameterValues:[{parameterValue:&quot;false&quot;}]}}]}" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.DisplayValue" Value="[#New approval.Created record Id#]" />
+			<Item Name="Caption" Value="Getting invoice approval" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="Getting invoice approval" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegation permitted" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Consider previous approval" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Approval purpose" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Approver" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Result" />
+		</Items>
+	</Group>
+</Resources>

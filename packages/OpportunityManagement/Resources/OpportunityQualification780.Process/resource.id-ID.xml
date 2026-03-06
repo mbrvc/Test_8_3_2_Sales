@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="id-ID">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Siapkan presentasi" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Siapkan presentasi" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Siapkan presentasi" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Menelepon pelanggan untuk menerima feedback dan menyetujui presentasi" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Telpon pelanggan: perjelas minat, atur presentasi" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Telpon pelanggan: perjelas minat, atur presentasi" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Atur tahapan untuk Presentasi" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Selesai" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Meeting terjadwal" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Hubungi nanti" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Tampilkan halaman panggilan pelanggan" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Tahap kesempatan dimodifikasi tetapi tidak untuk Kualifikasi" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Id Record" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Masukkan detail opportunity" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Masukkan detail opportunity" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Masukkan detail opportunity" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Baca data kesempatan" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Tahap peluang dimodifikasi menjadi Kualifikasi" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Id Record" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Mengakhiri" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Mulai proses presentasi" />
+			<Item Name="Caption" Value="Kualifikasi v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Jalur 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Segera buka halaman panggilan pelanggan" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="salah" />
+		</Items>
+	</Group>
+</Resources>

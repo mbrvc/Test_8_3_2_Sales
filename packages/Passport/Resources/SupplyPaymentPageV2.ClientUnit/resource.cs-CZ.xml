@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="cs-CZ">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Stránka harmonogramu" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Hodnota pole &quot;Faktická částka&quot; nesmí být záporným" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Částka nesmí být záporná" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Hodnota pole &quot;Očekávaná částka&quot; nesmí být záporným" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Očekávaná dodávka nebo částka platby. Částka se vypočítá na základě sazby objednávky nebo produktů přidaných do kroku splátkového kalendáře" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Nová faktura byla vygenerována na základě objednávky. Chcete fakturu upravit?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Opravdu chcete zrušit fakturu a odstranit ji z harmonogramu?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Měna" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Měnový kurz" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Data splatnosti dodávky a platby. Datum je vypočteno automaticky na základě předchozího kroku a počtu dní odkladu. Musíte vyplnit hodnoty ručně, při výběru typu odkladu &quot;Pevné datum&quot;" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Typ odklad pro výpočet plánovaného data platby nebo dodání. Hodnota &quot;Pevné datum&quot; je použita ručně pro plánované datum a je vždy uvedena pro první záznam v detailu. Typy odkladu &quot;Odložit od splatnosti&quot; a &quot;Odložit od skutečného data&quot; se používají pro automatický výpočet data od plánovaného nebo skutečného data platby nebo dodání. Pokud jsou vybrány tyto hodnoty, pole [Předchozí záznam] je nutné. V případě, že typ odkladu &quot;Odložit od skutečného data&quot; neobsahuje žádné skutečné datum uvedené v předchozím kroku, výpočet se provádí s datem plánovaným v předchozího kroku" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Pole &quot;Procento, %&quot; nelze upravit pro produkty s úhradou" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Pole &quot;Procento, %&quot; nelze upravit pro dodání" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Plánované procento platby nebo procento dodání z celkové objednávky. V poli se automaticky zobrazí procentní podíl, který není distribuován mezi dodávky a platby pro aktuální objednávku. Produkty přidané během kroku dodání nebo placení jsou zahrnuty do výpočtu" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Předchozí datum platby nebo dodání použité k výpočtu plánovaného data aktuální platby nebo dodávky. Toto pole je vyžadováno v případě, že je zadána hodnota &quot;Odložit od data splatnosti&quot; nebo &quot;Odložit od skutečného data&quot; v poli [Typ odkladu]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produkty" />
+		</Items>
+	</Group>
+</Resources>

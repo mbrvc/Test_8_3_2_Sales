@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="거래를 협상하다" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="거래를 협상하다" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="거래를 협상하다" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="예" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="취소, 완료" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="단계 수정" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="영업 기회 단계 수정" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="영업 전략 및 추가 조치 지정" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="영업 전략 및 추가 조치 지정" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="영업 전략 및 추가 조치 지정" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="매니저와 영업 전략에 대해 논의" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="매니저와 영업 전략에 대해 논의" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="매니저와 영업 전략에 대해 논의" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="기회 데이터 읽기" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="ID:0:0, 제목:1:1" />
+			<Item Name="BaseElements.SequenceFlow6.Caption" Value="아니요" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="협상 전술에 대해 매니저와 협의가 필요한가요?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;795844af-ba17-41de-b58b-4d80c120bc07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;48033e06-83a0-4656-b6ca-d75243a6907c&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="협상 전술에 대해 매니저와 협의가 필요한가요?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="협상 전술에 대해 매니저와 협의가 필요한가요?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="협상 전술에 대해 매니저와 협의가 필요한가요?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="&quot;관리자와 협상 전술 논의?&quot; 항목에 대한 답변 선택 페이지" />
+			<Item Name="Caption" Value="협상" />
+			<Item Name="LaneSets.Negotiations.Caption" Value="협상" />
+			<Item Name="LaneSets.Negotiations.Lanes.SalesManager.Caption" Value="판매 대리인" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="현재 기회" />
+			<Item Name="Parameters.MainContact.Caption" Value="기본 연락처" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="스테이지 변경" />
+		</Items>
+	</Group>
+</Resources>

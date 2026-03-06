@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Подготовить презентацию" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Подготовить презентацию" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Подготовить презентацию" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Связаться с клиентом, выяснить потребности, согласовать дату и время презентации" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Связаться с клиентом, выяснить потребности, согласовать дату и время презентации" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Связаться с клиентом, выяснить потребности, согласовать дату и время презентации" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Изменить стадию продажи на Презентация" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Завершена" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Завершена, Отменена" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Позвонить позже" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Показать страницу вызова клиента" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Изменена стадия продажи на отличную от Квалификация" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Идентификатор записи" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Заполните данные о продаже" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Заполните данные о продаже" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Заполните данные о продаже" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Читать данные продажи" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Изменена стадия продажи на Квалификация" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Идентификатор записи" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Завершить" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Начать презентацию" />
+			<Item Name="Caption" Value="Квалификация продажи v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Дорожка 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Немедленно открыть страницу звонка клиенту" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="нет" />
+		</Items>
+	</Group>
+</Resources>

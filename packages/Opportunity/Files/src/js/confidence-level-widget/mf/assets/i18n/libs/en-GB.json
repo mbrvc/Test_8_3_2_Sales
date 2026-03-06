@@ -1,0 +1,266 @@
+{
+  "Input": {
+    "Readonly": "Non-editable field",
+    "ShowPassword": "Show password",
+    "HidePassword": "Hide password"
+  },
+  "Carousel": {
+    "NoData": "No data"
+  },
+  "ComboBox": {
+    "Readonly": "Non-editable field",
+    "NoData": "No data",
+    "EmptyDisplayValue": "No display value",
+    "AddNewRecord": "Add new",
+    "InvalidValueSyntax": "Please select value from the list",
+    "IsGoToSourceAllowedTooltip": "Go to record list"
+  },
+  "ChipList": {
+    "ChipListOverlay": {
+      "NoData": "No data"
+    },
+    "AriaLabel": "Selected Items",
+    "Chip": {
+      "RemoveButtonCaption": "Remove"
+    }
+  },
+  "DataGrid": {
+    "AddColumns": "Add columns",
+    "ColumnToolbar": {
+      "Hide": "Hide",
+      "Freeze": "Freeze",
+      "Unfreeze": "Unfreeze",
+      "Rename": "Rename",
+      "Edit": "Properties",
+      "Title": "Column actions"
+    },
+    "ActionsToolbar": {
+      "AriaLabel": "Actions",
+      "Title": "List actions"
+    },
+    "RowToolbar": {
+      "Open": "Open",
+      "Copy": "Copy",
+      "Delete": "Delete",
+      "RunBusinessProcess": "Run business process",
+      "Title": "Row actions"
+    }
+  },
+  "DataTable": {
+    "NoData": "No data",
+    "NoColumns": "No columns added",
+    "Hints": {
+      "Sort": "Sort",
+      "StartEditing": "Edit",
+      "ReadonlyCell": "Non-editable field",
+      "CancelChanges": "Discard"
+    },
+    "SaveItemsChanges": "Save all",
+    "CancelItemsChanges": "Discard",
+    "NotFoundColumn": "Column not found",
+    "ColumnSticky": "Frozen column"
+  },
+  "Dialog": {
+    "Ok": "Ok",
+    "Yes": "Yes",
+    "No": "No",
+    "Save": "Save",
+    "DoNotSave": "Don't save",
+    "Cancel": "Cancel",
+    "Delete": "Delete"
+  },
+  "CanDiscardUnsavedData": {
+    "Default": {
+      "Message": "You have unsaved changes that will be lost. Continue?"
+    }
+  },
+  "Gallery": {
+    "NoData": "No data"
+  },
+  "WebInput": {
+    "LinkButtonHint": "Open link"
+  },
+  "EmailInput": {
+    "AddEmailHint": "Send email"
+  },
+  "FileInput": {
+    "Delete": "Delete",
+    "Cancel": "Cancel",
+    "Attach": "Attach",
+    "FileIcon": "File icon",
+    "EmptyFileName": "Empty file name",
+    "MaxFileSizeLimitReached": "Max file size limit is reached ({0}MB)"
+  },
+  "FileList": {
+    "Placeholder": {
+      "Title": "Drop files here",
+      "Description": "or use the \"Upload\" button"
+    }
+  },
+  "ImageInput": {
+    "Alt": "Image",
+    "Upload": "Upload",
+    "Change": "Change",
+    "Clear": "Delete"
+  },
+  "DataGridColumnEditDialog": {
+    "SaveButton": "Save",
+    "CancelButton": "Cancel",
+    "ColumnProperties": "Column properties",
+    "Title": "Title",
+    "FilterHeader": "How to filter records",
+    "SortingHeader": "How to sort records",
+    "SortColumn": "Sort by",
+    "WhatToDisplay": "What to display",
+    "AggregationColumn": "Column",
+    "SortOrder": "Sort order"
+  },
+  "DataTableBooleanCell": {
+    "BooleanValue": {
+      "True": "Yes",
+      "False": "No"
+    }
+  },
+  "SmartDateTimeFormat": {
+    "At": "at",
+    "TodayAt": "Today at {0}",
+    "YesterdayAt": "Yesterday at {0}",
+    "DayBeforeYesterdayAt": "The day before yesterday at {0}"
+  },
+  "LookupFormat": {
+    "EmptyDisplayValue": "No display value"
+  },
+  "TimerDateTimeFormat": {
+    "MonthAbbreviation": "mos",
+    "DaysAbbreviation": "d",
+    "HoursAbbreviation": "hr",
+    "MinutesAbbreviation": "min"
+  },
+  "TabPanel": {
+    "CloseTabHint": "Close tab"
+  },
+  "AppToolbar": {
+    "Logo": {
+      "Title": "Go to desktop"
+    },
+    "QuickRunProcess": {
+      "Title": "Run process",
+      "SuccessMessage": "The process has been successfully run",
+      "NotConfiguredQuickProcessesMessage": "Quick processes run is not yet configured",
+      "OtherProcessesCaption": "Other processes"
+    },
+    "Settings": {
+      "Title": "Settings"
+    },
+    "UserProfile": {
+      "Title": "Your profile",
+      "MenuItems": {
+        "Profile": "Your profile",
+        "Logout": "Exit"
+      }
+    },
+    "New": {
+      "Title": "New",
+      "NoItemTitle": "Quick records creation is not yet configured"
+    },
+    "Help": {
+      "Title": "Help",
+      "MenuItems": {
+        "OnlineHelp": "Online help",
+        "NeedHelp": "Need help",
+        "ExternalAccess": "Grant access to support"
+      },
+      "EmailBodyTemplate": "body=%0D%0A%0D%0ASite:  {0}%0D%0ACustomer ID: {1}%0D%0AProduct: {2}%0D%0AVersion:  {3}%0D%0ALocalization: {4}%0D%0APage: {5}",
+      "SupportSubject": "Question about",
+      "AccessGrantedMessage": "Access granted"
+    },
+    "CommunicationPanelButton": {
+      "Title": "Communication panel"
+    },
+    "NotificationsPanelButton": {
+      "Title": "Notifications panel"
+    },
+    "NavigationPanelButton": {
+      "Title": "Navigation panel"
+    }
+  },
+  "NavigationPanel": {
+    "SearchFilter": {
+      "PlaceholderCaption": "Search app..."
+    }
+  },
+  "ReadMoreDirective": {
+    "Label": "Read more"
+  },
+  "Timer": {
+    "timePassedTpl": "{0} passed",
+    "timeBeforeCountStartTpl": "{0} before countdown begins",
+    "overdueTpl": "{0} overdue",
+    "timeLeftTpl": "{0} left",
+    "timeIsUpTpl": "Time is up",
+    "waitingForStartDateTpl": "Waiting for start date",
+    "dateNotSet": "0hr 0min"
+  },
+  "SearchFilter": {
+    "ColumnsGroups": {
+      "SelectMenuLabel": "Search by column",
+      "AllOption": "All"
+    }
+  },
+  "AppBackground": {
+    "Dialog": {
+      "SuccessfullySaved": "Successfully saved",
+      "ErrorOnSave": "Error when trying to apply changes"
+    }
+  },
+  "GlobalSearch": {
+    "PlaceholderCaption": "Search..."
+  },
+  "SkeletonLoader": {
+    "Loading": "Loading..."
+  },
+  "CopyClipboard": {
+    "Copied": "Copied"
+  },
+  "MaskLoader": {
+    "Loading": "Loading"
+  },
+  "Validators": {
+    "Autocomplete": {
+      "Message": "Please select value from the list"
+    },
+    "Required": {
+      "Message": "Enter a value"
+    },
+    "MaxLength": {
+      "Message": "Maximum text length exceeded ({{actualLength}}/{{maxLength}})"
+    },
+    "MinLength": {
+      "Message": "Minimum text length not reached ({{actualLength}}/{{minLength}})"
+    },
+    "DatetimePickerSyntax": {
+      "Message": "Invalid date and time format"
+    },
+    "DatePickerSyntax": {
+      "Message": "Invalid date format"
+    },
+    "TimePickerSyntax": {
+      "Message": "Invalid time format"
+    }
+  },
+  "BaseViewModel": {
+    "DataSourceAttributeRemoved": "Column removed",
+    "ValidationErrorMessageSingleErrorField": "Field: {0}. Error: {1}",
+    "ValidationErrorMessageSeveralErrorFields": "Fields: {0}. Error: {1}"
+  },
+  "PhoneInput": {
+    "CallButtonHint": "Call up"
+  },
+  "DateTimePicker": {
+    "AriaNextMonthLabel": "Next month",
+    "AriaPrevMonthLabel": "Previous month",
+    "AriaNextYearLabel": "Next year",
+    "AriaPrevYearLabel": "Previous year",
+    "Readonly": "Non-editable field"
+  }
+}

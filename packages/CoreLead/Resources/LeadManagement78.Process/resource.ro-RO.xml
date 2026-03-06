@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ro-RO">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AttachLeadToProcessScriptTask.Caption" Value="Asociaza conducator cu proces" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Caption" Value="Asteapta vanzare" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Parameters.LeadId.Caption" Value="Conducator" />
+			<Item Name="BaseElements.ConditionalFlowAwaitingSales.Caption" Value="In asteptare pentru vanzare" />
+			<Item Name="BaseElements.ConditionalFlowDistribution.Caption" Value="Distribuire" />
+			<Item Name="BaseElements.ConditionalFlowHandoff.Caption" Value="Trecerea la vanzari" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Detașează leadul de proces" />
+			<Item Name="BaseElements.DistributionSubProcess.Caption" Value="Distribuie" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.CreateReminder.Caption" Value="Creati aducere aminte pentru propietar" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.LeadId.Caption" Value="Conducator" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.NotificationTemplate.Caption" Value="Șablon de reamintire" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ResponsibleId.Caption" Value="Propietare conducator" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="BaseElements.ExclusiveGatewayStage.Caption" Value="In ce stadiu este conducatorul?" />
+			<Item Name="BaseElements.HandoffSubProcess.Caption" Value="Demarati trecerea" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.FeedMessage.Caption" Value="FeedMessage" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.LeadId.Caption" Value="Conducator" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.OpenTaskPage.Caption" Value="OpenTaskPage" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.UsePreconfiguredPage.Caption" Value="Utilizaţi pagina preconfigurată" />
+			<Item Name="BaseElements.QualificationSubProcess.Caption" Value="Califica" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.AccountId.Caption" Value="Calificat drept cont" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.ContactId.Caption" Value="Calificat drept contact" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.CreateAccountOnQualification.Caption" Value="Creati cont nou in calificarea conducatoare" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadId.Caption" Value="Conducator" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwner.Caption" Value="LeadOwner" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadQualificationPassed.Caption" Value="LeadQualificationPassed" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Cititi datele conducator" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Nume de coloana functie agregata" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Citeste date necombinate" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Luați în considerare timpul în filtru" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Sursa date pentru filtre" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Coloane pentru citire" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Aduna tip functie" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Nu citi valorile afisate ale coloanelor de respectat" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Numar de inregistrari de citit" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Ordine coloane" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Citeste intai" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Colecție de înregistrări" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Numar de inregistrari" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Primul item al colectiei rezultante" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Colectia care rezulta" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Numar de inregistrari citite" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Tip de rezultat" />
+			<Item Name="Caption" Value="Gestiune conducator 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Caption" Value="Proces gestiune conducator 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Lanes.LeadManagementLane.Caption" Value="Gestiune conducator 7.8.0" />
+			<Item Name="NotificationCaption.Caption" Value="Gestiune conducator 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Conducator" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="Fals" />
+		</Items>
+	</Group>
+</Resources>

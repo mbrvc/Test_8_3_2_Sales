@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Sì" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Annullato" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Annullato" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="La presentazione è già stata programmata?" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stadio modificato" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Stadio dell'opportunità modificato" />
+			<Item Name="BaseElements.MakePresentation2.Caption" Value="Fai la presentazione" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.DisplayValue" Value="Fai la presentazione" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.Value" Value="Fai la presentazione" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Aggiornare le informazioni dell'opportunità con l'esito della presentazione" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Aggiornare la lista contatti con i dettagli dei partecipanti.&#xA;2. Specificare i decisori e aggiungerli ai &quot;Contatti&quot;.&#xA;3. Inserire il budget del cliente.&#xA;4. Inserire informazioni sulla concorrenza.&#xA;5. Specificare la necessità del cliente e la tattica di vendita.&#xA;6. Inserire i prodotti nel tab &quot;Prodotti&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Aggiornare le informazioni dell'opportunità con l'esito della presentazione" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Aggiornare le informazioni dell'opportunità con l'esito della presentazione" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.PresentationStateChanged.Caption" Value="Stato della presentazione modificato" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Leggi dati opportunità" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Titolo:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadPresentation.Caption" Value="Leggi presentazione" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.OrderInfo.Value" Value="Id:0:0" />
+			<Item Name="BaseElements.SequenceFlow7.Caption" Value="No" />
+			<Item Name="Caption" Value="Presentazione" />
+			<Item Name="LaneSets.ValueProposition.Caption" Value="Presentazione" />
+			<Item Name="LaneSets.ValueProposition.Lanes.SalesManager.Caption" Value="Venditore" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunità attuale" />
+			<Item Name="Parameters.MainContact.Caption" Value="Contatto principale" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stadio modificato" />
+			<Item Name="Parameters.Presentation.Caption" Value="Presentazione" />
+		</Items>
+	</Group>
+</Resources>

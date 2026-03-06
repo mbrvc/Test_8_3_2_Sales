@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AttachLeadToProcessScriptTask.Caption" Value="연결 리드-프로세스" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Caption" Value="판매 대기" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Parameters.LeadId.Caption" Value="리드" />
+			<Item Name="BaseElements.ConditionalFlowAwaitingSales.Caption" Value="판매 대기 중" />
+			<Item Name="BaseElements.ConditionalFlowDistribution.Caption" Value="유통" />
+			<Item Name="BaseElements.ConditionalFlowHandoff.Caption" Value="영업에 인계" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="프로세스에서 리드를 분리합니다." />
+			<Item Name="BaseElements.DistributionSubProcess.Caption" Value="유통" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.CreateReminder.Caption" Value="소유자에 대한 주의사항 작성" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.LeadId.Caption" Value="리드" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.NotificationTemplate.Caption" Value="알림 템플릿" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ResponsibleId.Caption" Value="리드 주인" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ShowDistributionPage.Caption" Value="배포 페이지 표시" />
+			<Item Name="BaseElements.ExclusiveGatewayStage.Caption" Value="리드는 어느 단계에서 하나요?" />
+			<Item Name="BaseElements.HandoffSubProcess.Caption" Value="핸드오프 진행" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.FeedMessage.Caption" Value="피드 메시지" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.LeadId.Caption" Value="리드" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.OpenTaskPage.Caption" Value="태스크 페이지 열기" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.UsePreconfiguredPage.Caption" Value="미리 구성된 페이지 사용" />
+			<Item Name="BaseElements.QualificationSubProcess.Caption" Value="예선전" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.AccountId.Caption" Value="계정 자격" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.ContactId.Caption" Value="연락 담당자로서의 자격" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.CreateAccountOnQualification.Caption" Value="리드 자격에 대한 새 계정 생성" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountCategory.Caption" Value="리드 계좌 범주" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountId.Caption" Value="리드 계좌 ID" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountName.Caption" Value="리드 계좌 이름" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddress.Caption" Value="리드 주소" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddressType.Caption" Value="리드 주소 유형" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAnnualRevenue.Caption" Value="리드 연간수입" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadBusinessPhone.Caption" Value="리드 사업자전화번호" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCity.Caption" Value="리드 도시" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactId.Caption" Value="리드 연락처 ID" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactName.Caption" Value="리드 연락처 이름" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCountry.Caption" Value="리드 도시" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDear.Caption" Value="리드 디어" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDecisionRole.Caption" Value="리드 의사 결정 역할" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDepartment.Caption" Value="리드 부서" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmail.Caption" Value="리드 이메일" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmployeesNumber.Caption" Value="리드 직원 수" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFax.Caption" Value="리드 팩스" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFullJobTitle.Caption" Value="리드 직급전형" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadGender.Caption" Value="리드 젠더" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadId.Caption" Value="리드" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadIndustry.Caption" Value="리드 주소 유형" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadJob.Caption" Value="리드 직급" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadMobilePhone.Caption" Value="리드 모바일 전화" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwner.Caption" Value="리드 주인" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwnership.Caption" Value="리드 소유권" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadQualificationPassed.Caption" Value="리드 예선 통과" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadRegion.Caption" Value="리드 지역" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadSalutation.Caption" Value="리드 인사" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadWebsite.Caption" Value="리드 웹 사이트" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadZip.Caption" Value="리드 우편 번호" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="리드 데이터 읽기" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="집계함수열의 이름" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="커밋되지 않은 데이터 읽기" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="필터의 시간을 고려" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="필터의 데이터 원본" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="읽을 열" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="집계함수종류" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="조회 열의 표시된 값을 읽지 않음" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="읽을 레코드 수" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="열 순서" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="먼저 읽기" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="기록 수집" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="레코드 수" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="결과수집 첫 번째 항목" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="결과수집" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="읽은 레코드 수" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="결과 유형" />
+			<Item Name="Caption" Value="리드 매니지먼트 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Caption" Value="리드 관리 7.8.0 프로세스" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Lanes.LeadManagementLane.Caption" Value="리드 매니지먼트 7.8.0" />
+			<Item Name="NotificationCaption.Caption" Value="리드 매니지먼트 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="리드" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="배포 페이지 표시" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="틀린" />
+		</Items>
+	</Group>
+</Resources>

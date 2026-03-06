@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ro-RO">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Aprobare noua" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtre sursa date" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Obiect" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Obiect" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Inregistreaza modul de adaugare" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Seteaza valorile coloana" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Id inregistrare creat" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Aprobare acordata" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Anuleaza toate aprobarile anterioare" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtre sursa date" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Obiect" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Daca obiectul indeplineste urmatoarele conditii" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Seteaza valorile coloana" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Parametrii nu au fost aprobati" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Considerati aprobarea anterioara" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Aprobare acordata identificata" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Eroare" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Aprobare acordata" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="Aprobare respinsa" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="Aprobare anulata" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Identifica aprobare pozitiva" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Nume de coloana functie agregata" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Citeste date necombinate" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Luați în considerare timpul în filtru" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Sursa date pentru filtre" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Coloane pentru citire" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Aduna tip functie" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Nu citi valorile afisate ale coloanelor de respectat" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Numar de inregistrari de citit" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Ordine coloane" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Citeste intai" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Colecție de înregistrări" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Numar de inregistrari" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Primul item al colectiei rezultante" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Colectia care rezulta" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Numar de inregistrari citite" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Tip de rezultat" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Demarare proces" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Aprobare acordata" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Aprobare anulata" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Aprobare respinsa" />
+			<Item Name="Caption" Value="Obținerea aprobării comenzii" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="Obtinere aprobare factura" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="Linia 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegare admisa" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Considerati aprobarea anterioara" />
+			<Item Name="Parameters.Order.Caption" Value="Comanda" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Scop aprobare" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Cel care aproba" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Rezultate" />
+		</Items>
+	</Group>
+</Resources>

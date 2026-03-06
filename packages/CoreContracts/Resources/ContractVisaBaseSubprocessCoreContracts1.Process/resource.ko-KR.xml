@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="신규승인" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="데이터 원본 필터" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="개체" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="개체" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="레코드 추가 모드" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="열 값 설정" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="생성된 레코드 ID" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="승인됨" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="이전 모든 승인 취소" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="데이터 원본 필터" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="개체" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="객체가 다음 조건을 만족하는 경우" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="열 값 설정" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="승인된 승인이 발견되었습니다" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="매개 변수가 전달되지 않음" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="이전 승인 고려" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="실수" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="긍정적인 승인 찾기" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="집계함수열의 이름" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="커밋되지 않은 데이터 읽기" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="필터의 시간을 고려" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="필터의 데이터 원본" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="읽을 열" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="집계함수종류" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="조회 열의 표시된 값을 읽지 않음" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="읽을 레코드 수" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="열 순서" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="먼저 읽기" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="기록 수집" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="레코드 수" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="결과수집 첫 번째 항목" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="결과수집" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="읽은 레코드 수" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="결과 유형" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="프로세스 시작" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="승인됨" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="승인됨" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="레코드 ID" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="승인이 취소되었습니다" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="승인이 취소되었습니다" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="레코드 ID" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="승인 거부됨" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="승인 거부됨" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="레코드 ID" />
+			<Item Name="Caption" Value="계약 승인 받는 중" />
+			<Item Name="LaneSets.ContractVisa.Caption" Value="계약 승인 받는 중" />
+			<Item Name="LaneSets.ContractVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Contract.Caption" Value="계약" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="위임 허용됨" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="이전 승인 고려" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="승인목적" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="승인자" />
+			<Item Name="Parameters.VisaResult.Caption" Value="결과" />
+		</Items>
+	</Group>
+</Resources>

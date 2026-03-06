@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="id-ID">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="Persetujuan baru" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="Filter sumber data" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="Objek" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="Objek" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="Mode penambahan record" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="Atur nilai kolom" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="Record Id yang telah dibuat" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Persetujuan dikabulkan" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="Batalkan semua persetujuan sebelumnya" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="Filter sumber data" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="Objek" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="Jika objek memenuhi kondisi berikut" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="Atur nilai kolom" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Permohonan persetujuan ditemukan" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Parameters tidak lolos" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Pertimbangkan persetujuan sebelumnya" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Kesalahan" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="Cari persetujuan positif" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="Nama kolom fungsi agregat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="Baca data yang tidak terikat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="Pertimbangkan waktu dalam filter" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="Sumber data dari filter" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="Kolom yang dibaca" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="Tipe fungsi agregat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="Jangan baca nilai yang ditampilkan dari kolom lookup" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="Jumlah record untuk dibaca" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="Kolom pemesanan" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="Baca dahulu" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="Koleksi catatan" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="Jumlah record" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="Hasil fungsi" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="Item pertama dari koleksi yang dihasilkan" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="Menghasilkan koleksi" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="Hasil fungsi" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="Hasil fungsi" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="Jumlah record yang dibaca" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="Jenis dari hasil" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Tetapkan hasil" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Tetapkan hasil" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Tetapkan hasil" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Tetapkan hasil" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Tetapkan hasil" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Proses dimulai" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Persetujuan dikabulkan" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="Persetujuan dikabulkan" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="Id Record" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Persetujuan dibatalkan" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="Persetujuan dibatalkan" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="Id Record" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Persetujuan ditolak" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="Persetujuan ditolak" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="Id Record" />
+			<Item Name="Caption" Value="Mendapatkan persetujuan invoice" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="Mendapatkan persetujuan invoice" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Invoice.Caption" Value="Faktur" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegasi diizinkan" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Pertimbangkan persetujuan sebelumnya" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Tujuan persetujuan" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Pemberi persetujuan" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Hasil" />
+		</Items>
+	</Group>
+</Resources>

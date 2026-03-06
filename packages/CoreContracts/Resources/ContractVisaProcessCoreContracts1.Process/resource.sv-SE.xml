@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sv-SE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Godkännande avvisat" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Spara" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Godkännande beviljat" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Caption" Value="Gör kontraktet godkänt" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.Contract.Caption" Value="Kontrakt" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.IsAllowedToDelegate.Caption" Value="Delegering tillåten" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.IsPreviousVisaCounts.Caption" Value="Beakta tidigare godkännande" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaObjective.Caption" Value="Godkännandesyfte" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaOwner.Caption" Value="Godkännare" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaResult.Caption" Value="Resultat" />
+			<Item Name="BaseElements.EmailBodyVisaApproved.Caption" Value="Generera e-posttext" />
+			<Item Name="BaseElements.EmailBodyVisaRejected.Caption" Value="Generera e-posttext" />
+			<Item Name="BaseElements.EmailSubjectVisaApproved.Caption" Value="Generera e-postämne" />
+			<Item Name="BaseElements.EmailSubjectVisaRejected.Caption" Value="Generera e-postämne" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Caption" Value="Send email to owner" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Account.Caption" Value="Konto" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityCategory.Caption" Value="Kategori" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityId.Caption" Value="Uppgift-ID" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityResult.Caption" Value="Aktivitetsresultat" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Body.Caption" Value="Text" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyConfig.Caption" Value="Brödtext-konfig för innehållsbyggare" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyTemplateType.Caption" Value="Vilken typ av e-post ska skickas?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Case.Caption" Value="Ärenden" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Change.Caption" Value="Ändra" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contact.Caption" Value="Kontakt" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contract.Caption" Value="Kontrakt" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Document.Caption" Value="Dokument" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Duration.Caption" Value="Varaktighet" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.DurationPeriod.Caption" Value="Varaktighet (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateEntityId.Caption" Value="Poster för makron" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateId.Caption" Value="Mallmeddelande" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ExecutionContext.Caption" Value="Körningssammanhang" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IgnoreErrors.Caption" Value="Ignorera e-postfel" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Importance.Caption" Value="Prioritet" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.InformationOnStep.Caption" Value="Information på steg" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Invoice.Caption" Value="Faktura" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IsActivityCompleted.Caption" Value="Aktivitet slutförd" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Listing.Caption" Value="Listning" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Opportunity.Caption" Value="Affärsmöjlighet" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Order.Caption" Value="Beställning" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.OwnerId.Caption" Value="Ägare" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Project.Caption" Value="Projekt" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Property.Caption" Value="Egenskap" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.QueueItem.Caption" Value="Köa artikel" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recipient1.Caption" Value="Till 1" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Caption" Value="Rekommendation" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.DisplayValue" Value="Send email to owner" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Value" Value="Send email to owner" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Release.Caption" Value="Släpp" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBefore.Caption" Value="Påminn ägare i förväg" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBeforePeriod.Caption" Value="Påminn ägare i förväg (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Requests.Caption" Value="Begäran" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.SendEmailType.Caption" Value="Hur skickas meddelandet?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Sender.Caption" Value="Från" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowExecutionPage.Caption" Value="Visa körningssida automatiskt" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowInScheduler.Caption" Value="Visa i kalender" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartIn.Caption" Value="Börja köra i" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartInPeriod.Caption" Value="Börja köra om (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Subject.Caption" Value="Ämne" />
+			<Item Name="BaseElements.ForbitContractChange.Caption" Value="Förbjud kontraktredigering" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.AddRights.Caption" Value="Lista över rättigheter att lägga till" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.DataSourceFilters.Caption" Value="Objekt uppfyller villkor" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.DeleteRights.Caption" Value="Lista över rättigheter att radera" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.GiveRightsToOwner.Caption" Value="Tillåt ägare att redigera" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.AddRights.Caption" Value="Lista över rättigheter att lägga till" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DataSourceFilters.Caption" Value="Objekt uppfyller villkor" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DeleteRights.Caption" Value="Lista över rättigheter att radera" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Caption" Value="Tillåt att godkännare läser" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.AddRights.Caption" Value="Lista över rättigheter att lägga till" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DataSourceFilters.Caption" Value="Objekt uppfyller villkor" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DeleteRights.Caption" Value="Lista över rättigheter att radera" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.Role1.Caption" Value="Role1" />
+			<Item Name="BaseElements.InputVisaParameters.Caption" Value="Ange godkännandeparametrar" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Caption" Value="Knappar" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;f3e3b4f4-4c3e-4efd-b334-bd6521c4fef7&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;ButtonOk&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Caption" Value="Artiklar" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e0dd21fb-3d51-44e8-b854-0e07c860de49&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Approver&quot;,&quot;name&quot;:&quot;VisaOwner&quot;,&quot;isRequired&quot;:true,&quot;dataSource&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;4e06d591-5e64-4ada-8d8c-ecc485ed6411&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Approval objective&quot;,&quot;name&quot;:&quot;Objective&quot;,&quot;isMultiline&quot;:true,&quot;isRequired&quot;:false,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e4157d41-c7c0-423c-90ea-9b31a9527bea&quot;,&quot;controlEditType&quot;:&quot;12&quot;,&quot;caption&quot;:&quot;Delegation permitted&quot;,&quot;name&quot;:&quot;IsAllowedToDelegate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntityId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntitySchemaUId.Caption" Value="Objektschema" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntryPointId.Caption" Value="Startpunkt" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ExtendedClientModule.Caption" Value="Utökar anpassad modul" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.InformationOnStep.Caption" Value="Information på steg" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsAllowedToDelegate.Caption" Value="Delegering tillåten" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsRunning.Caption" Value="Körs" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Objective.Caption" Value="Godkännandemål" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.OwnerId.Caption" Value="Ägare" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.PressedButtonCode.Caption" Value="Kod för knappen som användaren klickade" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Recommendation.Caption" Value="Rekommendation" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ShowExecutionPage.Caption" Value="Visa körningssida automatiskt" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Caption" Value="Titel" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Value" Value="Nytt godkännande" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.VisaOwner.Caption" Value="Godkännare" />
+			<Item Name="BaseElements.ReadContract.Caption" Value="Läs kontrakt" />
+			<Item Name="BaseElements.ReadContract.Parameters.AggregationColumnName.Caption" Value="Namn på aggregeringsfunktionskolumn" />
+			<Item Name="BaseElements.ReadContract.Parameters.CanReadUncommitedData.Caption" Value="Läs obekräftade data" />
+			<Item Name="BaseElements.ReadContract.Parameters.ConsiderTimeInFilter.Caption" Value="Beakta tid i filtret" />
+			<Item Name="BaseElements.ReadContract.Parameters.DataSourceFilters.Caption" Value="Datakälla för filter" />
+			<Item Name="BaseElements.ReadContract.Parameters.EntityColumnMetaPathes.Caption" Value="Kolumner att läsa" />
+			<Item Name="BaseElements.ReadContract.Parameters.FunctionType.Caption" Value="Aggregeringsfunktionstyp" />
+			<Item Name="BaseElements.ReadContract.Parameters.IgnoreDisplayValues.Caption" Value="Läs inte visade värden i uppslagskolumner" />
+			<Item Name="BaseElements.ReadContract.Parameters.NumberOfRecords.Caption" Value="Antal poster att läsa" />
+			<Item Name="BaseElements.ReadContract.Parameters.OrderInfo.Caption" Value="Kolumnordning" />
+			<Item Name="BaseElements.ReadContract.Parameters.ReadSomeTopRecords.Caption" Value="Läs först" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultCompositeObjectList.Caption" Value="Samling poster" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultCount.Caption" Value="Antal poster" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultDateTimeFunction.Caption" Value="Funktionsresultat" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultEntity.Caption" Value="Första artikel i resulterande samling" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultEntityCollection.Caption" Value="Resulterade samling" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultFloatFunction.Caption" Value="Funktionsresultat" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultIntegerFunction.Caption" Value="Funktionsresultat" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultRowsCount.Caption" Value="Antal poster lästa" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultType.Caption" Value="Typ av resultat" />
+			<Item Name="BaseElements.ReadOwner.Caption" Value="Läs ägare" />
+			<Item Name="BaseElements.ReadOwner.Parameters.AggregationColumnName.Caption" Value="Namn på aggregeringsfunktionskolumn" />
+			<Item Name="BaseElements.ReadOwner.Parameters.CanReadUncommitedData.Caption" Value="Läs obekräftade data" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ConsiderTimeInFilter.Caption" Value="Beakta tid i filtret" />
+			<Item Name="BaseElements.ReadOwner.Parameters.DataSourceFilters.Caption" Value="Datakälla för filter" />
+			<Item Name="BaseElements.ReadOwner.Parameters.EntityColumnMetaPathes.Caption" Value="Kolumner att läsa" />
+			<Item Name="BaseElements.ReadOwner.Parameters.FunctionType.Caption" Value="Aggregeringsfunktionstyp" />
+			<Item Name="BaseElements.ReadOwner.Parameters.IgnoreDisplayValues.Caption" Value="Läs inte visade värden i uppslagskolumner" />
+			<Item Name="BaseElements.ReadOwner.Parameters.NumberOfRecords.Caption" Value="Antal poster att läsa" />
+			<Item Name="BaseElements.ReadOwner.Parameters.OrderInfo.Caption" Value="Kolumnordning" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ReadSomeTopRecords.Caption" Value="Läs först" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCompositeObjectList.Caption" Value="Samling poster" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCount.Caption" Value="Antal poster" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultDateTimeFunction.Caption" Value="Funktionsresultat" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntity.Caption" Value="Första artikel i resulterande samling" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntityCollection.Caption" Value="Resulterade samling" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultFloatFunction.Caption" Value="Funktionsresultat" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultIntegerFunction.Caption" Value="Funktionsresultat" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultRowsCount.Caption" Value="Antal poster lästa" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultType.Caption" Value="Typ av resultat" />
+			<Item Name="BaseElements.Start.Caption" Value="Processtart" />
+			<Item Name="BaseElements.Terminate1.Caption" Value="Processlut" />
+			<Item Name="Caption" Value="Kontraktgodkännande" />
+			<Item Name="LaneSets.ContractVisa.Caption" Value="Kontraktgodkännande" />
+			<Item Name="LaneSets.ContractVisa.Lanes.ContractAuthor.Caption" Value="Kontraktförfattare" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.BodyApproved.Caption" Value="BodyApproved" />
+			<Item Name="Parameters.BodyApproved.DisplayValue" Value="Contract No. {0} is approved." />
+			<Item Name="Parameters.BodyApproved.Value" Value="Contract No. {0} is approved." />
+			<Item Name="Parameters.BodyReject.Caption" Value="BodyReject" />
+			<Item Name="Parameters.BodyReject.DisplayValue" Value="Approval for contract No. {0} is rejected." />
+			<Item Name="Parameters.BodyReject.Value" Value="Approval for contract No. {0} is rejected." />
+			<Item Name="Parameters.EmailBody.Caption" Value="E-posttext" />
+			<Item Name="Parameters.EmailSubject.Caption" Value="E-postämne" />
+			<Item Name="Parameters.RecordId.Caption" Value="RecordId" />
+			<Item Name="Parameters.SubjectApproved.Caption" Value="SubjectApproved" />
+			<Item Name="Parameters.SubjectApproved.DisplayValue" Value="Kontraktgodkännande" />
+			<Item Name="Parameters.SubjectApproved.Value" Value="Kontraktgodkännande" />
+			<Item Name="Parameters.SubjectReject.Caption" Value="SubjectReject" />
+			<Item Name="Parameters.SubjectReject.DisplayValue" Value="Godkännande avvisat" />
+			<Item Name="Parameters.SubjectReject.Value" Value="Godkännande avvisat" />
+		</Items>
+	</Group>
+</Resources>

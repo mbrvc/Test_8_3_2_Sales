@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="id-ID">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Halaman rencana angsuran" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Nilai dalam &quot;Jumlah sebenarnya&quot; tidak boleh negatif" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Jumlah tidak bisa negatif" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Nilai dalam &quot;Perkiraan total&quot; tidak boleh negatif" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Pengiriman yang diharapkan atau jumlah pembayaran. Jumlahnya dihitung berdasarkan tingkat pesanan atau produk yang ditambahkan ke langkah rencana angsuran" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Sebuah invoice telah dihasilkan untuk pembayaran. Apakah Anda ingin mengubah data invoice?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Apakah anda ingin membatalkan invoice dan memutuskan dari installment plan?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Mata uang" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Kurs" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Tanggal pengiriman dan pembayaran. Tanggal dihitung secara otomatis berdasarkan pada langkah sebelumnya dan jumlah hari penangguhan. Anda harus mengisi nilainya secara manual saat memilih jenis penundaan &quot;Fixed date&quot;" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Jenis penangguhan untuk menghitung tanggal pembayaran atau pengiriman yang direncanakan. Nilai &quot;Fixed date&quot; digunakan secara manual untuk tanggal yang direncanakan dan selalu ditentukan untuk catatan pertama dalam detail. Jenis penangguhan &quot;Tunda dari tanggal jatuh tempo&quot; dan &quot;Tangguhkan dari tanggal sebenarnya&quot; digunakan untuk perhitungan tanggal otomatis dari tanggal pembayaran atau pengiriman yang direncanakan atau aktual. Kolom [Entri sebelumnya] diperlukan ketika nilai-nilai tersebut dipilih. Jika jenis penangguhan &quot;Tangguhkan dari tanggal sebenarnya&quot; tidak berisi tanggal sebenarnya yang ditentukan pada langkah sebelumnya, perhitungan dilakukan dengan tanggal yang direncanakan dari langkah sebelumnya" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Kolom &quot;Persentase,%&quot; tidak dapat diubah untuk pembayaran yang berisi produk" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Kolom &quot;Persentase, %&quot; tidak dapat diubah untuk pengiriman" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Persentase pembayaran yang direncanakan atau persentase pengiriman dari total pesanan. Kolom secara otomatis mengisi dengan persentase yang tidak didistribusikan antara pengiriman dan pembayaran untuk pesanan saat ini. Produk yang ditambahkan selama pengiriman atau pembayaran disertakan dalam perhitungan" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Pembayaran atau tanggal pengiriman sebelumnya digunakan untuk menghitung tanggal yang direncanakan dari pembayaran atau pengiriman saat ini. Kolom ini diperlukan jika nilai “Tangguhkan dari tanggal jatuh tempo” atau “Tangguhkan dari tanggal sebenarnya” ditentukan dalam kolom [Jenis penangguhan]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produk" />
+		</Items>
+	</Group>
+</Resources>

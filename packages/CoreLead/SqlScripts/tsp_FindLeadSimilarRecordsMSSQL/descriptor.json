@@ -1,0 +1,20 @@
+﻿{
+  "SqlScript": {
+    "UId": "50260d9a-a450-478c-99f9-63c9baa1e673",
+    "Name": "tsp_FindLeadSimilarRecordsMSSQL",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1523625322000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "92660fdf-559d-475c-81ac-a3d9b137a1d9",
+        "Name": "fn_QuoteLongNameMSSQL"
+      },
+      {
+        "UId": "07e47d17-c1fd-4048-a5ac-7bede980a5e0",
+        "Name": "VwLeadCleanDataValuesMSSQL"
+      }
+    ]
+  }
+}

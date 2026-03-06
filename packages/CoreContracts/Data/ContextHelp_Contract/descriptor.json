@@ -1,0 +1,70 @@
+﻿{
+  "Descriptor": {
+    "UId": "bd951a23-0635-4b53-b8c1-fbd7a53e82bc",
+    "Name": "ContextHelp_Contract",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "2f0eac0f-fb07-4efd-9134-b2c5f34a58de",
+      "Name": "ContextHelp"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "29ee081e-46ef-43ad-ba0a-26760cf80722",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ContextHelpId",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "33c93463-a379-43a2-969e-6d2bafdf51e8",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ProductEdition",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      },
+      {
+        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "90640866-5a16-4f3b-b98a-f8e41345176b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ConfigurationVersion",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      },
+      {
+        "ColumnUId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "ab361a09-e74b-464e-b369-410f22e745d7",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Code",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "d03ca814-c928-480b-9a6b-35a36feec58c",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "LMSUrl",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="nl-NL">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Afbetaling pagina" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Waarde in het &quot;werkelijke bedrag&quot; kan niet negatief zijn" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Bedrag kan niet negatief zijn" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Waarde in de &quot;Verwacht bedrag&quot; kan niet negatief zijn" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Verwachte levering of betalingsbedrag. Het bedrag wordt berekend op basis van de order tarief of producten toegevoegd aan de afbetaling stap" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Een factuur is gegenereerd voor de betaling. Wilt u de factuur gegevens te wijzigen?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Weet u zeker dat u de de factuur wilt annuleren en verwijderen uit het afbetalingsplan?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Valuta" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Wisselkoers" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Vervaldag levering en betaling. De datum wordt automatisch berekend op basis van de vorige stap en het aantal dagen uitstel. Je moet handmatig de waarde invullen bij het selecteren van de &quot;vaste datum&quot; uitsteltype" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Type uitstel om de geplande datum van betaling of levering te berekenen. De waarde &quot;Vaste datum&quot; wordt handmatig gebruikt voor de geplande datum en wordt altijd gespecificeerd voor het eerste record in het detail. De uitsteltypen &quot;Uitstel van vervaldatum&quot; en &quot;Uitstel van werkelijke datum&quot; worden gebruikt voor automatische datumberekening vanaf de geplande of werkelijke datum van betaling of levering. Het veld [Vorige invoer] is vereist wanneer deze waarden zijn geselecteerd. Als het uitsteltype 'Uitstel van werkelijke datum' geen werkelijke datum bevat die is gespecificeerd in de vorige stap, wordt de berekening uitgevoerd met de geplande datum van de vorige stap" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Het &quot;Percentage,%&quot; veld is niet-bewerkbaar voor betalingen bevattend producten" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Het &quot;Percentage,%&quot; veld is niet-bewerkbaar voor de levering" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="The planned payment percentage or delivery percentage of the total order. The field automatically fills with the percentage that is not distributed between the delivery and payment for the current order. Products added during the delivery or payment step are included in the calculation" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Vorige betalings- of leveringsdatum is gebruikt om de geplande datum van de huidige betaling of levering te berekenen. Dit veld is vereist als het “Defer from due date” of “Defer from due date” waarde is opgegeven in de [Uitsteltype veldtype" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Producten" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,16 @@
+﻿{
+  "SqlScript": {
+    "UId": "805bafda-0db5-4037-b459-2c68da13d36b",
+    "Name": "AddOmniChatToSalesWorkplacesPostgreSql",
+    "DBEngineType": 2,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1605258301000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "eb9be25c-3b1f-4fea-8cd0-160b159755dd",
+        "Name": "tsp_AddChatInWorkplacePostgreSql"
+      }
+    ]
+  }
+}

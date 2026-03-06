@@ -1,0 +1,286 @@
+﻿{
+  "Descriptor": {
+    "UId": "e14dcfb1-e53c-4439-a876-af7f97083ed9",
+    "PackageVersion": "7.8.0",
+    "Name": "SalesEnterprise",
+    "ModifiedOnUtc": "\/Date(1732030538000)\/",
+    "Maintainer": "Creatio",
+    "Description": " ",
+    "DependsOn": [
+      {
+        "UId": "1da54b45-dc3f-448e-9444-a8c700733642",
+        "PackageVersion": "7.8.0",
+        "Name": "ProductCatalogueInInvoice"
+      },
+      {
+        "UId": "23109609-1650-4a4b-aecb-d0974c538074",
+        "PackageVersion": "7.8.0",
+        "Name": "OrderLead"
+      },
+      {
+        "UId": "25b0287a-c3a8-4066-b6ef-e5dad7c3be5a",
+        "PackageVersion": "7.8.0",
+        "Name": "OrderInvoice"
+      },
+      {
+        "UId": "261b9fdc-b686-40b2-84ce-875d9130622a",
+        "PackageVersion": "7.8.0",
+        "Name": "SalesCommon"
+      },
+      {
+        "UId": "29c7b5a2-1b24-4486-9276-6f30e0b427b5",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreContracts"
+      },
+      {
+        "UId": "2fabaf6c-0f92-4530-aef8-40345c021da2",
+        "PackageVersion": "7.8.0",
+        "Name": "ProductCore"
+      },
+      {
+        "UId": "3218e5ec-25c1-472b-9de0-1673e071a79f",
+        "PackageVersion": "7.8.0",
+        "Name": "Platform"
+      },
+      {
+        "UId": "328093b7-9f9d-4fd1-9027-759f15040c07",
+        "PackageVersion": "7.8.0",
+        "Name": "InvoiceInProject"
+      },
+      {
+        "UId": "33516fc5-1c52-ed30-264b-a3cbcd3d1b33",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOrderContractInC360",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "34a08715-d94b-478c-887e-dbb951baceeb",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreLead"
+      },
+      {
+        "UId": "34f1f5ff-85fa-4f33-802a-1befad411acd",
+        "PackageVersion": "7.8.0",
+        "Name": "ProductCatalogueInOrder"
+      },
+      {
+        "UId": "3979ff30-e540-4bb1-ad27-b87d378563be",
+        "PackageVersion": "7.8.0",
+        "Name": "PRMOrder"
+      },
+      {
+        "UId": "408fe390-2c3e-4702-5703-80e181a174b3",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtKnowledgeManagementApp",
+        "Type": 1
+      },
+      {
+        "UId": "485dbdb7-7852-4259-8f94-04ba05c2f3f1",
+        "PackageVersion": "7.8.0",
+        "Name": "DocumentInOrder"
+      },
+      {
+        "UId": "5048abef-9ed6-4a50-97bd-e91dea4ac632",
+        "PackageVersion": "7.8.0",
+        "Name": "CTIBase"
+      },
+      {
+        "UId": "52630158-3e5b-2e48-e55c-cf78a2439812",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtSalesInC360",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "5b40ec36-fc30-4a74-9b55-a0748188841e",
+        "PackageVersion": "7.8.0",
+        "Name": "SalesCommerceData"
+      },
+      {
+        "UId": "613fd913-be03-46ce-909b-f44e4225469e",
+        "PackageVersion": "7.8.0",
+        "Name": "UIv2"
+      },
+      {
+        "UId": "689fd58d-357b-4882-a93c-b72f0e56738d",
+        "PackageVersion": "7.8.0",
+        "Name": "Lead"
+      },
+      {
+        "UId": "68ee82f8-280b-40ce-951d-6e93d2945a8f",
+        "PackageVersion": "7.8.0",
+        "Name": "WebLeadForm"
+      },
+      {
+        "UId": "6ea32650-c611-c103-15bf-0c2f8441d954",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtInvoiceInC360",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "72dfd004-1fad-41fa-ad05-3cbc97f2958e",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreLeadOpportunity"
+      },
+      {
+        "UId": "75b64d44-f646-4025-b2dc-16a7526ff5fd",
+        "PackageVersion": "7.8.0",
+        "Name": "OpportunityManagement"
+      },
+      {
+        "UId": "7bde2918-b43d-0059-3a3c-ae135783af9d",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOrderContractMgmtApp",
+        "Type": 1
+      },
+      {
+        "UId": "7caa41bd-a942-40b1-99dc-7a30f60895e4",
+        "PackageVersion": "7.8.0",
+        "Name": "SalesContracts"
+      },
+      {
+        "UId": "7ecd2886-795a-4933-9ffb-5358f353a555",
+        "PackageVersion": "7.8.0",
+        "Name": "Mobile"
+      },
+      {
+        "UId": "7f7fd442-73f5-43b9-aae2-a3e87a53abb3",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtLeadOppMgmtApp",
+        "Type": 1
+      },
+      {
+        "UId": "90cfe1be-635b-4ea1-8558-c0bb5ba4ee86",
+        "PackageVersion": "7.8.0",
+        "Name": "Calendar"
+      },
+      {
+        "UId": "90ef497e-6e18-440d-b80e-d28f2f133509",
+        "PackageVersion": "7.8.0",
+        "Name": "ESN"
+      },
+      {
+        "UId": "918abdf5-9fbf-4cdb-ba2d-beb7a7c3c1af",
+        "PackageVersion": "7.8.0",
+        "Name": "OpportunityInvoice"
+      },
+      {
+        "UId": "9494dcf4-12a2-4999-9d31-087106a5399e",
+        "PackageVersion": "7.8.0",
+        "Name": "DocumentInOpportunity"
+      },
+      {
+        "UId": "9ff51efe-8036-45bb-968f-fb10ccef9c10",
+        "PackageVersion": "7.8.0",
+        "Name": "PRMPortal"
+      },
+      {
+        "UId": "a17aca5a-e9c2-4c5b-a385-df9a3c0837e6",
+        "PackageVersion": "7.8.0",
+        "Name": "OSM"
+      },
+      {
+        "UId": "ac31baee-da21-4a6a-8206-cc9cad5b9385",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreForecast"
+      },
+      {
+        "UId": "b2efab6b-0c3b-4089-ac40-7b9f9fa87e59",
+        "PackageVersion": "7.8.0",
+        "Name": "Passport"
+      },
+      {
+        "UId": "b3d1f533-9b59-4503-9686-227e48f1030e",
+        "PackageVersion": "7.8.0",
+        "Name": "InvoiceMobile"
+      },
+      {
+        "UId": "b8c22230-2173-426f-959e-be736709a63f",
+        "PackageVersion": "7.8.0",
+        "Name": "Exchange"
+      },
+      {
+        "UId": "b8e3670d-40ce-4674-8aa5-3d4805a5932d",
+        "PackageVersion": "7.8.0",
+        "Name": "OrderInSales"
+      },
+      {
+        "UId": "baeedcdf-86dd-4673-a594-8d5648d5aace",
+        "PackageVersion": "7.8.0",
+        "Name": "ContractInInvoice"
+      },
+      {
+        "UId": "be841e0c-cb39-4f7c-96f7-2f1b50d8b5ee",
+        "PackageVersion": "7.8.0",
+        "Name": "PRMInvoice"
+      },
+      {
+        "UId": "bf9afc07-660b-48ce-8666-8ff8365be907",
+        "PackageVersion": "7.8.0",
+        "Name": "DocumentInProject"
+      },
+      {
+        "UId": "c3748e81-246e-4293-85a1-d88d3ab9ff4d",
+        "PackageVersion": "7.8.0",
+        "Name": "Wizards"
+      },
+      {
+        "UId": "d2bde68d-a730-c85a-85ac-50aa6fda5b52",
+        "PackageVersion": "7.8.0",
+        "Name": "SalesMainShell",
+        "Type": 1
+      },
+      {
+        "UId": "d711d77f-6366-44c6-aff5-492d2f8021ba",
+        "PackageVersion": "7.8.0",
+        "Name": "DocumentInContract"
+      },
+      {
+        "UId": "df07531c-770a-d4c0-4b8f-d97659a810f6",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOpportunityInC360",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "e01946ab-f1ea-1571-5211-d6f48e66b35d",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtContactToLeadInC360",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+        "PackageVersion": "7.8.0",
+        "Name": "Invoice"
+      },
+      {
+        "UId": "e9ff50e9-84e3-488b-aac4-68e7b61f9416",
+        "PackageVersion": "7.8.0",
+        "Name": "MLOpportunityScoring"
+      },
+      {
+        "UId": "ea86d7c2-a1c2-475a-af53-28f8d7e1e7a8",
+        "PackageVersion": "7.8.0",
+        "Name": "ContractInOrder"
+      },
+      {
+        "UId": "eb74c841-b4d1-4bf3-a489-300c0a0f7133",
+        "PackageVersion": "7.8.0",
+        "Name": "KnowledgeBase"
+      },
+      {
+        "UId": "f0a4df72-c82f-425f-8080-82c120139634",
+        "PackageVersion": "7.8.0",
+        "Name": "Document"
+      },
+      {
+        "UId": "ff9d3ada-7d78-4b56-b720-6ecb251a1dd4",
+        "PackageVersion": "7.8.0",
+        "Name": "SalesTeamData"
+      }
+    ]
+  }
+}

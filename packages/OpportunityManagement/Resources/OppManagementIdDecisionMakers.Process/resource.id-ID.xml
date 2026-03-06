@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="id-ID">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Tahap dimodifikasi" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Tahap opportunity dimodifikasi" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Tentukan pembuat keputusan, influencer, dan kontak opportunity" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Buat peta pembuat keputusan secara detail. 2. Tentukan list dari pembuat keputusan, tambah kontak baru jika ada." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Tentukan pembuat keputusan opportunity" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Tentukan pembuat keputusan opportunity" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Baca data kesempatan" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="Kenali pembuat keputusan" />
+			<Item Name="LaneSets.IdDecisionMakers.Caption" Value="Kenali pembuat keputusan" />
+			<Item Name="LaneSets.IdDecisionMakers.Lanes.SalesManager.Caption" Value="Perwakilan sales" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunity saat ini" />
+			<Item Name="Parameters.MainContact.Caption" Value="Kontak utama" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Tahap dimodifikasi" />
+		</Items>
+	</Group>
+</Resources>

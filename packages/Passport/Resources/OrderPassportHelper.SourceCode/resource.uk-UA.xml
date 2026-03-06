@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="OrderPassportHelper" />
+			<Item Name="LocalizableStrings.CannotSetProductCountMessage.Value" Value="Для одного з продуктів кількість більше ніж в замовленні" />
+			<Item Name="LocalizableStrings.CascadeCycleMessage.Value" Value="Неможливо прив'язати вказаний крок, так як це призведе до зациклення графіку" />
+			<Item Name="LocalizableStrings.ValidateOrderProductQuantityErrorMessage.Value" Value="Неправильна кількість. {0} вже розподілено по кроках графіку поставок і оплат з типом &quot;{1}&quot;" />
+			<Item Name="LocalizableStrings.ValidateTotalAmountPlanErrorMessage.Value" Value="Сумарне значення полів &quot;Сума план&quot; в оплатах не може перевищувати суму замовлення. Максимальне доступне значення - {0}" />
+			<Item Name="LocalizableStrings.ValidateTotalPercentageErrorMessage.Value" Value="Сумарне значення полів &amp;&quot;Частка,% в оплатах не може перевищувати 100%. Максимально доступне значення - {0}%" />
+		</Items>
+	</Group>
+</Resources>

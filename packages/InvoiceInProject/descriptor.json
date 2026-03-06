@@ -1,0 +1,21 @@
+﻿{
+  "Descriptor": {
+    "UId": "328093b7-9f9d-4fd1-9027-759f15040c07",
+    "PackageVersion": "7.8.0",
+    "Name": "InvoiceInProject",
+    "ModifiedOnUtc": "\/Date(1732030535000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "ca17ff09-8a8b-4af9-8a2a-ff4c0983ba30",
+        "PackageVersion": "7.8.0",
+        "Name": "Project"
+      },
+      {
+        "UId": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+        "PackageVersion": "7.8.0",
+        "Name": "Invoice"
+      }
+    ]
+  }
+}

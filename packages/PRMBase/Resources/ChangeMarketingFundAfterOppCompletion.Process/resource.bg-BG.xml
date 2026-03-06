@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddCashflow.Caption" Value="Добави паричен поток" />
+			<Item Name="BaseElements.AddCashflow.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.AddCashflow.Parameters.EntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.AddCashflow.Parameters.FilterEntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordAddMode.Caption" Value="Режим на добавяне на запис" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordDefValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordId.Caption" Value="Идентификатор на създаден запис" />
+			<Item Name="BaseElements.AddOperationReadFeature.Caption" Value="Прочети функцията за добавяне на операция" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Прочети необявените данни" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.ConditionalSequenceFlow10.Caption" Value="Трябва да се добави нов паричен поток" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Функцията за синхронизиране е активирана" />
+			<Item Name="BaseElements.ConditionalSequenceFlow6.Caption" Value="Функцията за синхронизиране е активирана" />
+			<Item Name="BaseElements.DeleteCashflow.Caption" Value="Изтрий свързания паричен поток" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Обектът трябва да отговаря на следните условия" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Caption" Value="Прочети функцията за операция по изтриване" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Прочети необявените данни" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Caption" Value="Изтрий паричния поток" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Обектът трябва да отговаря на следните условия" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Задай идентификатор на възможност" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Задай идентификатор на възможност" />
+			<Item Name="BaseElements.OppAdded.Caption" Value="Добавена е възможност" />
+			<Item Name="BaseElements.OppAdded.Parameters.RecordId.Caption" Value="Уникален идентификатор на записа" />
+			<Item Name="BaseElements.OppDeleted.Caption" Value="Възможността е изтрита" />
+			<Item Name="BaseElements.OppDeleted.Parameters.RecordId.Caption" Value="Уникален идентификатор на записа" />
+			<Item Name="BaseElements.OppEdited.Caption" Value="Възможността е редактирана" />
+			<Item Name="BaseElements.OppEdited.Parameters.RecordId.Caption" Value="Уникален идентификатор на записа" />
+			<Item Name="BaseElements.ReadMarketingFund.Caption" Value="Прочети данни за маркетингови фондове" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.CanReadUncommitedData.Caption" Value="Прочети необявените данни" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="Възможност за четене" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.CanReadUncommitedData.Caption" Value="Прочети необявените данни" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.ReadPartnership.Caption" Value="Прочети партньорството" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.CanReadUncommitedData.Caption" Value="Прочети необявените данни" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Caption" Value="Прочети маркетинговия параметър за партньорство" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.CanReadUncommitedData.Caption" Value="Прочети необявените данни" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="Caption" Value="Промени маркетинговия фонд след приключване на възможността" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Пътека 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Пътека 1" />
+			<Item Name="NotificationCaption.Caption" Value="Надпис на инстанцията на процеса" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process име#]" />
+			<Item Name="Parameters.DebitTransactionType.Caption" Value="Тип дебитна транзакция" />
+			<Item Name="Parameters.DebitTransactionType.DisplayValue" Value="new Guid(&quot;BC975A02-CFFE-4DC6-A136-DDD0219C711A&quot;)" />
+			<Item Name="Parameters.OpportunityId.Caption" Value="Идентификатор на възможност" />
+			<Item Name="Parameters.OpportunityUid.Caption" Value="UId на схемата за възможност" />
+			<Item Name="Parameters.OpportunityUid.DisplayValue" Value="new Guid(&quot;AE46FB87-C02C-4AE8-AD31-A923CDD994CF&quot;)" />
+		</Items>
+	</Group>
+</Resources>

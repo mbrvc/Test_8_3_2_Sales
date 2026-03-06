@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="he-IL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="הוסף היסטוריה" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="מסנני מקור נתונים" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="אובייקט" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="אובייקט" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="מצב הוספת רשומות" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="הגדר ערכי עמודה" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="מזהה הרשומה שנוצרה" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="שנה היסטוריה" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="מסנני מקור נתונים" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="אובייקט" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="אם האובייקט עומד בתנאים הבאים" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="הגדר ערכי עמודה" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="DeleteParameter" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="הגדר PartnershipParameter" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="הגדרה של PartnershipParameter" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="הגדר DeleteParameter" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="קרא PartnershipParameter" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.AggregationColumnName.Caption" Value="שם עמודת פונקציה מצטברת" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.CanReadUncommitedData.Caption" Value="קרא נתונים לא מאושרים" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ConsiderTimeInFilter.Caption" Value="שקול זמן במסנן" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.DataSourceFilters.Caption" Value="מקור נתונים של פילטרים" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.EntityColumnMetaPathes.Caption" Value="עמודות לקרוא" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.FunctionType.Caption" Value="סוג פונקציה מצטברת" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.IgnoreDisplayValues.Caption" Value="אל תקרא ערכים המוצגים של עמודות חיפוש" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.NumberOfRecords.Caption" Value="מספר רשומות לקריאה" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.OrderInfo.Caption" Value="סדר עמודות" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ReadSomeTopRecords.Caption" Value="קרא ראשון" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultCompositeObjectList.Caption" Value="אוסף רשומות" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultCount.Caption" Value="מספר רשומות" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultDateTimeFunction.Caption" Value="תוצאת פונקציה" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultEntity.Caption" Value="הפריט הראשון באוסף התוצאה" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultEntityCollection.Caption" Value="אוסף תוצאות" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultFloatFunction.Caption" Value="תוצאת פונקציה" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultIntegerFunction.Caption" Value="תוצאת פונקציה" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultRowsCount.Caption" Value="מספר הרשומות שנקראו" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultType.Caption" Value="Result type" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="PartnershipParameter נוסף" />
+			<Item Name="BaseElements.StartSignal4.Caption" Value="PartnershipParameter שונה" />
+			<Item Name="BaseElements.StartSignal5.Caption" Value="PartnershipParameter נמחק" />
+			<Item Name="Caption" Value="שותפות. צור או עדכן היסטוריית PartnerParameter" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.DeleteParameter.Caption" Value="DeleteParameter" />
+			<Item Name="Parameters.PartnershipParameter.Caption" Value="PartnershipParameter" />
+			<Item Name="Parameters.PartnershipParameter.DisplayValue" Value="[#PartnershipParameter deleted.RecordId#]" />
+		</Items>
+	</Group>
+</Resources>

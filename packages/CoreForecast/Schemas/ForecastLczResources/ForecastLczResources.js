@@ -1,0 +1,3 @@
+define("ForecastLczResources", [], function() {
+	return {};
+});

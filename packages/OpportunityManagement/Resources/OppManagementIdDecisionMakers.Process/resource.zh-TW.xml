@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="階段修改" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="機會階段已修改" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="指定商機決策者、影響者和聯絡人" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1.建立詳細的決策地圖。 2. 指定決策者清單、新增聯絡人 (如果有)。" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="指定機會決策者" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="指定機會決策者" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="讀取機會資料" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="識別決策者" />
+			<Item Name="LaneSets.IdDecisionMakers.Caption" Value="識別決策者" />
+			<Item Name="LaneSets.IdDecisionMakers.Lanes.SalesManager.Caption" Value="銷售代表" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="當前機會" />
+			<Item Name="Parameters.MainContact.Caption" Value="主要聯絡人" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="階段修改" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Изменена стадия" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Изменена стадия продажи" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Определить список ЛПР, ЛВР, ЛГР по продаже" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Разработать подробную карту принятия решений. 2. Определить список ЛПР, добавить найденные контакты. 3. Проверить, со всеми ли ЛПР и собственниками был установлен контакт." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Определить список ЛПР по продаже" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Определить список ЛПР по продаже" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Читать данные продажи" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="Определение ключевых контактов" />
+			<Item Name="LaneSets.IdDecisionMakers.Caption" Value="Определение ключевых контактов" />
+			<Item Name="LaneSets.IdDecisionMakers.Lanes.SalesManager.Caption" Value="Менеджер по продажам" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Текущая продажа" />
+			<Item Name="Parameters.MainContact.Caption" Value="Основной контакт" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Изменена стадия" />
+		</Items>
+	</Group>
+</Resources>

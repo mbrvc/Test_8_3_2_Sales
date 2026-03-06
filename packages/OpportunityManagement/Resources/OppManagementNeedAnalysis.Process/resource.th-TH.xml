@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="th-TH">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="การโทรหาลูกค้า: ระบุความสนใจ, จัดให้มีการนำเสนอ" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. ระบุความจำเป็นและข้อกำหนดของลูกค้า 2. กำหนดกรอบเวลา 3. ระบุงบประมาณของลูกค้า 4. กำหนดวันที่และเวลาการนำเสนอ 5. ระบุผู้เข้าร่วมการนำเสนอ 6. ระบุแหล่งข้อมูล opportunity 7. ระบุคู่แข่ง ถ้ามี." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="การโทรหาลูกค้า: ระบุความสนใจ, จัดให้มีการนำเสนอ" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="การโทรหาลูกค้า: ระบุความสนใจ, จัดให้มีการนำเสนอ" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="การโทรหาลูกค้า: ระบุความสนใจ, จัดให้มีการนำเสนอ" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. ระบุความจำเป็นและข้อกำหนดของลูกค้า 2. กำหนดกรอบเวลา 3. ระบุงบประมาณของลูกค้า 4. กำหนดวันที่และเวลาการนำเสนอ 5. ระบุผู้เข้าร่วมการนำเสนอ 6. ระบุแหล่งข้อมูล opportunity 7. ระบุคู่แข่ง ถ้ามี." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="การโทรหาลูกค้า: ระบุความสนใจ, จัดให้มีการนำเสนอ" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="การโทรหาลูกค้า: ระบุความสนใจ, จัดให้มีการนำเสนอ" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="ผู้ติดต่อ" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="โทรภายหลัง,ไม่มีการรับสาย" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="โทรภายหลัง,ไม่มีการรับสาย" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="ลูกค้า (บริษัท)" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="ช่วงขั้นตอนที่ปรับเปลี่ยน" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="ช่วงขั้นตอนของ opportunity ถูกแก้ไขแล้ว" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="รวบรวมข้อมูลลูกค้าจากแหล่งข้อมูลสาธารณะ" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. สร้างรายชื่อของผู้ตัดสินใจ และเจ้าของบริษัท&#xA;2. ค้นหาข้อมูลที่มีประโยขน์เกี่ยวกับผู้ตัดสินใจ และเจ้าของบริษัท และแนบข้อมูลเหล่านี้กับแทป &quot;สิ่งที่แนบ&quot; &#xA;3. ค้นหาโปรไฟล์ผู้ตัดสินใจในโซเชียลเนตเวิร์ก&#xA;4. ค้นหาข้อมูลที่มีประโยชน์เกี่ยวกับประวัติบริษัท แลัวแนบเข้ากับแทป &quot;สิ่งที่แนบ&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="รวบรวมข้อมูลลูกค้าจากแหล่งข้อมูลสาธารณะ" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="รวบรวมข้อมูลลูกค้าจากแหล่งข้อมูลสาธารณะ" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="รวบรวมข้อมูลลูกค้าจากแหล่งข้อมูลสาธารณะ" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. สร้างรายชื่อของผู้ตัดสินใจ และเจ้าของบริษัท&#xA;2. ค้นหาข้อมูลที่มีประโยขน์เกี่ยวกับผู้ตัดสินใจ และเจ้าของบริษัท และแนบข้อมูลเหล่านี้กับแทป &quot;สิ่งที่แนบ&quot; &#xA;3. ค้นหาโปรไฟล์ผู้ตัดสินใจในโซเชียลเนตเวิร์ก&#xA;4. ค้นหาข้อมูลที่มีประโยชน์เกี่ยวกับประวัติบริษัท แลัวแนบเข้ากับแทป &quot;สิ่งที่แนบ&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="รวบรวมข้อมูลลูกค้าจากแหล่งข้อมูลสาธารณะ" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="รวบรวมข้อมูลลูกค้าจากแหล่งข้อมูลสาธารณะ" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="อ่านข้อมูล opportunity" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="การวิเคราะห์ความจำเป็น" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="การวิเคราะห์ความจำเป็น" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="ตัวแทนขาย" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="opportunity รายปัจจุบัน" />
+			<Item Name="Parameters.MainContact.Caption" Value="ผู้ติดต่อหลัก" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="ช่วงขั้นตอนที่ปรับเปลี่ยน" />
+		</Items>
+	</Group>
+</Resources>

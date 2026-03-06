@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="準備簡報" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="準備簡報" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="準備簡報" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="致電客戶以接收回饋並就演示達成一致" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="致電客戶：明確興趣，安排示範" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="致電客戶：明確興趣，安排示範" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="為演示做好準備" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="已完成" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="會議排程" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="稍後再撥" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="顯示致電客戶頁面" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="機會階段已修改，但未修改為資格階段" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="記錄 Id" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="輸入機會詳細信息" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="空無" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="輸入機會詳細信息" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="輸入機會詳細信息" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="讀取機會資料" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="機會階段修改為資格" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="記錄 Id" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="終止" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="開始簡報程序" />
+			<Item Name="Caption" Value="資格 v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="巷道 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="立即開啟通話商機頁面" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="假的" />
+		</Items>
+	</Group>
+</Resources>

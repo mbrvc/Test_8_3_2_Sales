@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ro-RO">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Suna client: specifica interes, aranjeaza prezentare" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Specifica nevoi si cerinte client. 2. Specifica orizontul de timp. 3. Specifica bugetul clientului. 4. Specifica data si ora prezentarii. 5. Specifica participantii la prezentare. 6. Specifica sursa oportunitatii. 7. Specifica competitorii, daca este cazul." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Suna client: specifica interes, aranjeaza prezentare" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Suna client: specifica interes, aranjeaza prezentare" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Suna client: specifica interes, aranjeaza prezentare" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Specifica nevoi si cerinte client. 2. Specifica orizontul de timp. 3. Specifica bugetul clientului. 4. Specifica data si ora prezentarii. 5. Specifica participantii la prezentare. 6. Specifica sursa oportunitatii. 7. Specifica competitorii, daca este cazul." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Suna client: specifica interes, aranjeaza prezentare" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Suna client: specifica interes, aranjeaza prezentare" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Contact" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Suna mai tarziu, Nu raspunde" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Suna mai tarziu, Nu raspunde" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Cont" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stadiu modificat" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Stadiu oportunitate modificat" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Colecteaza informatii despre client din surse publice" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Creeaza lista a factorilor de decizie si propietarilor de companie.&#xA;2. Gaseste informatii utile despre factorii de decizie si propietarii firmei si ataseaza-le la fila &quot;Atasamente&quot;.&#xA;3. Gaseste profilele factorilor de dezicie in retelele sociale.&#xA;4. Gaseste informatii utile despre istoricul firmei si ataseaza-le la fila &quot;Atasamente&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Colecteaza informatii despre client din surse publice" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Colecteaza informatii despre client din surse publice" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Colecteaza informatii despre client din surse publice" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Creeaza lista a factorilor de decizie si propietarilor de companie.&#xA;2. Gaseste informatii utile despre factorii de decizie si propietarii firmei si ataseaza-le la fila &quot;Atasamente&quot;.&#xA;3. Gaseste profilele factorilor de dezicie in retelele sociale.&#xA;4. Gaseste informatii utile despre istoricul firmei si ataseaza-le la fila &quot;Atasamente&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Colecteaza informatii despre client din surse publice" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Colecteaza informatii despre client din surse publice" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Citeste datele despre oportunitate" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Analiza nevoi" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Analiza nevoi" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Reprezentant vanzari" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Oportunitate curenta" />
+			<Item Name="Parameters.MainContact.Caption" Value="Contact primar" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stadiu modificat" />
+		</Items>
+	</Group>
+</Resources>

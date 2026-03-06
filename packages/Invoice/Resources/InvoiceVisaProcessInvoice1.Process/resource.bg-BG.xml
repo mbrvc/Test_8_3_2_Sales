@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Одобрението е отхвърлено" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Запази" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Дадено одобрение" />
+			<Item Name="BaseElements.EmailBodyVisaApproved.Caption" Value="Генерирай тяло на имейла" />
+			<Item Name="BaseElements.EmailBodyVisaRejected.Caption" Value="Генерирай тяло на имейла" />
+			<Item Name="BaseElements.EmailSubjectVisaApproved.Caption" Value="Генерирай тема на имейла" />
+			<Item Name="BaseElements.EmailSubjectVisaRejected.Caption" Value="Генерирай тема на имейла" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Caption" Value="Изпрати имейл съобщение" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Account.Caption" Value="Юридическо Лице" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityCategory.Caption" Value="Категория" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityId.Caption" Value="Идентификатор на задача" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityResult.Caption" Value="Резултат от дейността" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Body.Caption" Value="Тяло" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyConfig.Caption" Value="Конфигурация на тялото за конструктор на съдържание" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyTemplateType.Caption" Value="Какъв вид имейл да се изпрати?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Case.Caption" Value="Случай" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Change.Caption" Value="Промени" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contact.Caption" Value="Контакт" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contract.Caption" Value="Договор" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.CyclicTask.Caption" Value="Циклична задача" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Document.Caption" Value="Документ" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Duration.Caption" Value="Продължителност" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.DurationPeriod.Caption" Value="Продължителност (период)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateEntityId.Caption" Value="Запис за макроси" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateId.Caption" Value="Шаблонно съобщение" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ExecutionContext.Caption" Value="Контекст на изпълнение" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IgnoreErrors.Caption" Value="Игнорирай имейл грешките" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Importance.Caption" Value="Важност" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Incident.Caption" Value="Инцидент" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.InformationOnStep.Caption" Value="Информация за стъпка" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Invoice.Caption" Value="Фактура" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IsActivityCompleted.Caption" Value="Дейността е завършена" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Lead.Caption" Value="Нужда" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Listing.Caption" Value="Списък" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Opportunity.Caption" Value="Възможност" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Order.Caption" Value="Поръчка" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.OwnerId.Caption" Value="Собственик" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Problem.Caption" Value="Проблем" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Project.Caption" Value="Проект" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Property.Caption" Value="Характеристика" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.QueueItem.Caption" Value="Елемент на опашка" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recipient1.Caption" Value="Кому 1" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Caption" Value="Препоръка" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.DisplayValue" Value="Отправить письмо" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Value" Value="Отправить письмо" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Release.Caption" Value="Издадено" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBefore.Caption" Value="Напомни на собственика предварително" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBeforePeriod.Caption" Value="Напомни на собственика предварително (период)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Requests.Caption" Value="Заявка" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.SendEmailType.Caption" Value="Как се изпраща съобщението?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Sender.Caption" Value="От" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowExecutionPage.Caption" Value="Покажи автоматично страницата за изпълнение" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowInScheduler.Caption" Value="Покажи в календара" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartIn.Caption" Value="Започни изпълняването след" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartInPeriod.Caption" Value="Започни изпълнение след (период)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Subject.Caption" Value="Тема" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Caption" Value="Забрани редакцията на фактурата" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.AddRights.Caption" Value="Списък с права за добавяне" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.DataSourceFilters.Caption" Value="Обектът отговаря на условията" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.DeleteRights.Caption" Value="Списък с права за изтриване" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.EntitySchemaUId.Caption" Value="Обект" />
+			<Item Name="BaseElements.GiveRightsToOwner.Caption" Value="Разреши на собственика да редактира" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.AddRights.Caption" Value="Списък с права за добавяне" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DataSourceFilters.Caption" Value="Обектът отговаря на условията" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DeleteRights.Caption" Value="Списък с права за изтриване" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.EntitySchemaUId.Caption" Value="Обект" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.Role1.Caption" Value="Role1" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Caption" Value="Позволи на одобряващия да чете" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.AddRights.Caption" Value="Списък с права за добавяне" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DataSourceFilters.Caption" Value="Обектът отговаря на условията" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DeleteRights.Caption" Value="Списък с права за изтриване" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.EntitySchemaUId.Caption" Value="Обект" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.Role1.Caption" Value="Role1" />
+			<Item Name="BaseElements.InputVisaParameters.Caption" Value="Посочи параметри за одобрение" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Caption" Value="Бутони" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;f3e3b4f4-4c3e-4efd-b334-bd6521c4fef7&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;ButtonOk&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Caption" Value="Предмети" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e0dd21fb-3d51-44e8-b854-0e07c860de49&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Approver&quot;,&quot;name&quot;:&quot;VisaOwner&quot;,&quot;isRequired&quot;:true,&quot;dataSource&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;4e06d591-5e64-4ada-8d8c-ecc485ed6411&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Approval objective&quot;,&quot;name&quot;:&quot;Objective&quot;,&quot;isMultiline&quot;:true,&quot;isRequired&quot;:false,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e4157d41-c7c0-423c-90ea-9b31a9527bea&quot;,&quot;controlEditType&quot;:&quot;12&quot;,&quot;caption&quot;:&quot;Delegation permitted&quot;,&quot;name&quot;:&quot;IsAllowedToDelegate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntityId.Caption" Value="Обект" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntitySchemaUId.Caption" Value="Схема на обект" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntryPointId.Caption" Value="Входна точка" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ExtendedClientModule.Caption" Value="Разширяване на потребителски модул" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.InformationOnStep.Caption" Value="Информация за стъпка" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsAllowedToDelegate.Caption" Value="Делегирането е разрешено" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsRunning.Caption" Value="В процес на изпълнение" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Objective.Caption" Value="Цел на одобрението" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.OwnerId.Caption" Value="Собственик" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.PressedButtonCode.Caption" Value="Код на бутона, който потребителят е кликнал" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Recommendation.Caption" Value="Препоръка" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ShowExecutionPage.Caption" Value="Покажи автоматично страницата за изпълнение" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Caption" Value="Заглавие" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Value" Value="Ново одобрение" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.VisaOwner.Caption" Value="Одобрител" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Caption" Value="Получаване на одобрение на фактура" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.Invoice.Caption" Value="Фактура" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.IsAllowedToDelegate.Caption" Value="Делегирането е разрешено" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.IsPreviousVisaCounts.Caption" Value="Помисли за предишното одобрение" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.VisaObjective.Caption" Value="Цел на одобрението" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.VisaOwner.Caption" Value="Одобрител" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.VisaResult.Caption" Value="Резултат" />
+			<Item Name="BaseElements.ReadInvoice.Caption" Value="Прочети фактурата" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.CanReadUncommitedData.Caption" Value="Прочети необявените данни" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.ReadOwner.Caption" Value="Прочети собственика" />
+			<Item Name="BaseElements.ReadOwner.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadOwner.Parameters.CanReadUncommitedData.Caption" Value="Прочети необявените данни" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadOwner.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadOwner.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadOwner.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadOwner.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadOwner.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadOwner.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="Одобрението е анулирано или е възникнала грешка" />
+			<Item Name="BaseElements.Start.Caption" Value="Начало на процеса" />
+			<Item Name="BaseElements.Terminate1.Caption" Value="Край на процеса" />
+			<Item Name="Caption" Value="Одобрение на фактура" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="Одобрение на фактура" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.InvoiceAuthor.Caption" Value="Автор на фактура" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.BodyApproved.Caption" Value="BodyApproved" />
+			<Item Name="Parameters.BodyApproved.DisplayValue" Value="Фактура № {0} е одобрена." />
+			<Item Name="Parameters.BodyApproved.Value" Value="Фактура № {0} е одобрена." />
+			<Item Name="Parameters.BodyRejected.Caption" Value="BodyRejected" />
+			<Item Name="Parameters.BodyRejected.DisplayValue" Value="Одобрението за фактура № {0} е отхвърлено." />
+			<Item Name="Parameters.BodyRejected.Value" Value="Одобрението за фактура № {0} е отхвърлено." />
+			<Item Name="Parameters.EmailBody.Caption" Value="Имейл орган" />
+			<Item Name="Parameters.EmailSubject.Caption" Value="Тема на имейла" />
+			<Item Name="Parameters.RecordId.Caption" Value="RecordId" />
+			<Item Name="Parameters.SubjectApproved.Caption" Value="SubjectApproved" />
+			<Item Name="Parameters.SubjectApproved.DisplayValue" Value="Фактурата е одобрена" />
+			<Item Name="Parameters.SubjectApproved.Value" Value="Фактурата е одобрена" />
+			<Item Name="Parameters.SubjectRejected.Caption" Value="SubjectRejected" />
+			<Item Name="Parameters.SubjectRejected.DisplayValue" Value="Одобрението е отхвърлено" />
+			<Item Name="Parameters.SubjectRejected.Value" Value="Одобрението е отхвърлено" />
+		</Items>
+	</Group>
+</Resources>

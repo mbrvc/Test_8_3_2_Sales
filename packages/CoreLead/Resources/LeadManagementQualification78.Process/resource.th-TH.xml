@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="th-TH">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAccountScriptTask.Caption" Value="สร้างหรืออัพเดตข้อมูลลูกค้าตามผลการคัดกรองคุณภาพ" />
+			<Item Name="BaseElements.ChangeContactAccount.Caption" Value="เชื่อมโยงการติดต่อกับลูกค้า" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.DataSourceFilters.Caption" Value="ตัวกรองแหล่งข้อมูล" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.EntitySchemaUId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.IsMatchConditions.Caption" Value="ถ้าออบเจ็กต์ตรงกับเงื่อนไขต่อไปนี้" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.RecordColumnValues.Caption" Value="สร้างค่าของคอลัมน์" />
+			<Item Name="BaseElements.ChangeContactScriptTask.Caption" Value="สร้างหรืออัพเดตผู้ติดต่อตามผลการคัดกรองคุณภาพ" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Caption" Value="การคัดกรองคุณภาพผ่านหรือไม่ - ถูกต้อง" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.DataSourceFilters.Caption" Value="ตัวกรองแหล่งข้อมูล" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.EntitySchemaUId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.IsMatchConditions.Caption" Value="ถ้าออบเจ็กต์ตรงกับเงื่อนไขต่อไปนี้" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.RecordColumnValues.Caption" Value="สร้างค่าของคอลัมน์" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Caption" Value="ช่วงขั้นตอนของ lead - ส่งต่อให้ฝ่ายขาย" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.DataSourceFilters.Caption" Value="ตัวกรองแหล่งข้อมูล" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.EntitySchemaUId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.IsMatchConditions.Caption" Value="ถ้าออบเจ็กต์ตรงกับเงื่อนไขต่อไปนี้" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.RecordColumnValues.Caption" Value="สร้างค่าของคอลัมน์" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="ใช่" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="ไม่" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="ใช่" />
+			<Item Name="BaseElements.ExclusiveGatewayAccountConnection.Caption" Value="เชื่อมโยงผู้ติดต่อกับลูกค้าหรือไม่?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="มีการระบุ lead หรือไม่?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsQualificationPassed.Caption" Value="คุณสมบัติผ่านหรือไม่?" />
+			<Item Name="BaseElements.ExclusiveGatewayQualifiedAccount.Caption" Value="ลูกค้ามีอยู่หรือไม่?" />
+			<Item Name="BaseElements.LinkAccountToLead.Caption" Value="เชื่อมโยงบัญชีกับ lead" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.DataSourceFilters.Caption" Value="ตัวกรองแหล่งข้อมูล" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.EntitySchemaUId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.IsMatchConditions.Caption" Value="ถ้าออบเจ็กต์ตรงกับเงื่อนไขต่อไปนี้" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.RecordColumnValues.Caption" Value="สร้างค่าของคอลัมน์" />
+			<Item Name="BaseElements.LinkContactToLead.Caption" Value="เชื่อมโยงการติดต่อกับ lead" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.DataSourceFilters.Caption" Value="ตัวกรองแหล่งข้อมูล" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.EntitySchemaUId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.IsMatchConditions.Caption" Value="ถ้าออบเจ็กต์ตรงกับเงื่อนไขต่อไปนี้" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.RecordColumnValues.Caption" Value="สร้างค่าของคอลัมน์" />
+			<Item Name="BaseElements.QualifiedAccountExistsSequenceFlow.Caption" Value="ใช่" />
+			<Item Name="BaseElements.QualifiedContactExistsSequenceFlow.Caption" Value="ผู้ติดต่อมีอยู่" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="อ่านข้อมูล lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="ชื่อของคอลัมน์ฟังชั่นรวม" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="อ่านข้อมูลที่ไม่มีข้อผูกมัด" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="พิจารณาเวลาที่ใช้ในการกรอง" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="แหล่งข้อมูลของตัวกรอง" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="คอลัมน์ที่จะอ่าน" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="ประเภทฟังชั่นราวม" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="อย่าอ่านค่าที่แสดงของคอลัมน์การค้นหา" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="จำนวนของบันทึกที่จะอ่าน" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="ลำดับของคอลัมน์" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="อ่านก่อน" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="การรวบรวมบันทึก" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="จำนวนของบันทึก" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="รายการแรกของคอลเลคชั่นที่ส่งผล" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="คอลเลกชั่นที่ส่งผล" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="จำนวนของบันทึกที่อ่านแล้ว" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="ประเภทของผลลัพธ์" />
+			<Item Name="BaseElements.ReadSystemSettings.Caption" Value="อ่านการตั้งค่าระบบ" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.AggregationColumnName.Caption" Value="ชื่อของคอลัมน์ฟังชั่นรวม" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.CanReadUncommitedData.Caption" Value="อ่านข้อมูลที่ไม่มีข้อผูกมัด" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ConsiderTimeInFilter.Caption" Value="พิจารณาเวลาที่ใช้ในการกรอง" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.DataSourceFilters.Caption" Value="แหล่งข้อมูลของตัวกรอง" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.EntityColumnMetaPathes.Caption" Value="คอลัมน์ที่จะอ่าน" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.FunctionType.Caption" Value="ประเภทฟังชั่นราวม" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.IgnoreDisplayValues.Caption" Value="อย่าอ่านค่าที่แสดงของคอลัมน์การค้นหา" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.NumberOfRecords.Caption" Value="จำนวนของบันทึกที่จะอ่าน" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.OrderInfo.Caption" Value="ลำดับของคอลัมน์" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ReadSomeTopRecords.Caption" Value="อ่านก่อน" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultCompositeObjectList.Caption" Value="การรวบรวมบันทึก" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultCount.Caption" Value="จำนวนของบันทึก" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultDateTimeFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultEntity.Caption" Value="รายการแรกของคอลเลคชั่นที่ส่งผล" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultEntityCollection.Caption" Value="คอลเลกชั่นที่ส่งผล" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultFloatFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultIntegerFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultRowsCount.Caption" Value="จำนวนของบันทึกที่อ่านแล้ว" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultType.Caption" Value="ประเภทของผลลัพธ์" />
+			<Item Name="BaseElements.TerminateQualified.Caption" Value="lead มีคุณสมบัติ" />
+			<Item Name="Caption" Value="การคัดกรองคุณภาพ lead 7.8.0" />
+			<Item Name="LaneSets.LeadQualificationProcess.Caption" Value="กระบวนการคัดกรองคุณภาพ lead" />
+			<Item Name="LaneSets.LeadQualificationProcess.Lanes.LeadQualification.Caption" Value="การคัดกรองคุณภาพ lead" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.AccountId.Caption" Value="มีคุณสมบัติเป็นลูกค้า" />
+			<Item Name="Parameters.ContactId.Caption" Value="มีคุณสมบัติเป็นผู้ติดต่อ" />
+			<Item Name="Parameters.CreateAccountOnQualification.Caption" Value="สร้างบัญชีใหม่ตามการคัดกรองคุณสมบัติของ lead" />
+			<Item Name="Parameters.CreateAccountOnQualification.DisplayValue" Value="[#อ่านการตั้งค่าระบบ.รายการแรกของคอลเลกชั่นที่มีผล.ค่าตรรกะ#]" />
+			<Item Name="Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="Parameters.LeadAccountCategory.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.หมวดหมู่#]" />
+			<Item Name="Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="Parameters.LeadAccountId.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.บัญชี#]" />
+			<Item Name="Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="Parameters.LeadAccountName.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ชื่อลูกค้า#]" />
+			<Item Name="Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="Parameters.LeadAddress.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ถนน#]" />
+			<Item Name="Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="Parameters.LeadAddressType.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ประเภทที่อยู่#]" />
+			<Item Name="Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="Parameters.LeadAnnualRevenue.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.รายได้ทั้งปี#]" />
+			<Item Name="Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="Parameters.LeadBusinessPhone.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.โทรศัพท์ธุรกิจ#]" />
+			<Item Name="Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="Parameters.LeadCity.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.เมือง#]" />
+			<Item Name="Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="Parameters.LeadContactId.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ที่ติดต่อ#]" />
+			<Item Name="Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="Parameters.LeadContactName.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ชื่อผู้ติดต่อ#]" />
+			<Item Name="Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="Parameters.LeadCountry.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ประเทศ#]" />
+			<Item Name="Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="Parameters.LeadDear.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.คำลงท้าย#]" />
+			<Item Name="Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="Parameters.LeadDecisionRole.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.บทบาทหน้าที่#]" />
+			<Item Name="Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="Parameters.LeadDepartment.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ฝ่าย#]" />
+			<Item Name="Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="Parameters.LeadEmail.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.อีเมล#]" />
+			<Item Name="Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="Parameters.LeadEmployeesNumber.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.จำนวนของพนักงาน#]" />
+			<Item Name="Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="Parameters.LeadFax.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.แฟกซ์#]" />
+			<Item Name="Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="Parameters.LeadFullJobTitle.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ชื่อเต็มของงาน#]" />
+			<Item Name="Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="Parameters.LeadGender.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.เพศ#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="Parameters.LeadIndustry.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.อุตสาหกรรม#]" />
+			<Item Name="Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="Parameters.LeadJob.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.ชื่องาน#]" />
+			<Item Name="Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="Parameters.LeadMobilePhone.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.โทรศัพท์มือถือ#]" />
+			<Item Name="Parameters.LeadOwner.Caption" Value="LeadOwner" />
+			<Item Name="Parameters.LeadOwner.DisplayValue" Value="[#Read lead data.First item of resulting collection.Owner#]" />
+			<Item Name="Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="Parameters.LeadOwnership.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.เอนทิตีธุรกิจ#]" />
+			<Item Name="Parameters.LeadQualificationPassed.Caption" Value="LeadQualificationPassed" />
+			<Item Name="Parameters.LeadQualificationPassed.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.คุณสมบัติผ่าน#]" />
+			<Item Name="Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="Parameters.LeadRegion.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.อำเภอ/จังหวัด#]" />
+			<Item Name="Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="Parameters.LeadSalutation.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.คำลงท้าย#]" />
+			<Item Name="Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="Parameters.LeadWebsite.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.เวป#]" />
+			<Item Name="Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="Parameters.LeadZip.DisplayValue" Value="[#อ่านข้อมูล lead.รายการแรกของคอลเลกชั่นที่มีผล.รหัสไปรษณีย์#]" />
+		</Items>
+	</Group>
+</Resources>

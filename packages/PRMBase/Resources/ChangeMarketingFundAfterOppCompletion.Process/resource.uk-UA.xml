@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddCashflow.Caption" Value="Додати операцію" />
+			<Item Name="BaseElements.AddCashflow.Parameters.DataSourceFilters.Caption" Value="Фільтри джерела даних" />
+			<Item Name="BaseElements.AddCashflow.Parameters.EntitySchemaId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.AddCashflow.Parameters.FilterEntitySchemaId.Caption" Value="Об'єкт вибірки" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordAddMode.Caption" Value="Режим додавання записів" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordDefValues.Caption" Value="Значення полів" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordId.Caption" Value="Id створеного запису" />
+			<Item Name="BaseElements.AddOperationReadFeature.Caption" Value="Прочитати функціональність синхронізації прожажу і операції" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.ConditionalSequenceFlow10.Caption" Value="Необхідно додати операцію" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Функціональність синхронізації продажу і операції включено" />
+			<Item Name="BaseElements.ConditionalSequenceFlow6.Caption" Value="Функціональність синхронізації продажу і операції включено" />
+			<Item Name="BaseElements.DeleteCashflow.Caption" Value="Видалити пов'язану операцію" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Фільтри джерела даних" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Об'єкт повинен відповідати умовам" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Caption" Value="Прочитати функціональність синхронізації прожажу і операції" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Caption" Value="Видалити операцію" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Фільтри джерела даних" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Об'єкт повинен відповідати умовам" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Встановити ідентифікатор продажу" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Встановити ідентифікатор продажу" />
+			<Item Name="BaseElements.OppAdded.Caption" Value="Продаж додано" />
+			<Item Name="BaseElements.OppAdded.Parameters.RecordId.Caption" Value="Унікальний ідентифікатор запису" />
+			<Item Name="BaseElements.OppDeleted.Caption" Value="Продаж видалено" />
+			<Item Name="BaseElements.OppDeleted.Parameters.RecordId.Caption" Value="Унікальний ідентифікатор запису" />
+			<Item Name="BaseElements.OppEdited.Caption" Value="Продаж змінено" />
+			<Item Name="BaseElements.OppEdited.Parameters.RecordId.Caption" Value="Унікальний ідентифікатор запису" />
+			<Item Name="BaseElements.ReadMarketingFund.Caption" Value="Читати дані маркетингового фонду" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="Читати дані продажу" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.ReadPartnership.Caption" Value="Читати дані партнерства" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Caption" Value="Читати параметр маркетингового фонду партнера" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="Caption" Value="Змінити маркетинговий фонд після додавання продажу" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Доріжка 1" />
+			<Item Name="NotificationCaption.Caption" Value="Заголовок екземпляру процесу" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Parameters.DebitTransactionType.Caption" Value="Тип видаткової операції" />
+			<Item Name="Parameters.DebitTransactionType.DisplayValue" Value="new Guid(&quot;BC975A02-CFFE-4DC6-A136-DDD0219C711A&quot;)" />
+			<Item Name="Parameters.OpportunityId.Caption" Value="Ідентифікатор продажу" />
+			<Item Name="Parameters.OpportunityUid.Caption" Value="Uid схеми продажів" />
+			<Item Name="Parameters.OpportunityUid.DisplayValue" Value="new Guid(&quot;AE46FB87-C02C-4AE8-AD31-A923CDD994CF&quot;)" />
+		</Items>
+	</Group>
+</Resources>

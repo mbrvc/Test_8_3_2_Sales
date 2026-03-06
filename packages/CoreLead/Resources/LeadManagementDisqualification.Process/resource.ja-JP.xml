@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ja-JP">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="連絡先として認定されたリード" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="リード管理プロセスからリードを除外" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="リードステージが変更されました" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="連絡先の読込" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="リードを読み込む" />
+			<Item Name="Caption" Value="リード失格" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="リード失格" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="認証プロセスの識別子" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

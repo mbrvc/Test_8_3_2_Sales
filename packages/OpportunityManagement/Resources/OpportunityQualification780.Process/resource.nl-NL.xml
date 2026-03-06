@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="nl-NL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Presentatie voorbereiden" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Presentatie voorbereiden" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Presentatie voorbereiden" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Bel de klant om feedback te krijgen en overeenstemming te bereiken over de presentatie" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Klant bellen: interesse bepalen, presentatie regelen" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Klant bellen: interesse bepalen, presentatie regelen" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Stel fase in op presentatie" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Voltooid" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Geplande vergadering" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Bel later" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Toon pagina klantoproep" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Verkoopkans fase was gewijzigd, maar niet naar Kwalificatie" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Voer de verkoopkansdetails in" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Voer de verkoopkansdetails in" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Voer de verkoopkansdetails in" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Lees verkoopkans gegevens" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Verkoopkans fase aangepast naar Kwalificatie" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Afbreken" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Start presentatie proces" />
+			<Item Name="Caption" Value="Qualification v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Laan 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Open meteen klantoproep pagina" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="fout" />
+		</Items>
+	</Group>
+</Resources>

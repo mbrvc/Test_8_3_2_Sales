@@ -1,0 +1,27 @@
+﻿{
+  "Descriptor": {
+    "UId": "e8689230-27b1-4f48-a395-adb81cbc07b3",
+    "PackageVersion": "7.8.0",
+    "Name": "MLLeadScoring",
+    "ModifiedOnUtc": "\/Date(1732030536000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "689fd58d-357b-4882-a93c-b72f0e56738d",
+        "PackageVersion": "7.8.0",
+        "Name": "Lead"
+      },
+      {
+        "UId": "c23745e0-6733-1fc6-1dd7-ca9898fc0ed6",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtMLLeadScoring",
+        "Type": 1
+      },
+      {
+        "UId": "ca913451-6567-42ea-a53d-63b841c80e2b",
+        "PackageVersion": "7.8.0",
+        "Name": "MLScoring"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pt-BR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AttachLeadToProcessScriptTask.Caption" Value="Vincular o Lead ao processo" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Caption" Value="Aguardar vendas" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.ConditionalFlowAwaitingSales.Caption" Value="Aguardando vendas" />
+			<Item Name="BaseElements.ConditionalFlowDistribution.Caption" Value="Distribuição" />
+			<Item Name="BaseElements.ConditionalFlowHandoff.Caption" Value="Qualificado para vendas" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Desanexar o Lead do processo" />
+			<Item Name="BaseElements.DistributionSubProcess.Caption" Value="Distribuir" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.CreateReminder.Caption" Value="Criar lembrete para proprietário" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.NotificationTemplate.Caption" Value="Modelo de lembretes" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ResponsibleId.Caption" Value="Proprietário do Lead" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="BaseElements.ExclusiveGatewayStage.Caption" Value="Em que estágio o Lead está?" />
+			<Item Name="BaseElements.HandoffSubProcess.Caption" Value="Avançar para a qualificação para vendas" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.FeedMessage.Caption" Value="FeedMessage" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.OpenTaskPage.Caption" Value="OpenTaskPage" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.UsePreconfiguredPage.Caption" Value="Usar uma página pré-configurada" />
+			<Item Name="BaseElements.QualificationSubProcess.Caption" Value="Qualificar" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.AccountId.Caption" Value="Qualificado como conta" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.ContactId.Caption" Value="Qualificado como contato" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.CreateAccountOnQualification.Caption" Value="Criar uma nova conta na qualificação de Leads" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwner.Caption" Value="LeadOwner" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadQualificationPassed.Caption" Value="LeadQualificationPassed" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Ler os dados do Lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Nome da coluna de função agregada" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Ler os dados não confirmados" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Considerar o tempo nos filtros" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Fonte de dados dos filtros" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Colunas a serem lidas" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Tipo de função agregada" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Não ler os valores exibidos das colunas da pesquisa" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Número de registros a serem lidos" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Ordem das colunas" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Ler o primeiro" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Coleção de registros" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Número de registros" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Resultado da função" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Primeiro item da coleção resultante" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Coleção resultante" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Resultado da função" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Resultado da função" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Número de registros lidos" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Tipo de resultado" />
+			<Item Name="Caption" Value="Gerenciamento de Leads 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Caption" Value="Processo de gerenciamento de Leads 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Lanes.LeadManagementLane.Caption" Value="Gerenciamento de Leads 7.8.0" />
+			<Item Name="NotificationCaption.Caption" Value="Gerenciamento de Leads 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="falso" />
+		</Items>
+	</Group>
+</Resources>

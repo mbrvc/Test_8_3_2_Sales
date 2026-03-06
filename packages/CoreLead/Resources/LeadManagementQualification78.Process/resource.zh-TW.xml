@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAccountScriptTask.Caption" Value="根據資格結果建立或更新企業" />
+			<Item Name="BaseElements.ChangeContactAccount.Caption" Value="將聯絡人連結到企業" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.DataSourceFilters.Caption" Value="資料來源篩選器" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.IsMatchConditions.Caption" Value="如果物件符合以下條件" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.RecordColumnValues.Caption" Value="設定欄值" />
+			<Item Name="BaseElements.ChangeContactScriptTask.Caption" Value="根據資格結果建立或更新聯絡人" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Caption" Value="資格是否通過 - true" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.DataSourceFilters.Caption" Value="資料來源篩選器" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.IsMatchConditions.Caption" Value="如果物件符合以下條件" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.RecordColumnValues.Caption" Value="設定欄值" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Caption" Value="主導階段 - 移轉至銷售" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.DataSourceFilters.Caption" Value="資料來源篩選器" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.IsMatchConditions.Caption" Value="如果物件符合以下條件" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.RecordColumnValues.Caption" Value="設定欄值" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="是" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="沒有" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="是" />
+			<Item Name="BaseElements.ExclusiveGatewayAccountConnection.Caption" Value="將聯絡人連結到企業？" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="是否指定含鉛量？" />
+			<Item Name="BaseElements.ExclusiveGatewayIsQualificationPassed.Caption" Value="資格是否通過？" />
+			<Item Name="BaseElements.ExclusiveGatewayQualifiedAccount.Caption" Value="企業存在？" />
+			<Item Name="BaseElements.LinkAccountToLead.Caption" Value="將企業連結到潛在客戶" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.DataSourceFilters.Caption" Value="資料來源篩選器" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.IsMatchConditions.Caption" Value="如果物件符合以下條件" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.RecordColumnValues.Caption" Value="設定欄值" />
+			<Item Name="BaseElements.LinkContactToLead.Caption" Value="將聯絡人連結至潛在客戶" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.DataSourceFilters.Caption" Value="資料來源篩選器" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.IsMatchConditions.Caption" Value="如果物件符合以下條件" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.RecordColumnValues.Caption" Value="設定欄值" />
+			<Item Name="BaseElements.QualifiedAccountExistsSequenceFlow.Caption" Value="是" />
+			<Item Name="BaseElements.QualifiedContactExistsSequenceFlow.Caption" Value="存在聯絡人" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="讀取潛在商機數據" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="聚合功能列名稱" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="讀取未承諾的資料" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="考慮篩選器中的時間" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="篩選器的資料來源" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="要讀取的欄位" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="聚合功能類型" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="不讀取查詢列的顯示值" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="要讀取的記錄數量" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="欄位順序" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="首先讀取" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="收集記錄" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="記錄數量" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="結果收集的第一個項目" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="結果收集" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="讀取的記錄數量" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="結果類型" />
+			<Item Name="BaseElements.ReadSystemSettings.Caption" Value="讀取系統設定" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.AggregationColumnName.Caption" Value="聚合功能列名稱" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.CanReadUncommitedData.Caption" Value="讀取未承諾的資料" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ConsiderTimeInFilter.Caption" Value="考慮篩選器中的時間" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.DataSourceFilters.Caption" Value="篩選器的資料來源" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.EntityColumnMetaPathes.Caption" Value="要讀取的欄位" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.FunctionType.Caption" Value="聚合功能類型" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.IgnoreDisplayValues.Caption" Value="不讀取查詢列的顯示值" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.NumberOfRecords.Caption" Value="要讀取的記錄數量" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.OrderInfo.Caption" Value="欄位順序" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ReadSomeTopRecords.Caption" Value="首先讀取" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultCompositeObjectList.Caption" Value="收集記錄" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultCount.Caption" Value="記錄數量" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultDateTimeFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultEntity.Caption" Value="結果收集的第一個項目" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultEntityCollection.Caption" Value="結果收集" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultFloatFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultIntegerFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultRowsCount.Caption" Value="讀取的記錄數量" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultType.Caption" Value="結果類型" />
+			<Item Name="BaseElements.TerminateQualified.Caption" Value="符合條件的潛在客戶" />
+			<Item Name="Caption" Value="潛在商機資格 7.8.0" />
+			<Item Name="LaneSets.LeadQualificationProcess.Caption" Value="潛在客戶資格審核流程" />
+			<Item Name="LaneSets.LeadQualificationProcess.Lanes.LeadQualification.Caption" Value="領導資格" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.AccountId.Caption" Value="符合帳戶資格" />
+			<Item Name="Parameters.ContactId.Caption" Value="符合聯絡人資格" />
+			<Item Name="Parameters.CreateAccountOnQualification.Caption" Value="根據潛在客戶資格建立新企業" />
+			<Item Name="Parameters.CreateAccountOnQualification.DisplayValue" Value="[#Read system settings.First item of resulting collection.Logic value#]" />
+			<Item Name="Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="Parameters.LeadAccountCategory.DisplayValue" Value="[#Read lead data.First item of resulting collection.Category#]" />
+			<Item Name="Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="Parameters.LeadAccountId.DisplayValue" Value="[#Read lead data.First item of resulting collection.Account#]" />
+			<Item Name="Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="Parameters.LeadAccountName.DisplayValue" Value="[#Read lead data.First item of resulting collection.Account name#]" />
+			<Item Name="Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="Parameters.LeadAddress.DisplayValue" Value="[#Read lead data.First item of resulting collection.Street#]" />
+			<Item Name="Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="Parameters.LeadAddressType.DisplayValue" Value="[#Read lead data.First item of resulting collection.Address type#]" />
+			<Item Name="Parameters.LeadAnnualRevenue.Caption" Value="領先年收入" />
+			<Item Name="Parameters.LeadAnnualRevenue.DisplayValue" Value="[#Read lead data.First item of resulting collection.Annual revenue#]" />
+			<Item Name="Parameters.LeadBusinessPhone.Caption" Value="領導商務電話" />
+			<Item Name="Parameters.LeadBusinessPhone.DisplayValue" Value="[#Read lead data.First item of resulting collection.Business phone#]" />
+			<Item Name="Parameters.LeadCity.Caption" Value="利德城" />
+			<Item Name="Parameters.LeadCity.DisplayValue" Value="[#Read lead data.First item of resulting collection.City#]" />
+			<Item Name="Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="Parameters.LeadContactId.DisplayValue" Value="[#Read lead data.First item of resulting collection.Contact#]" />
+			<Item Name="Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="Parameters.LeadContactName.DisplayValue" Value="[#Read lead data.First item of resulting collection.Contact name#]" />
+			<Item Name="Parameters.LeadCountry.Caption" Value="領先國家" />
+			<Item Name="Parameters.LeadCountry.DisplayValue" Value="[#Read lead data.First item of resulting collection.Country#]" />
+			<Item Name="Parameters.LeadDear.Caption" Value="領導親愛的" />
+			<Item Name="Parameters.LeadDear.DisplayValue" Value="[#Read lead data.First item of resulting collection.Recipient's name#]" />
+			<Item Name="Parameters.LeadDecisionRole.Caption" Value="領導決策角色" />
+			<Item Name="Parameters.LeadDecisionRole.DisplayValue" Value="[#Read lead data.First item of resulting collection.Role#]" />
+			<Item Name="Parameters.LeadDepartment.Caption" Value="牽頭部門" />
+			<Item Name="Parameters.LeadDepartment.DisplayValue" Value="[#Read lead data.First item of resulting collection.Department#]" />
+			<Item Name="Parameters.LeadEmail.Caption" Value="領導信箱" />
+			<Item Name="Parameters.LeadEmail.DisplayValue" Value="[#Read lead data.First item of resulting collection.Email#]" />
+			<Item Name="Parameters.LeadEmployeesNumber.Caption" Value="領導員工人數" />
+			<Item Name="Parameters.LeadEmployeesNumber.DisplayValue" Value="[#Read lead data.First item of resulting collection.No. of employees#]" />
+			<Item Name="Parameters.LeadFax.Caption" Value="領先傳真" />
+			<Item Name="Parameters.LeadFax.DisplayValue" Value="[#Read lead data.First item of resulting collection.Fax#]" />
+			<Item Name="Parameters.LeadFullJobTitle.Caption" Value="領導完整職務" />
+			<Item Name="Parameters.LeadFullJobTitle.DisplayValue" Value="[#Read lead data.First item of resulting collection.Full job title#]" />
+			<Item Name="Parameters.LeadGender.Caption" Value="領先性別" />
+			<Item Name="Parameters.LeadGender.DisplayValue" Value="[#Read lead data.First item of resulting collection.Gender#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="潛在客戶" />
+			<Item Name="Parameters.LeadIndustry.Caption" Value="鉛業" />
+			<Item Name="Parameters.LeadIndustry.DisplayValue" Value="[#Read lead data.First item of resulting collection.Industry#]" />
+			<Item Name="Parameters.LeadJob.Caption" Value="領導職位" />
+			<Item Name="Parameters.LeadJob.DisplayValue" Value="[#Read lead data.First item of resulting collection.Job title#]" />
+			<Item Name="Parameters.LeadMobilePhone.Caption" Value="領先行動電話" />
+			<Item Name="Parameters.LeadMobilePhone.DisplayValue" Value="[#Read lead data.First item of resulting collection.Mobile phone#]" />
+			<Item Name="Parameters.LeadOwner.Caption" Value="LeadOwner" />
+			<Item Name="Parameters.LeadOwner.DisplayValue" Value="[#Read lead data.First item of resulting collection.Owner#]" />
+			<Item Name="Parameters.LeadOwnership.Caption" Value="領先所有權" />
+			<Item Name="Parameters.LeadOwnership.DisplayValue" Value="[#Read lead data.First item of resulting collection.Business entity#]" />
+			<Item Name="Parameters.LeadQualificationPassed.Caption" Value="領導資格通過" />
+			<Item Name="Parameters.LeadQualificationPassed.DisplayValue" Value="[#Read lead data.First item of resulting collection.Qualification passed#]" />
+			<Item Name="Parameters.LeadRegion.Caption" Value="領先區域" />
+			<Item Name="Parameters.LeadRegion.DisplayValue" Value="[#Read lead data.First item of resulting collection.State/province#]" />
+			<Item Name="Parameters.LeadSalutation.Caption" Value="領導稱呼" />
+			<Item Name="Parameters.LeadSalutation.DisplayValue" Value="[#Read lead data.First item of resulting collection.Salutation#]" />
+			<Item Name="Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="Parameters.LeadWebsite.DisplayValue" Value="[#Read lead data.First item of resulting collection.Web#]" />
+			<Item Name="Parameters.LeadZip.Caption" Value="鉛拉鍊" />
+			<Item Name="Parameters.LeadZip.DisplayValue" Value="[#Read lead data.First item of resulting collection.ZIP/postal code#]" />
+		</Items>
+	</Group>
+</Resources>

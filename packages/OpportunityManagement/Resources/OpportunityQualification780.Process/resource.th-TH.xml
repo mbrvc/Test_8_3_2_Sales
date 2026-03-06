@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="th-TH">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="จัดเตรียมการนำเสนอ" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="จัดเตรียมการนำเสนอ" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="จัดเตรียมการนำเสนอ" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="โทรถึงลูกค้าเพื่อรับฟีดแบ็ค และกาารเห็นชอบเกี่ยวกับการนำเสนอ" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="การโทรหาลูกค้า: ระบุความสนใจ, จัดให้มีการนำเสนอ" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="การโทรหาลูกค้า: ระบุความสนใจ, จัดให้มีการนำเสนอ" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="ตั้งค่าช่วงขั้นตอนเป็น การนำเสนอ" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="แล้วเสร็จ" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="การประชุมที่กำหนดเวลา" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="โทรภายหลัง" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="แสดงหน้าการโทรกับลูกค้า" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="ฃ่วงขั้นตอนของ Opportunity ถูกปรับแก้ แต่ยังไม่ถึงขั้นการคัดกรองคุณสมบัติ" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="ไอดีของบันทึก" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="ป้อนรายละเอียดของ opportunity" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="ไม่มี" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="ป้อนรายละเอียดของ opportunity" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="ป้อนรายละเอียดของ opportunity" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="อ่านข้อมูล opportunity" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="ช่วงขั้นตอนของ opportunity แก้เป็น การคัดกรองคุณสมบัติ" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="ไอดีของบันทึก" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="สิ้นสุด" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="เริ่มกระบวนการนำเสนอ" />
+			<Item Name="Caption" Value="การคัดกรองคุณสมบัติ v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="ช่องทาง 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="เปิดหน้าการโทรถึงลูกค้าเดี๋ยวนี้" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="ผิด" />
+		</Items>
+	</Group>
+</Resources>

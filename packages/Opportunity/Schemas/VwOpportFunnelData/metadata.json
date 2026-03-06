@@ -1,0 +1,778 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "EntitySchemaManager",
+      "UId": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+      "A2": "VwOpportFunnelData",
+      "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "3e884542-e958-4f64-b6de-a1b587b3b7e5",
+      "B8": "7.6.0.0",
+      "EG1": {
+        "UId": "2a016e2d-5415-44ab-bdef-6642a995d25f",
+        "A2": "VwOpportFunnelDataEventsProcess",
+        "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+        "B1": [
+          {
+            "UId": "c0d8bba4-dffd-407d-80c4-96eab1dee3b7",
+            "A2": "TryProcessComplete",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "C1": "void",
+            "C4": "var processEngine = UserConnection.ProcessEngine;\nvar processColumnName = Entity.Schema.Columns.FindByName(processEngine.ProcessListenersColumnName);\nint processColumnValue = 0;\nif (processColumnName != null && Entity.IsColumnValueLoaded(processColumnName)) {\n\tprocessColumnValue = Entity.GetTypedColumnValue<int>(processColumnName);\n}\nif ((processColumnValue & (int)changeType) != 0) {\n\tvar processListeners = new Collection<ProcessListener>();\n\tvar select =\n\t\tnew Select(UserConnection)\n\t\t\t.Column(\"Id\")\n\t\t\t.Column(\"ProcessElementId\")\n\t\t\t.Column(\"ConditionData\")\n\t\t\t.Column(\"ChangedColumns\")\n\t\t\t.Column(\"RecordChangeType\")\n\t\t.From(ProcessEngine.SysEntityCommonPrcElSchemaName)\n\t\t.Where(\"RecordId\").IsEqual(Column.Parameter(Entity.PrimaryColumnValue))\n\t\t.And(\"RecordChangeType\").IsEqual(Column.Parameter((int)changeType)) as Select;\n\tusing (var dbExecutor = UserConnection.EnsureDBConnection()) {\n\t\tusing (IDataReader dr = select.ExecuteReader(dbExecutor)) {\n\t\t\twhile (dr.Read()) {\n\t\t\t\tstring changedColumns = dr.GetString(dr.GetOrdinal(\"ChangedColumns\"));\n\t\t\t\tif (!IsChangedColumnsMatch(changedColumns)) {\n\t\t\t\t\tcontinue;\n\t\t\t\t}\n\t\t\t\tGuid processElementId = UserConnection.DBTypeConverter.DBValueToGuid(\n\t\t\t\t\tdr[dr.GetOrdinal(\"ProcessElementId\")]);\n\t\t\t\tstring conditionData = dr.GetString(dr.GetOrdinal(\"ConditionData\"));\n\t\t\t\tint recordChangeType = UserConnection.DBTypeConverter.DBValueToInt(\n\t\t\t\t\tdr[dr.GetOrdinal(\"RecordChangeType\")]);\n\t\t\t\tEntityChangeType entityChangeType = (EntityChangeType)recordChangeType;\n\t\t\t\tprocessListeners.Add(new ProcessListener() {\n\t\t\t\t\t\tId = processElementId,\n\t\t\t\t\t\tConditionData = conditionData,\n\t\t\t\t\t\tChangedColumns = changedColumns,\n\t\t\t\t\t\tRecordChangetype = entityChangeType\n\t\t\t\t\t});\n\t\t\t}\n\t\t}\n\t}\n\tProcessListeners = processListeners;\n}\nvar processSchemaListeners = new Collection<ProcessSchemaListener>();\nList<ProcessSchemaListener> sysEntityPrcStartEvents;\nbool startEventsExists =\n\tprocessEngine.SysEntityPrcStartEvents.TryGetValue(Entity.Schema.UId, out sysEntityPrcStartEvents);\nif (startEventsExists) {\n\tforeach(var sysEntityPrcStartEvent in sysEntityPrcStartEvents) {\n\t\tif (sysEntityPrcStartEvent.RecordChangetype != changeType) {\n\t\t\tcontinue;\n\t\t}\n\t\tif (IsChangedColumnsMatch(sysEntityPrcStartEvent.ChangedColumns)) {\n\t\t\tprocessSchemaListeners.Add(sysEntityPrcStartEvent);\n\t\t}\n\t}\n}\nProcessSchemaListeners = processSchemaListeners;",
+            "C6": [],
+            "C7": [
+              {
+                "UId": "fa0b30df-b93a-4d5d-81fa-67f03498b18a",
+                "A2": "changeType",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "AA2": "EntityChangeType"
+              }
+            ]
+          },
+          {
+            "UId": "17949479-4e70-4e31-a9f7-fa66642f5d70",
+            "A2": "IsConditionDataMatch",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "C1": "bool",
+            "C4": "if (string.IsNullOrEmpty(conditionData)) {\r\n\treturn true;\r\n}\r\nvar jsonConverter = new DataSourceFiltersJsonConverter(UserConnection, Entity.Schema);\r\njsonConverter.PreventRegisteringClientScript = true;\r\nDataSourceFilterCollection filterCollection;\r\ntry {\r\n\tfilterCollection = Json.Deserialize(conditionData, typeof(DataSourceFilterCollection), new List<JsonConverter> { jsonConverter }) as DataSourceFilterCollection;\r\n} catch {\r\n\tvar oldConditionData = ConditionData.Deserialize(conditionData);\r\n\tbool oldConditionCompleted = oldConditionData == null || oldConditionData.Count == 0;\r\n\tif (!oldConditionCompleted) {\r\n\t\tforeach (var condition in oldConditionData) {\r\n\t\t\toldConditionCompleted = Entity.GetColumnValue(Entity.Schema.Columns.GetByUId(condition.Key)).Equals(condition.Value);\r\n\t\t\tif (oldConditionCompleted) {\r\n\t\t\t\tbreak;\r\n\t\t\t}\r\n\t\t}\r\n\t}\r\n\treturn oldConditionCompleted;\r\n}\r\nif (filterCollection != null) {\r\n\tvar esq = new EntitySchemaQuery(Entity.Schema);\r\n\tesq.AddColumn(Entity.Schema.PrimaryColumn.Name);\r\n\tesq.Filters.Add(filterCollection.ToEntitySchemaQueryFilterCollection(esq));\r\n\tvar entity = esq.GetEntity(UserConnection, Entity.PrimaryColumnValue);\r\n\treturn entity != null;\r\n}\r\nreturn true;",
+            "C6": [],
+            "C7": [
+              {
+                "UId": "2809aebd-1fa6-491b-92f0-9753f8acb2a8",
+                "A2": "conditionData",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "AA2": "string"
+              }
+            ]
+          },
+          {
+            "UId": "78f61ec9-4082-4591-8a60-4d04f119d4d0",
+            "A2": "IsChangedColumnsMatch",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "C1": "bool",
+            "C4": "if (string.IsNullOrEmpty(changedColumns)) {\n\treturn true;\n}\nvar changedColumnsMetaPaths = JsonConvert.DeserializeObject<Collection<string>>(changedColumns);\nforeach(var columnMetaPath in changedColumnsMetaPaths){\n\tvar changedColumn = Entity.Schema.GetSchemaColumnByMetaPath(columnMetaPath);\n\tforeach (var columnValue in Entity.GetChangedColumnValues()) {\n\t\tif (Guid.Equals(columnValue.Column.UId, changedColumn.UId)) {\n\t\t\treturn true;\n\t\t}\n\t}\n}\nreturn false;",
+            "C6": [],
+            "C7": [
+              {
+                "UId": "58969596-6572-4f51-85df-af7731748523",
+                "A2": "changedColumns",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "AA2": "string"
+              }
+            ]
+          },
+          {
+            "UId": "b7ab00fa-78f2-45c8-bfbd-45c87419f931",
+            "A2": "ProcessCompleteExecuting",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "C1": "void",
+            "C4": "var processEngine = UserConnection.ProcessEngine;\r\nvar processListeners = (Collection<ProcessListener>)ProcessListeners;\r\nvar processSchemaListeners = (Collection<ProcessSchemaListener>)ProcessSchemaListeners;\r\nbool nextPrcElReady = false;\r\nif (processListeners != null) {\r\n\tvar listenersConditionMatched = new Collection<ProcessListener>();\r\n\tforeach (var processListener in processListeners) {\r\n\t\t//// ÐŸÑ€Ð¾Ð²ÐµÐºÐ° Ð½Ð° ÑÐ¾Ð¾Ñ‚Ð²ÐµÑ‚ÑÐ²Ð¸Ðµ ÑƒÑÐ»Ð¾Ð²Ð¸ÑÐ¼ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÑÐµÑ‚ÑÑ Ð² Ð¿ÐµÑ€Ð²ÑƒÑŽ Ð¾Ñ‡ÐµÑ€ÐµÐ´ÑŒ,\r\n\t\t//// Ñ‚.Ðº. Ð‘ÐŸ Ð¼Ð¾Ð¶ÐµÑ‚ Ð¸Ð·Ð¼ÐµÐ½ÑÑ‚ÑŒ Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸Ñ Ð¿Ð¾Ð»ÐµÐ¹ Ñ‚ÐµÐºÑƒÑ‰ÐµÐ¹ Entity Ð² Ñ…Ð¾Ð´Ðµ ÑÐ²Ð¾ÐµÐ³Ð¾ Ð²Ñ‹Ð¿Ð¾Ð»Ð½ÐµÐ½Ð¸Ñ\r\n\t\tif (IsConditionDataMatch(processListener.ConditionData)) {\r\n\t\t\tlistenersConditionMatched.Add(processListener);\r\n\t\t}\r\n\t}\r\n\tforeach (var processListener in listenersConditionMatched) {\r\n\t\tvar entityChangeType = processListener.RecordChangetype;\r\n\t\tprocessListeners.Remove(processListener);\r\n\t\tprocessEngine.RemoveProcessListener(Entity.PrimaryColumnValue, Entity.Schema.UId,\r\n\t\t\tprocessListener.Id, entityChangeType);\r\n\t\ttry {\r\n\t\t\tif (processEngine.CompleteExecuting(processListener.Id, Entity)) {\r\n\t\t\t\tif (!nextPrcElReady) {\r\n\t\t\t\t\tnextPrcElReady = GetNextPrcElReadyPropertyValue(Entity);\r\n\t\t\t\t}\r\n\t\t\t\tcontinue;\r\n\t\t\t}\r\n\t\t} catch {\r\n\t\t\t//// ÐŸÑƒÑÑ‚Ð¾Ð¹ Ð±Ð»Ð¾Ðº catch Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½ ÑÐ¿ÐµÑ†Ð¸Ð°Ð»ÑŒÐ½Ð¾, Ð´Ð»Ñ Ñ‚Ð¾Ð³Ð¾ Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¾Ñ‚Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ð»Ð¸ Ð²ÑÐµ Ð¿Ð¾Ð´Ð¿Ð¸ÑÑ‡Ð¸ÐºÐ¸ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ Ð¾Ð±ÑŠÐµÐºÑ‚Ð°,\r\n\t\t\tcontinue;\r\n\t\t}\r\n\t\t//// Ð•ÑÐ»Ð¸ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ð¿Ð¾ ÐºÐ°ÐºÐ¾Ð¹-Ñ‚Ð¾ Ð¿Ñ€Ð¸Ñ‡Ð¸Ð½Ðµ Ð½Ðµ Ð¾Ñ‚Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ð», Ð²Ð¾Ð·Ð²Ñ€Ð°Ñ‰Ð°ÐµÐ¼ Ð¿Ð¾Ð´Ð¿Ð¸ÑÐºÑƒ Ð½Ð° Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ðµ Ð¾Ð±Ñ€Ð°Ñ‚Ð½Ð¾\r\n\t\tprocessEngine.AddProcessListener(Entity.PrimaryColumnValue, Entity.Schema.UId,\r\n\t\t\tprocessListener.Id, processListener.ConditionData, processListener.ChangedColumns, entityChangeType);\r\n\t\tprocessListeners.Add(processListener);\r\n\t}\r\n\tprocessListeners.Clear();\r\n}\r\nbool nextPrcElReadyBySignal = false;\r\nif (processSchemaListeners != null) {\r\n\tvar processSchemaManager = UserConnection.ProcessSchemaManager;\r\n\tforeach (var processSchemaListener in processSchemaListeners) {\r\n\t\tif (!IsConditionDataMatch(processSchemaListener.ConditionData)) {\r\n\t\t\tcontinue;\r\n\t\t}\r\n\t\tvar managerItem = processSchemaManager.GetItems()\r\n\t\t\t.Find(item => item.Id == processSchemaListener.ProcessSchemaId);\r\n\t\tif (managerItem == null || !managerItem.Instance.Enabled) {\r\n\t\t\tcontinue;\r\n\t\t}\r\n\t\tProcessSchema processSchema = (ProcessSchema)managerItem.Instance;\r\n\t\tProcess process = processSchema.CreateProcess(UserConnection);\r\n\t\tprocess.IsProcessExecutedBySignal = true;\r\n\t\tprocess.Execute(UserConnection);\r\n\t\tGuid startSignalUId = processSchemaListener.ProcessSchemaElementUId;\r\n\t\tvar startSignal = (ProcessStartSignalEvent)process.FlowElements[startSignalUId][0];\r\n\t\tstartSignal.RecordId = Entity.Id;\r\n\t\tprocess.InternalContext.SenderName = startSignal.Name;\r\n\t\ttry {\r\n\t\t\tstartSignal.Execute(process.InternalContext);\r\n\t\t} catch {\r\n\t\t\t//// ÐŸÑƒÑÑ‚Ð¾Ð¹ Ð±Ð»Ð¾Ðº catch Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½ ÑÐ¿ÐµÑ†Ð¸Ð°Ð»ÑŒÐ½Ð¾, Ð´Ð»Ñ Ñ‚Ð¾Ð³Ð¾ Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¾Ñ‚Ñ€Ð°Ð±Ð¾Ñ‚Ð°Ð»Ð¸ Ð²ÑÐµ Ð¿Ð¾Ð´Ð¿Ð¸ÑÑ‡Ð¸ÐºÐ¸ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ Ð¾Ð±ÑŠÐµÐºÑ‚Ð°\r\n\t\t}\r\n\t\tnextPrcElReadyBySignal = nextPrcElReadyBySignal || process.WaitingUserTasks.Count > 0;\r\n\t\tprocess.WritePropertiesData();\r\n\t}\r\n\tprocessSchemaListeners.Clear();\r\n}\r\nif (!nextPrcElReady) {\r\n\tnextPrcElReady = nextPrcElReadyBySignal;\r\n}\r\nNextProcessElementReady = NextProcessElementReady || nextPrcElReady;",
+            "C6": [],
+            "C7": []
+          },
+          {
+            "UId": "01ff42c7-a838-4ed1-bace-6944b39c75f5",
+            "A2": "GetNextPrcElReadyPropertyValue",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "75e66940-a0e0-4751-bec7-0f16c6039621",
+            "C1": "bool",
+            "C4": "if (entity != null && entity.Process != null) {\r\n\tobject nextPrcElReady;\r\n\tif (entity.Process.TryGetPropertyValue(\"NextProcessElementReady\", out nextPrcElReady)) {\r\n\t\treturn (bool)nextPrcElReady;\r\n\t}\r\n}\r\nreturn false;\r\n",
+            "C6": [],
+            "C7": [
+              {
+                "UId": "6d09c3f4-0033-432e-93f6-7193713cd891",
+                "A2": "entity",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "75e66940-a0e0-4751-bec7-0f16c6039621",
+                "AA2": "Entity"
+              }
+            ]
+          }
+        ],
+        "B2": [],
+        "B3": [
+          {
+            "UId": "fb7b81ba-7c3c-45a5-ae9e-c6c03dceb812",
+            "A2": "Terrasoft.UI.WebControls.Controls",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "GF1": "null"
+          },
+          {
+            "UId": "cde525cf-d220-4d2a-b963-e55254c639fc",
+            "A2": "Terrasoft.UI.WebControls.Utilities.Json.Converters",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "GF1": "null"
+          },
+          {
+            "UId": "5c9c82c6-ba6d-4a57-9a14-87fe8faa4ebb",
+            "A2": "Terrasoft.Core.DB",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "GF1": "null"
+          },
+          {
+            "UId": "7821de68-c82b-4917-a6cd-add2adfbe400",
+            "A2": "Terrasoft.Common",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "GF1": "null"
+          },
+          {
+            "UId": "d67de76f-9cbc-4bfc-babb-6f65cb89b973",
+            "A2": "System.Data",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "GF1": "null"
+          },
+          {
+            "UId": "74160d3b-65e3-4694-b554-089f2d980e54",
+            "A2": "Newtonsoft.Json",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "GF1": "null"
+          },
+          {
+            "UId": "e401300a-9f16-40c2-9788-cf310ae9d1c5",
+            "A2": "Terrasoft.Common.Json",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "GF1": "null"
+          }
+        ],
+        "FJ1": [
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+            "UId": "4cb2c84d-f135-405d-a831-fc8a8e337b80",
+            "A2": "ProcessListeners",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "BL6": "null",
+            "BL9": "null",
+            "L1": "84ed6865-9692-4c98-aaed-4d15b96a95c2",
+            "L8": {
+              "GS4": "null",
+              "GS5": "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+            },
+            "L2": "null",
+            "L3": "null",
+            "L4": "null",
+            "L5": "null"
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+            "UId": "b41b6ac0-51c3-464f-a4ca-1f8f7ac35eb9",
+            "A2": "ProcessSchemaListeners",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "BL6": "null",
+            "BL9": "null",
+            "L1": "84ed6865-9692-4c98-aaed-4d15b96a95c2",
+            "L8": {
+              "GS4": "null",
+              "GS5": "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+            },
+            "L2": "null",
+            "L3": "null",
+            "L4": "null",
+            "L5": "null",
+            "L11": false
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+            "UId": "d9e67329-fde2-4fbd-aa49-2d69ca3d2b5b",
+            "A2": "NextProcessElementReady",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "BL6": "null",
+            "BL9": "null",
+            "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+            "L8": {
+              "GS2": "",
+              "GS4": "null",
+              "GS5": "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+            },
+            "L2": "null",
+            "L3": "null",
+            "L4": "null",
+            "L5": "null"
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+            "UId": "4cb16350-d39b-4247-9da5-33032cf8667d",
+            "A2": "IsProcessModeSave",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "BL6": "null",
+            "BL9": "null",
+            "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+            "L8": {
+              "GS2": "",
+              "GS4": "null",
+              "GS5": "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+            },
+            "L2": "null",
+            "L3": "null",
+            "L4": "null",
+            "L5": "null"
+          }
+        ],
+        "BK1": "FFFFFFFF",
+        "BK2": "FFBBBBBB",
+        "BK3": [
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaLaneSet",
+            "UId": "619c2403-5046-4076-b4ec-5421200d9785",
+            "A2": "BaseEntityLaneSet1",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL3": "5;5",
+            "BL5": 1,
+            "BL6": "LaneSet",
+            "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "BM1": 0,
+            "BM3": "1351;737",
+            "BM4": [
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+                "UId": "38b336b9-2a97-428a-a497-ffb7e40d1670",
+                "A2": "BaseEntityLane1",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "29;182",
+                "BL4": "619c2403-5046-4076-b4ec-5421200d9785",
+                "BL5": 2,
+                "BL6": "Lane",
+                "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+                "BL8": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+                "BL9": "EntitySchemaManager",
+                "CD1": [],
+                "CD2": [],
+                "CD4": "619c2403-5046-4076-b4ec-5421200d9785",
+                "CD6": "1322;177",
+                "CD7": []
+              },
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+                "UId": "19e7ec04-e7a3-41f0-8a85-11a18bb147c1",
+                "A2": "BaseEntityLane2",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "29;0",
+                "BL4": "619c2403-5046-4076-b4ec-5421200d9785",
+                "BL5": 1,
+                "BL6": "Lane",
+                "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+                "BL8": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+                "BL9": "EntitySchemaManager",
+                "CD1": [],
+                "CD2": [],
+                "CD4": "619c2403-5046-4076-b4ec-5421200d9785",
+                "CD6": "1322;177",
+                "CD7": []
+              },
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+                "UId": "c7122332-60ed-4130-adbb-e6f6b162bd0f",
+                "A2": "BaseEntityLane3",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "29;364",
+                "BL4": "619c2403-5046-4076-b4ec-5421200d9785",
+                "BL5": 3,
+                "BL6": "Lane",
+                "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+                "BL8": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+                "BL9": "EntitySchemaManager",
+                "CD1": [],
+                "CD2": [],
+                "CD4": "619c2403-5046-4076-b4ec-5421200d9785",
+                "CD6": "1322;179",
+                "CD7": []
+              },
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+                "UId": "6f24b243-3995-4c09-ab7d-c902f7a9001e",
+                "A2": "BaseEntity_Lane4",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "29;548",
+                "BL4": "619c2403-5046-4076-b4ec-5421200d9785",
+                "BL5": 4,
+                "BL6": "Lane",
+                "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+                "BL8": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+                "BL9": "EntitySchemaManager",
+                "CD1": [],
+                "CD2": [],
+                "CD4": "619c2403-5046-4076-b4ec-5421200d9785",
+                "CD6": "1322;189",
+                "CD7": []
+              }
+            ]
+          }
+        ],
+        "BK5": [],
+        "BK4": [
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+            "UId": "90027ac8-c9c3-4d21-a4f9-da1cde752cd1",
+            "A2": "BaseEntityEventSubProcess1",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL3": "35;14",
+            "BL4": "38b336b9-2a97-428a-a497-ffb7e40d1670",
+            "BL6": "EventSubProcess",
+            "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "BN1": true,
+            "BN2": "232;149",
+            "BP2": [],
+            "CK1": true,
+            "CK2": [
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+                "UId": "d8b8410f-5c8a-4ddc-8fc2-353483452aed",
+                "A2": "BaseEntityStartMessage1",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "36;65",
+                "BL4": "90027ac8-c9c3-4d21-a4f9-da1cde752cd1",
+                "BL6": "Event",
+                "BL7": "02340c80-8e75-4f7a-917b-04125bc07192",
+                "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+                "BL9": "EntitySchemaManager",
+                "FC1": [],
+                "ED1": false,
+                "CJ1": "BaseEntitySaved"
+              },
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+                "UId": "9494818b-220e-4e19-a635-fdca641dde5f",
+                "A2": "TryProcessCompleteScriptTask1",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "127;51",
+                "BL4": "90027ac8-c9c3-4d21-a4f9-da1cde752cd1",
+                "BL6": "Task",
+                "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+                "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+                "BL9": "EntitySchemaManager",
+                "BP2": [],
+                "CL2": "FFFFFFFF",
+                "CH1": "ProcessCompleteExecuting();\nreturn true;"
+              }
+            ],
+            "CK3": []
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+            "UId": "08594d74-60b0-45ce-bf17-bac1a8b127f7",
+            "A2": "BaseEntityDeletingEventSubProcess2",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL3": "36;9",
+            "BL4": "19e7ec04-e7a3-41f0-8a85-11a18bb147c1",
+            "BL6": "EventSubProcess",
+            "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "BN1": true,
+            "BN2": "231;154",
+            "BP2": [],
+            "CK1": true,
+            "CK2": [
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+                "UId": "496d4a3c-b644-4a65-b0ed-2534d9236da5",
+                "A2": "BaseEntityDeletingStartMessage2",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "28;56",
+                "BL4": "08594d74-60b0-45ce-bf17-bac1a8b127f7",
+                "BL6": "Event",
+                "BL7": "02340c80-8e75-4f7a-917b-04125bc07192",
+                "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+                "BL9": "EntitySchemaManager",
+                "FC1": [],
+                "ED1": false,
+                "CJ1": "BaseEntityDeleting"
+              },
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+                "UId": "441daff4-4808-48db-ac28-d9a42d61ac31",
+                "A2": "TryProcessCompleteScriptTask2",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "133;42",
+                "BL4": "08594d74-60b0-45ce-bf17-bac1a8b127f7",
+                "BL6": "Task",
+                "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+                "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+                "BL9": "EntitySchemaManager",
+                "BP2": [],
+                "CL2": "FFFFFFFF",
+                "CH1": "TryProcessComplete(EntityChangeType.Deleted);\nProcessCompleteExecuting();\nreturn true;"
+              }
+            ],
+            "CK3": []
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+            "UId": "5f3bfbbe-1820-44ca-92f1-6f993169b2dd",
+            "A2": "BaseInsertedEventSubProcess",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL3": "35;7",
+            "BL4": "c7122332-60ed-4130-adbb-e6f6b162bd0f",
+            "BL6": "EventSubProcess",
+            "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "BN1": true,
+            "BN2": "237;158",
+            "BP2": [],
+            "CK1": true,
+            "CK2": [
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+                "UId": "d7c806b7-a29b-4ce5-9167-b3319472e772",
+                "A2": "InsertedStartMessage1",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "36;72",
+                "BL4": "5f3bfbbe-1820-44ca-92f1-6f993169b2dd",
+                "BL6": "Event",
+                "BL7": "02340c80-8e75-4f7a-917b-04125bc07192",
+                "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+                "BL9": "EntitySchemaManager",
+                "FC1": [],
+                "ED1": false,
+                "CJ1": "BaseEntityInserted"
+              },
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+                "UId": "5528724d-213b-4ae6-88d5-aa7301a1dbb0",
+                "A2": "ScriptTaskInsertedBaseEntity",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "134;58",
+                "BL4": "5f3bfbbe-1820-44ca-92f1-6f993169b2dd",
+                "BL6": "Task",
+                "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+                "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+                "BL9": "EntitySchemaManager",
+                "BP2": [],
+                "CL2": "FFFFFFFF",
+                "CH1": "TryProcessComplete(EntityChangeType.Inserted);\r\nProcessCompleteExecuting();\r\nreturn true;"
+              }
+            ],
+            "CK3": []
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+            "UId": "dbf48103-dcf6-4f53-a052-d727a95ea0b4",
+            "A2": "BaseEntitySavingEventSubProcess",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL3": "36;21",
+            "BL4": "6f24b243-3995-4c09-ab7d-c902f7a9001e",
+            "BL6": "EventSubProcess",
+            "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "BN1": true,
+            "BN2": "231;154",
+            "BP2": [],
+            "CK1": true,
+            "CK2": [
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+                "UId": "933bf2fc-d052-40c8-a3e0-bf60049da5d8",
+                "A2": "BaseEntitySavingStartMessage",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "14;56",
+                "BL4": "dbf48103-dcf6-4f53-a052-d727a95ea0b4",
+                "BL6": "Event",
+                "BL7": "02340c80-8e75-4f7a-917b-04125bc07192",
+                "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+                "BL9": "EntitySchemaManager",
+                "FC1": [],
+                "ED1": false,
+                "CJ1": "BaseEntitySaving"
+              },
+              {
+                "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+                "UId": "9b990da0-84e4-4aa1-ab8f-219ff3a429fa",
+                "A2": "BaseEntitySavingScriptTask",
+                "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+                "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+                "BL3": "126;42",
+                "BL4": "dbf48103-dcf6-4f53-a052-d727a95ea0b4",
+                "BL6": "Task",
+                "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+                "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+                "BL9": "EntitySchemaManager",
+                "BP2": [],
+                "CL2": "FFFFFFFF",
+                "CH1": "if (Entity.StoringState == StoringObjectState.New) {\r\n\treturn true;\r\n}\r\nTryProcessComplete(EntityChangeType.Updated);\r\nreturn true;"
+              }
+            ],
+            "CK3": []
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+            "UId": "db2f2393-5d29-47cf-a756-8e26392d342f",
+            "A2": "BaseEntitySavedSequenceFlow",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL6": "SequenceFlow",
+            "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "CI1": "d8b8410f-5c8a-4ddc-8fc2-353483452aed",
+            "CI2": "9494818b-220e-4e19-a635-fdca641dde5f",
+            "CI3": "null",
+            "CI5": "FF939598",
+            "CI6": 1,
+            "CI9": "186;104"
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+            "UId": "60ca0a5b-c2b5-4ee3-acd8-f25e9e91ec44",
+            "A2": "BaseEntityDeletingSequenceFlow",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL6": "SequenceFlow",
+            "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "CI1": "496d4a3c-b644-4a65-b0ed-2534d9236da5",
+            "CI2": "441daff4-4808-48db-ac28-d9a42d61ac31",
+            "CI3": "null",
+            "CI5": "FF939598",
+            "CI6": 1,
+            "CI9": "146;84"
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+            "UId": "7feb971a-3b75-486d-bb0b-92352f82a420",
+            "A2": "BaseEntityInsertedSequenceFlow",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL6": "SequenceFlow",
+            "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "CI1": "d7c806b7-a29b-4ce5-9167-b3319472e772",
+            "CI2": "5528724d-213b-4ae6-88d5-aa7301a1dbb0",
+            "CI3": "null",
+            "CI5": "FF939598",
+            "CI6": 1,
+            "CI8": "-1;0",
+            "CI9": "176;464"
+          },
+          {
+            "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+            "UId": "2f317c63-b9de-4594-befc-1e8413c1ddfe",
+            "A2": "BaseEntitySavingSequenceFlow",
+            "A3": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A4": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+            "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+            "BL6": "SequenceFlow",
+            "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+            "BL8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+            "BL9": "EntitySchemaManager",
+            "CI1": "933bf2fc-d052-40c8-a3e0-bf60049da5d8",
+            "CI2": "9b990da0-84e4-4aa1-ab8f-219ff3a429fa",
+            "CI3": "null",
+            "CI5": "FF939598",
+            "CI6": 1,
+            "CI9": "166;645"
+          }
+        ],
+        "BK9": [],
+        "BK10": true,
+        "BK8": "7bb7d6a5-e7a3-4837-83bc-7f785d688165",
+        "BK23": false,
+        "BK15": [],
+        "BK28": "null",
+        "BK24": [],
+        "JC1": []
+      },
+      "D10": true,
+      "D8": "1b56b061-4e91-4974-9038-df8340e534f2",
+      "D3": "cbd8ed42-0210-476f-b65d-9397658b1076",
+      "D2": [
+        {
+          "UId": "cbd8ed42-0210-476f-b65d-9397658b1076",
+          "A2": "Id",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "23018567-a13c-4320-8687-fd6f9e3699bd",
+          "E2": 1
+        },
+        {
+          "UId": "9d57f132-3483-4f5b-804a-79abfa449807",
+          "A2": "Opportunity",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "ae46fb87-c02c-4ae8-ad31-a923cdd994cf",
+          "E2": 1,
+          "E6": true,
+          "E17": "OpportunityId",
+          "E18": "OpportunityTitle"
+        },
+        {
+          "UId": "1e4dd6eb-af77-465a-9afc-4d3085c22bda",
+          "A2": "fStage",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "ccf7d813-fc83-47ad-be61-8f3b3b98a54f",
+          "E6": true,
+          "E17": "fStageId",
+          "E18": "fStageName"
+        },
+        {
+          "UId": "50b3e0e1-f768-4766-bcc0-455aac0c92c8",
+          "A2": "fStageNumber",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+        },
+        {
+          "UId": "7967257c-cbce-4268-ad0c-e9f7b4b9f22d",
+          "A2": "fStartDate",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+        },
+        {
+          "UId": "c7e5f584-2086-4582-a156-35319170a4dc",
+          "A2": "fDueDate",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+        },
+        {
+          "UId": "51df5b33-d238-4c5d-83b7-a0014b95ac13",
+          "A2": "fCreatedOn",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "d21e9ef4-c064-4012-b286-fa1a8171da44"
+        },
+        {
+          "UId": "88cac6ef-d24d-4056-a5bb-bfde1bf947cd",
+          "A2": "lStage",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "ccf7d813-fc83-47ad-be61-8f3b3b98a54f",
+          "E6": true,
+          "E17": "lStageId",
+          "E18": "lStageName"
+        },
+        {
+          "UId": "916a303a-3a9e-419f-af95-7252e31eed21",
+          "A2": "lStageNumber",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+        },
+        {
+          "UId": "f4f332d1-d5ea-4db6-af91-d3cbdb133aec",
+          "A2": "lStartDate",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+        },
+        {
+          "UId": "9577abd6-c30d-475f-a3c8-218b37fd752b",
+          "A2": "lDueDate",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+        },
+        {
+          "UId": "ecc69141-66a8-481e-85d1-379c63b1605f",
+          "A2": "lCreatedOn",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "d21e9ef4-c064-4012-b286-fa1a8171da44"
+        },
+        {
+          "UId": "ac495622-592c-4259-a9f2-e6bda7f59cee",
+          "A2": "IsInStageConversion",
+          "A3": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A4": "ba736afe-2a21-4117-b8f7-e90b25388daa",
+          "A5": "8957ea5b-97f7-4bd3-945c-7e13b0567362",
+          "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+        }
+      ],
+      "D6": [],
+      "D20": {
+        "A2": "VwOpportFunnelDataEvents"
+      }
+    }
+  }
+}

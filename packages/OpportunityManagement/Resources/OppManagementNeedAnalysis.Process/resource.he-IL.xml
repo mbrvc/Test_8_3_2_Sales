@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="he-IL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="טלפונים ללקוח: ציין עניין, סכם מצגת" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. ציין את צרכי הלקוח ודרישותיו. 2. ציין מסגרת זמן. 3. ציין את תקציב הלקוח. 4. ציין תאריך ושעה של המצגת. 5. ציין משתתפי מצגת. .6 ציין מקור הזדמנות. 7. ציין את המתחרים אם בכלל." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="טלפונים ללקוח: ציין עניין, סכם מצגת" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="טלפונים ללקוח: ציין עניין, סכם מצגת" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="טלפונים ללקוח: ציין עניין, סכם מצגת" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. ציין את צרכי הלקוח ודרישותיו. 2. ציין מסגרת זמן. 3. ציין את תקציב הלקוח. 4. ציין תאריך ושעה של המצגת. 5. ציין משתתפי מצגת. .6 ציין מקור הזדמנות. 7. ציין את המתחרים אם בכלל." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="טלפונים ללקוח: ציין עניין, סכם מצגת" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="טלפונים ללקוח: ציין עניין, סכם מצגת" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="איש קשר" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="התקשר מאוחר יותר, אין תשובה" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="התקשר מאוחר יותר, אין תשובה" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="חברה" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="שלב השתנה" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="שלב הזדמנות עסקית השתנה" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="איסוף מידע על לקוחות ממקורות ציבוריים" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. צור רשימה של מקבלי ההחלטות ובעלי החברה.&#xA;2. מצא מידע שימושי על מקבלי ההחלטות ובעלי החברה, וצרף אותם לכרטיסייה &quot;קבצים מצורפים&quot;.&#xA;3. מצא פרופילים של מקבלי ההחלטות ברשתות חברתיות.&#xA;4. מצא מידע שימושי על ההיסטוריה של החברה, וצרף אותו לכרטיסייה &quot;קבצים מצורפים&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="לאסוף מידע על לקוחות ממקורות ציבוריים" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="איסוף מידע על לקוחות ממקורות ציבוריים" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="איסוף מידע על לקוחות ממקורות ציבוריים" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. צור רשימה של מקבלי ההחלטות ובעלי החברה.&#xA;2. מצא מידע שימושי על מקבלי ההחלטות ובעלי החברה, וצרף אותם לכרטיסייה &quot;קבצים מצורפים&quot;.&#xA;3. מצא פרופילים של מקבלי ההחלטות ברשתות חברתיות.&#xA;4. מצא מידע שימושי על ההיסטוריה של החברה, וצרף אותו לכרטיסייה &quot;קבצים מצורפים&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="איסוף מידע על לקוחות ממקורות ציבוריים" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="איסוף מידע על לקוחות ממקורות ציבוריים" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="קרא נתוני הזדמנות עסקית" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="ניתוח צרכים" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="ניתוח צרכים" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="נציג מכירות" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="הדמנות עסקית נוכחית" />
+			<Item Name="Parameters.MainContact.Caption" Value="איש קשר מרכזי" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="שלב השתנה" />
+		</Items>
+	</Group>
+</Resources>

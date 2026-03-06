@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="lv-LV">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Potenciālais klients kvalificēts kā kontakts" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Izslēgt potenciālo klientu no pārvaldības procesa" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Potenciālā klienta stadija mainīta" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Nolasīt kontaktu" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Nolasīt potenciālo klientu" />
+			<Item Name="Caption" Value="Potenciālā klienta diskvalifikācija" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Potenciālā klienta diskvalifikācija" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Kvalifikācijas procesa identifikators" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

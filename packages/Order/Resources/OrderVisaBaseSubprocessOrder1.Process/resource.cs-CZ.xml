@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="cs-CZ">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Nové schválení" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtry datového zdroje" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Režim přidávání záznamů" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Nastavit hodnoty sloupce" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Id vytvořeno záznamu" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Schválení bylo uděleno" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Zrušit předchozí schválení" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtry datového zdroje" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Zda objekt odpovídá následujícím podmínkám" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Nastavit hodnoty sloupce" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Parametry nebyly promítnuty" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Vzít v úvahu předchozí schválení" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Nalezeno pozitivní schválení" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Chyba" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Uveďte výsledek" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Uveďte výsledek" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Uveďte výsledek" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Uveďte výsledek" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Uveďte výsledek" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Schválení bylo uděleno" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="Schválení zamítnuto" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="Schválení zrušeno" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Najít pozitivní schválení" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Jméno sloupce agregační funkce" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Číst nepřidělená data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Použít čas u filtru" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Zdroj dat filtrů" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Sloupce pro čtení" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Typ agregační funkce" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Nenačítat zobrazené hodnoty ve sloupcích číselníků" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Počet záznamů k přečtení" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Řazení sloupců" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Číst prvních" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Soubor záznamů" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Počet záznamů" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Výsledek funkce" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="První položka ve výsledku filtrování" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Výsledková kolekce" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Výsledek funkce" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Výsledek funkce" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Počet přečtených záznamů" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Typ výsledku" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Začátek procesu" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Schválení bylo uděleno" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Schválení zrušeno" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Schválení zamítnuto" />
+			<Item Name="Caption" Value="Schválení objednávky" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="Získaní schválení faktury" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="Dráha 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegace povolena" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Vzít v úvahu předchozí schválení" />
+			<Item Name="Parameters.Order.Caption" Value="Objednávka" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Cíl schválení" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Schvalovatel" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Výsledek" />
+		</Items>
+	</Group>
+</Resources>

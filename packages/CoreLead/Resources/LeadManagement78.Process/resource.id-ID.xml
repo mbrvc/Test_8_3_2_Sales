@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="id-ID">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AttachLeadToProcessScriptTask.Caption" Value="Hubungkan lead ke proses" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Caption" Value="Menunggu penjualan" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.ConditionalFlowAwaitingSales.Caption" Value="Menunggu penjualan" />
+			<Item Name="BaseElements.ConditionalFlowDistribution.Caption" Value="Distribusi" />
+			<Item Name="BaseElements.ConditionalFlowHandoff.Caption" Value="Serahkan ke sales" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Lepaskan prospek dari proses" />
+			<Item Name="BaseElements.DistributionSubProcess.Caption" Value="Membagikan" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.CreateReminder.Caption" Value="Buat pengingat untuk pemilik" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.NotificationTemplate.Caption" Value="Template pengingat" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ResponsibleId.Caption" Value="Pemilik lead" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="BaseElements.ExclusiveGatewayStage.Caption" Value="Lead sudah pada tahap mana?" />
+			<Item Name="BaseElements.HandoffSubProcess.Caption" Value="Lanjutkan ke handoff" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.FeedMessage.Caption" Value="FeedMessage" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.OpenTaskPage.Caption" Value="OpenTaskPage" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.UsePreconfiguredPage.Caption" Value="Gunakan halaman yang telah dikonfigurasi sebelumnya" />
+			<Item Name="BaseElements.QualificationSubProcess.Caption" Value="Memenuhi syarat" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.AccountId.Caption" Value="Memenuhi syarat sebagai akun" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.ContactId.Caption" Value="Memenuhi syarat sebagai kontak" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.CreateAccountOnQualification.Caption" Value="Buat akun baru pada kualifikasi lead" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwner.Caption" Value="LeadOwner" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadQualificationPassed.Caption" Value="LeadQualificationPassed" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Baca data lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Nama kolom fungsi agregat" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Baca data yang tidak terikat" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Pertimbangkan waktu dalam filter" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Sumber data dari filter" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Kolom yang dibaca" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Tipe fungsi agregat" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Jangan baca nilai yang ditampilkan dari kolom lookup" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Jumlah record untuk dibaca" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Kolom pemesanan" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Baca dahulu" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Kumpulan catatan" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Jumlah record" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Hasil fungsi" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Item pertama dari koleksi yang dihasilkan" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Menghasilkan koleksi" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Hasil fungsi" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Hasil fungsi" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Jumlah record yang dibaca" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Jenis dari hasil" />
+			<Item Name="Caption" Value="Manajemen lead 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Caption" Value="Proses manajemen lead 7.8.0" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Lanes.LeadManagementLane.Caption" Value="Manajemen lead 7.8.0" />
+			<Item Name="NotificationCaption.Caption" Value="Manajemen lead 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="salah" />
+		</Items>
+	</Group>
+</Resources>

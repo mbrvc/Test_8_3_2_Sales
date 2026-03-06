@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sv-SE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Lead kvalificerad som kontakt" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Exkludera lead från lead-hanteringsprocess" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Lead-fas ändrad" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Läs kontakt" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Läs lead" />
+			<Item Name="Caption" Value="Lead-diskvalificering" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Lead-diskvalificering" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Identifierare för kvalificeringsprocess" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

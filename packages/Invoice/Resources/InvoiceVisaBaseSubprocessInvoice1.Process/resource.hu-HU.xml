@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hu-HU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="Új jóváhagyás" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="Adatforrás-szűrők" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="Felvétel hozzáadása mód" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="Állítsa be az oszlopértékeket" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="Létrehozva rekord Id" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Jóváhagyás megadva" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="Törölje az összes korábbi jóváhagyást" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="Adatforrás-szűrők" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="Ha az objektum megfelel a következő feltételeknek" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="Állítsa be az oszlopértékeket" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Megadott jóváhagyás található" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="A paraméterek nem feleltek meg" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Vegye figyelembe a korábbi jóváhagyást" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Hiba" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="Találj pozitív jóváhagyást" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="Az összesített függvény oszlopának neve" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="A nem véglegesített adatok olvasása" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="Vegye figyelembe az időt a szűrőben" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="A szűrők adatforrása" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="Olvasható oszlopok" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="Összesített függvénytípus" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="Ne olvassa el a keresőoszlopok megjelenített értékeit" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="Az olvasandó rekordok száma" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="Oszlopok sorrendje" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="Először olvassa el" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="Feljegyzések gyűjteménye" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="Rekordok száma" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="Az így létrejött gyűjtemény első tétele" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="Eredményes gyűjtemény" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="Olvasott rekordok száma" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="Az eredmény típusa" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Folyamat indítása" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Jóváhagyás megadva" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="Jóváhagyás megadva" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="A jóváhagyás visszavonva" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="A jóváhagyás visszavonva" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Jóváhagyás elutasítva" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="Jóváhagyás elutasítva" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="Caption" Value="Számla jóváhagyása" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="Számla jóváhagyása" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Invoice.Caption" Value="Számla" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="A delegálás engedélyezett" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Vegye figyelembe a korábbi jóváhagyást" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Jóváhagyás célja" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Jóváhagyó" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Találat" />
+		</Items>
+	</Group>
+</Resources>

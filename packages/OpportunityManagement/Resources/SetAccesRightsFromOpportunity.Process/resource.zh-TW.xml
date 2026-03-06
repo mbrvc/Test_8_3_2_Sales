@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Caption" Value="授予所有者修改企業的權限" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.Caption" Value="新增的權限列表" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DataSourceFilters.Caption" Value="物件符合條件" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.Caption" Value="刪除權限列表" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.Caption" Value="員工1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Caption" Value="授予所有者查看企業所有機會的權限" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.AddRights.Caption" Value="新增的權限列表" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DataSourceFilters.Caption" Value="物件符合條件" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DeleteRights.Caption" Value="刪除權限列表" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.Employee1.Caption" Value="員工1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Caption" Value="授予所有者修改聯絡人的權限" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.AddRights.Caption" Value="新增的權限列表" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DataSourceFilters.Caption" Value="物件符合條件" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DeleteRights.Caption" Value="刪除權限列表" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.Employee1.Caption" Value="員工1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Caption" Value="授予所有者修改聯絡人的權限" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.AddRights.Caption" Value="新增的權限列表" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DataSourceFilters.Caption" Value="物件符合條件" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DeleteRights.Caption" Value="刪除權限列表" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.Employee1.Caption" Value="員工1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.EntitySchemaUId.Caption" Value="物件" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="沒有" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="是" />
+			<Item Name="BaseElements.DefaultSequenceFlow4.Caption" Value="沒有" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="已安裝帳戶" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="讀取機會擁有者" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="聚合功能列名稱" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="讀取未承諾的資料" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="考慮篩選器中的時間" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="篩選器的資料來源" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="要讀取的欄位" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="聚合功能類型" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="不讀取查詢列的顯示值" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="要讀取的記錄數量" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="欄位順序" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="首先讀取" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="收集記錄" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="記錄數量" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="結果收集的第一個項目" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="結果收集" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="功能結果" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="讀取的記錄數量" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="結果類型" />
+			<Item Name="BaseElements.ScriptTask4.Caption" Value="銷售有記錄管理嗎？" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="變更機會擁有者" />
+			<Item Name="Caption" Value="機會所有者更改時設定存取權限" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="電極 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="巷道 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.Caption" Value="是否使用機會權利" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.DisplayValue" Value="假的" />
+		</Items>
+	</Group>
+</Resources>

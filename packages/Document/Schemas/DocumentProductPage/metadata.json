@@ -1,0 +1,69 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+      "A2": "DocumentProductPage",
+      "A5": "14a29563-3c13-443c-a7aa-8d0c90d831c2",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "84cc771a-0e93-4d4d-9a4d-50e7428fcf0b",
+          "A2": "TotalSummGroupCaption",
+          "A3": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A4": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A5": "14a29563-3c13-443c-a7aa-8d0c90d831c2"
+        },
+        {
+          "UId": "7bac2d5f-bbb6-4857-99b5-8ff5d9abd6e4",
+          "A2": "WarningProductCustomProductRequire",
+          "A3": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A4": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A5": "14a29563-3c13-443c-a7aa-8d0c90d831c2"
+        },
+        {
+          "UId": "03d9c306-5680-4548-81ee-24800ad21cb3",
+          "A2": "FieldMustBeGreaterOrEqualZeroMessage",
+          "A3": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A4": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A5": "30bec7d4-5068-42a2-ab31-4d4a3fc4e524"
+        }
+      ],
+      "B3": [],
+      "B6": "f0a4df72-c82f-425f-8080-82c120139634",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 2,
+      "HD6": "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.EDIT_VIEW_MODEL_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});",
+      "HD5": [
+        {
+          "UId": "cee15e89-5d1b-4acb-aee6-1a9aaa838c2a",
+          "A2": "DocumentProduct",
+          "A3": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A4": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "HW1": "5bab82ce-a828-4259-8ed9-5416ea3a0113",
+          "HW2": "EntitySchemaManager"
+        },
+        {
+          "UId": "cf496177-c00e-4cc0-acd2-1809a197adb1",
+          "A2": "BusinessRuleModule",
+          "A3": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A4": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "HW1": "18379953-6cac-4677-b0df-3e38fa6c618e",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "38eaf0b0-e48a-4ab5-be6a-381d10a9ea66",
+          "A2": "MoneyModule",
+          "A3": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "A4": "10362c7d-8f4c-4aad-b733-1346b25a8e1e",
+          "HW1": "beec3a90-b6cf-451b-80a6-2072fb276b0c",
+          "HW2": "ClientUnitSchemaManager"
+        }
+      ],
+      "HD7": [],
+      "HD8": [],
+      "HD11": [],
+      "HD9": "null"
+    }
+  }
+}

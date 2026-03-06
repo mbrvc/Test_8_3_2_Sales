@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Страница графика поставок и оплат" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Значение поля &quot;Сумма, факт&quot; не может быть отрицательным" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Значение суммы не может быть отрицательным" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Значение поля &quot;Сумма, план&quot; не может быть отрицательным" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Планируемая сумма оплаты или поставки. Рассчитывается от доли заказа или на основании продуктов, добавленных в шаг графика поставок и оплат" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="По оплате выставлен счет. Вы хотите изменить данные счета?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Вы действительно хотите отменить счет и отвязать его от графика поставок и оплат?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Валюта" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Курс" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Планируемая дата выполнения поставки или оплаты. Рассчитывается автоматически в зависимости от даты предыдущего шага и количества дней отсрочки. При выборе типа отсрочки “Фиксированная дата” заполните значение вручную" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Тип отсрочки для расчета планируемой даты обязательства. Значение “Фиксированная дата” используется для указания плановой даты вручную, всегда указывается для первой записи на детали. Значения “Отсрочка от плана” и “Отсрочка от факта” используются для автоматического расчета даты от планируемой или фактической даты выполнения предыдущего обязательства. При выборе этих значений становится обязательным для заполнения поле [Предыдущий шаг]. Если тип отсрочки — “Отсрочка от факта”, но на предыдущем шаге фактическая дата не заполнена, то расчет будет производиться от плановой даты предыдущего шага" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Поле &quot;Доля, %&quot; недоступно для редактирования в оплатах, содержащих продукты" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Поле &quot;Доля, %&quot; недоступно для редактирования в поставке" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Планируемый процент оплаты или поставки от общей стоимости заказа. При выборе типа шага в поле будет автоматически указан процент, не распределенный по поставкам и оплатам данного заказа. Продукты, добавленные в шаг поставки или оплаты, учитываются при расчете значения" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Предыдущая оплата или поставка, от даты которой будет рассчитываться планируемая дата текущей оплаты или поставки. Поле становится обязательным для заполнения, если в поле [Тип отсрочки] указано значение “Отсрочка от плана” или “Отсрочка от факта”" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Продукты" />
+		</Items>
+	</Group>
+</Resources>

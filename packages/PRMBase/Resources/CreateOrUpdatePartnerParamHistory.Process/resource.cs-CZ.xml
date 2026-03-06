@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="cs-CZ">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Přidat historii" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtry datového zdroje" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Režim přidávání záznamů" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Nastavit hodnoty sloupce" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Id vytvořeno záznamu" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Upravit historii" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtry datového zdroje" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Zda objekt odpovídá následujícím podmínkám" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Nastavit hodnoty sloupce" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="DeleteParameter" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Nastavit PartnershipParameter" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Nastavit PartnershipParameter" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Nastavit DeleteParameter" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Přečíst PartnershipParameter" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.AggregationColumnName.Caption" Value="Jméno sloupce agregační funkce" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.CanReadUncommitedData.Caption" Value="Číst nepřidělená data" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ConsiderTimeInFilter.Caption" Value="Použít čas u filtru" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.DataSourceFilters.Caption" Value="Zdroj dat filtrů" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.EntityColumnMetaPathes.Caption" Value="Sloupce pro čtení" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.FunctionType.Caption" Value="Typ agregační funkce" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.IgnoreDisplayValues.Caption" Value="Nenačítat zobrazené hodnoty ve sloupcích číselníků" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.NumberOfRecords.Caption" Value="Počet záznamů k přečtení" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.OrderInfo.Caption" Value="Řazení sloupců" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ReadSomeTopRecords.Caption" Value="Číst prvních" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultCompositeObjectList.Caption" Value="Soubor záznamů" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultCount.Caption" Value="Počet záznamů" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultDateTimeFunction.Caption" Value="Výsledek funkce" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultEntity.Caption" Value="První položka ve výsledku filtrování" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultEntityCollection.Caption" Value="Výsledková kolekce" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultFloatFunction.Caption" Value="Výsledek funkce" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultIntegerFunction.Caption" Value="Výsledek funkce" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultRowsCount.Caption" Value="Počet přečtených záznamů" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultType.Caption" Value="Typ výsledku" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="PartnershipParameter přidán" />
+			<Item Name="BaseElements.StartSignal4.Caption" Value="PartnershipParameter upraven" />
+			<Item Name="BaseElements.StartSignal5.Caption" Value="PartnershipParameter smazán" />
+			<Item Name="Caption" Value="Partnerství. Vytvořte nebo aktualizujte historii PartnerParameter" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.DeleteParameter.Caption" Value="DeleteParameter" />
+			<Item Name="Parameters.PartnershipParameter.Caption" Value="PartnershipParameter" />
+			<Item Name="Parameters.PartnershipParameter.DisplayValue" Value="[#PartnershipParameter deleted.RecordId#]" />
+		</Items>
+	</Group>
+</Resources>

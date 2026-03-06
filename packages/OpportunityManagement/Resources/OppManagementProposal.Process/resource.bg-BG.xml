@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Подготви материали за подаване на предложението" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Value" Value="Провери дали всички материали са готови:&#xA;1. Презентация.&#xA;2. Раздавателни материали.&#xA;3. Визитки.&#xA;4. Печатни материали." />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Подготви материали за подаване на предложението" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Подготви материали за подаване на предложението" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="Изпрати предложението" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="Изпрати предложението" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="Изпрати предложението" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Анулирано, завършено" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Завършено, Анулирано" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Пренасрочено" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Модифициран етап" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Етапът на възможността е променен" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Обсъди тактиката на продажбите с мениджъра" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Обсъди тактиката на продажбите с мениджъра" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Обсъди тактиката на продажбите с мениджъра" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Прочети данните за възможностите" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="Подаване на предложение" />
+			<Item Name="LaneSets.Proposal.Caption" Value="Подаване на предложение" />
+			<Item Name="LaneSets.Proposal.Lanes.SalesManager.Caption" Value="Търговски представител" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Текуща възможност" />
+			<Item Name="Parameters.MainContact.Caption" Value="Първичен контакт" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Модифициран етап" />
+		</Items>
+	</Group>
+</Resources>

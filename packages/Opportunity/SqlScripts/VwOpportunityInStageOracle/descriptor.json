@@ -1,0 +1,16 @@
+﻿{
+  "SqlScript": {
+    "UId": "3b73426e-984b-43b0-bb3f-167498d0dbc1",
+    "Name": "VwOpportunityInStageOracle",
+    "DBEngineType": 1,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1438931006000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "4882d8c1-059a-4e79-94e4-e5ccf0474b32",
+        "Name": "fn_GetNumberOfDaysInStage_Oracle"
+      }
+    ]
+  }
+}

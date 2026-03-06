@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="nl-NL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddReminder.Caption" Value="Herinnering voor eigenaar toevoegen" />
+			<Item Name="BaseElements.AddReminder.Parameters.DataSourceFilters.Caption" Value="Gegevensbron filters" />
+			<Item Name="BaseElements.AddReminder.Parameters.EntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddReminder.Parameters.FilterEntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordAddMode.Caption" Value="Record toevoegen status" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordDefValues.Caption" Value="Stel kolomwaarden in" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordId.Caption" Value="Record-ID gemaakt" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Overdracht aan verkoop" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Niet geintereseerd" />
+			<Item Name="BaseElements.ConditionalFlowCreateReminder.Caption" Value="Nieuwe herinnering" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="Nee" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Voorwaardelijke stroom 1" />
+			<Item Name="BaseElements.DistributionLeadPage.Caption" Value="Distributie pagina" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.ClientUnitSchemaUId.Caption" Value="Module" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntityId.Caption" Value="Object" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntitySchemaUId.Caption" Value="Object schema" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntryPointId.Caption" Value="Ingangspunt" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.InformationOnStep.Caption" Value="Informatie over stap" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.IsRunning.Caption" Value="Wordt uitgevoerd" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.LeadOwnerId.Caption" Value="Lead eigenaar" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Module.Caption" Value="Kaartmodule" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.OpportunityDepartment.Caption" Value="Sales afdeling" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.OwnerId.Caption" Value="Eigenaar" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.PressedButtonCode.Caption" Value="Code van de knop waarop d gebruiker heeft geklikt" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.Caption" Value="Aanbeveling" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.DisplayValue" Value="Distribueer de lead en specificeer de lead nurturing-strategie" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.Value" Value="Distribueer de lead en specificeer de lead nurturing-strategie" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.RemindToOwner.Caption" Value="Herinner eigenaar" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Result.Caption" Value="Uitkeringsresultaat" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.ShowExecutionPage.Caption" Value="Toon executie pagina automatisch" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Template.Caption" Value="Sjabloon" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Title.Caption" Value="Titel" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Title.Value" Value="Distributie pagina" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Url.Caption" Value="Url" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.UseCardProcessModule.Caption" Value="Gebruik standaard pagina generator" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="Is lead gespecificeerd?" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Lead fase gewijzigd" />
+			<Item Name="BaseElements.LinkLeadToProcess.Caption" Value="Koppel proces aan lead" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntityId.Caption" Value="Object" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntitySchemaId.Caption" Value="Object schema" />
+			<Item Name="BaseElements.ReadLeadContact.Caption" Value="Lees lead contact" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.AggregationColumnName.Caption" Value="Naam van de statistische functie column" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.CanReadUncommitedData.Caption" Value="Lees vastgelegde gegevens" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ConsiderTimeInFilter.Caption" Value="Houd rekening met tijd in het filter" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.DataSourceFilters.Caption" Value="Gegevensbron van filters" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.EntityColumnMetaPathes.Caption" Value="Te lezen kolommen" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.FunctionType.Caption" Value="Aggregate functietype" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.IgnoreDisplayValues.Caption" Value="Weergegeven waarden van opzoekkolommen niet lezen" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.NumberOfRecords.Caption" Value="Aantal records om te lezen" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.OrderInfo.Caption" Value="Kolomvolgorde" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ReadSomeTopRecords.Caption" Value="Lees eerst" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultCompositeObjectList.Caption" Value="Verzameling van records" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultCount.Caption" Value="Aantal records" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultDateTimeFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultEntity.Caption" Value="Eerste item van de resulterende collectie" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultEntityCollection.Caption" Value="Resulterende collectie" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultFloatFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultIntegerFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultRowsCount.Caption" Value="Aantal records gelezen" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultType.Caption" Value="Soort resultaat" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Lees lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Naam van de statistische functie column" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Lees vastgelegde gegevens" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Houd rekening met tijd in het filter" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Gegevensbron van filters" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Te lezen kolommen" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Aggregate functietype" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Weergegeven waarden van opzoekkolommen niet lezen" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Aantal records om te lezen" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Kolomvolgorde" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Lees eerst" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Verzameling van records" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Aantal records" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Eerste item van de resulterende collectie" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Resulterende collectie" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Aantal records gelezen" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Soort resultaat" />
+			<Item Name="BaseElements.ReadLeadType.Caption" Value="Lees de behoefte van de klant" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.AggregationColumnName.Caption" Value="Naam van de statistische functie column" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.CanReadUncommitedData.Caption" Value="Lees vastgelegde gegevens" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ConsiderTimeInFilter.Caption" Value="Houd rekening met tijd in het filter" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.DataSourceFilters.Caption" Value="Gegevensbron van filters" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.EntityColumnMetaPathes.Caption" Value="Te lezen kolommen" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.FunctionType.Caption" Value="Aggregate functietype" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.IgnoreDisplayValues.Caption" Value="Weergegeven waarden van opzoekkolommen niet lezen" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.NumberOfRecords.Caption" Value="Aantal records om te lezen" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.OrderInfo.Caption" Value="Kolomvolgorde" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ReadSomeTopRecords.Caption" Value="Lees eerst" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultCompositeObjectList.Caption" Value="Verzameling van records" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultCount.Caption" Value="Aantal records" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultDateTimeFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultEntity.Caption" Value="Eerste item van de resulterende collectie" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultEntityCollection.Caption" Value="Resulterende collectie" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultFloatFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultIntegerFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultRowsCount.Caption" Value="Aantal records gelezen" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultType.Caption" Value="Soort resultaat" />
+			<Item Name="BaseElements.SaveLeadByDefault.Caption" Value="Wijzig de standaardgegevens" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.DataSourceFilters.Caption" Value="Gegevensbron filters" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.IsMatchConditions.Caption" Value="Als object voldoet aan de volgende voorwaarden" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.RecordColumnValues.Caption" Value="Stel kolomwaarden in" />
+			<Item Name="BaseElements.SaveLeadHandoff.Caption" Value="&quot;Overdracht naar sales&quot; fase instellen" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.DataSourceFilters.Caption" Value="Gegevensbron filters" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.IsMatchConditions.Caption" Value="Als object voldoet aan de volgende voorwaarden" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.RecordColumnValues.Caption" Value="Stel kolomwaarden in" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Caption" Value="Stel de fase in en &quot;Niet geïnteresseerd&quot; heeft volwassenheid nodig" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.DataSourceFilters.Caption" Value="Gegevensbron filters" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.IsMatchConditions.Caption" Value="Als object voldoet aan de volgende voorwaarden" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.RecordColumnValues.Caption" Value="Stel kolomwaarden in" />
+			<Item Name="BaseElements.SequenceFlow10.Caption" Value="Later verdelen" />
+			<Item Name="BaseElements.TerminateHandoff.Caption" Value="Overdracht aan verkoop" />
+			<Item Name="BaseElements.TerminateLeadIsNotSet.Caption" Value="Lead is niet gespecificeerd" />
+			<Item Name="Caption" Value="Lead distributie 7.8.0" />
+			<Item Name="LaneSets.LeadDistributionProcess.Caption" Value="Lead distributie 7.8.0 proces" />
+			<Item Name="LaneSets.LeadDistributionProcess.Lanes.LeadDistribution.Caption" Value="Lead distributie 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.CreateReminder.Caption" Value="Creeer herinnering voor eigenaar" />
+			<Item Name="Parameters.CreateReminder.DisplayValue" Value="[#Distribution page.Remind owner#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.NotificationTemplate.Caption" Value="Herinneringssjabloon" />
+			<Item Name="Parameters.NotificationTemplate.DisplayValue" Value="Behoefte {0} van het contact {1} was doorgezet naar overdracht" />
+			<Item Name="Parameters.NotificationTemplate.Value" Value="Behoefte {0} van het contact {1} was doorgezet naar overdracht" />
+			<Item Name="Parameters.ResponsibleId.Caption" Value="Lead eigenaar" />
+			<Item Name="Parameters.ResponsibleId.DisplayValue" Value="[#Distribution page.Lead owner#]" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="fout" />
+		</Items>
+	</Group>
+</Resources>

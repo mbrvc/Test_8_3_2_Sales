@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ja-JP">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="パートナー商談を挿入" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="データソースフィルター" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="オブジェクト" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="オブジェクト" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="レコード追加モード" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="列の値を設定" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="作成されたレコードID" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="作成された案件Idを出力" />
+			<Item Name="BaseElements.InsertOpportunity.Caption" Value="商談を挿入" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.DataSourceFilters.Caption" Value="データソースフィルター" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.EntitySchemaId.Caption" Value="オブジェクト" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.FilterEntitySchemaId.Caption" Value="オブジェクト" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordAddMode.Caption" Value="レコード追加モード" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordDefValues.Caption" Value="列の値を設定" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordId.Caption" Value="作成されたレコードID" />
+			<Item Name="BaseElements.IsPartnerSaleSequenceFlow.Caption" Value="パートナーセール" />
+			<Item Name="BaseElements.OutputCreatedOpportunityId.Caption" Value="作成された案件Idを出力" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="リードデータを読み込む" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="集計関数列の名前" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="コミットしていないデータを読み込む" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="フィルターの時間を考慮" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="フィルターのデータソース" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="読み込む列" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="集計関数タイプ" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="ルックアップ列の表示値を読み込まない" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="読み込むレコード数" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="列の順序" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="最初に読み込む" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="レコードコレクション" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="レコード数" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="関数の結果" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="結果コレクションの最初のアイテム" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="結果コレクション" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="関数の結果" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="関数の結果" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="読み込んだレコード数" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="結果タイプ" />
+			<Item Name="Caption" Value="リードサブプロセス(PRM)から商談を挿入する" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="レーンセット 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="レーン1" />
+			<Item Name="NotificationCaption.Caption" Value="プロセスインスタンスのキャプション" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#プロセス名#]" />
+			<Item Name="Parameters.Account.Caption" Value="企業" />
+			<Item Name="Parameters.Budget.Caption" Value="予算" />
+			<Item Name="Parameters.Contact.Caption" Value="連絡先" />
+			<Item Name="Parameters.CreatedOpportunityId.Caption" Value="作成された営業案件ID" />
+			<Item Name="Parameters.Description.Caption" Value="説明" />
+			<Item Name="Parameters.DueDate.Caption" Value="終了日時" />
+			<Item Name="Parameters.IsPrimary.Caption" Value="新規顧客" />
+			<Item Name="Parameters.LeadType.Caption" Value="顧客ニーズ" />
+			<Item Name="Parameters.Name.Caption" Value="名前" />
+			<Item Name="Parameters.Owner.Caption" Value="担当者" />
+			<Item Name="Parameters.ResponsibleDepartment.Caption" Value="部門" />
+			<Item Name="Parameters.SourceLeadId.Caption" Value="ソースのリードID" />
+		</Items>
+	</Group>
+</Resources>

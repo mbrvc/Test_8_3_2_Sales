@@ -1,0 +1,34 @@
+= MetaData.Schema.UId "03d3b337-cda2-4993-ab53-d0bdf2c4bd43"
+= MetaData.Schema.A2 "ForecastItem"
+= MetaData.Schema.A5 "7c408f6d-0911-41c7-b495-80ace275c6f2"
+= MetaData.Schema.B6 "ac31baee-da21-4a6a-8206-cc9cad5b9385"
+= MetaData.Schema.EG1.UId "90354997-0e86-420b-b974-05d849976049"
+= MetaData.Schema.EG1.A2 "ForecastItemEventsProcess"
+= MetaData.Schema.EG1.A5 "7c408f6d-0911-41c7-b495-80ace275c6f2"
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D7 "56da6b7d-f028-4107-ba85-7c60db4f85ec"
++ MetaData.Schema.D2 {"UId":"0c62cbfb-4c07-460c-ba26-67ea6a41f63f","A2":"Forecast","A3":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A4":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A5":"7c408f6d-0911-41c7-b495-80ace275c6f2","S2":"b295071f-7ea9-4e62-8d1a-919bf3732ff2","S4":"ba399098-a520-4a1b-9ab2-2ec7ea8d97c9","E6":true,"E9":true,"E17":"ForecastId","E18":"ForecastName"}
++ MetaData.Schema.D2 {"UId":"c26ea7e2-0bdc-4886-b935-dc2082ddda7b","A2":"ForecastDimension","A3":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A4":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A5":"7c408f6d-0911-41c7-b495-80ace275c6f2","S2":"b295071f-7ea9-4e62-8d1a-919bf3732ff2","S4":"c83de6c5-e072-4faf-9401-3092055fe96d","E6":true,"E17":"ForecastDimensionId"}
++ MetaData.Schema.D2 {"UId":"47ecc95a-0f87-4f4d-a872-22bd71593fa2","A2":"DimensionValueId","A3":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A4":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A5":"7c408f6d-0911-41c7-b495-80ace275c6f2","S2":"23018567-a13c-4320-8687-fd6f9e3699bd"}
++ MetaData.Schema.D2 {"UId":"2e7ac2a0-e614-4bef-a4ba-0254a3399dc4","A2":"IsDeleted","A3":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A4":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A5":"7c408f6d-0911-41c7-b495-80ace275c6f2","S2":"90b65bf8-0ffc-4141-8779-2420877af907"}
++ MetaData.Schema.D2 {"UId":"56da6b7d-f028-4107-ba85-7c60db4f85ec","A2":"Parent","A3":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A4":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A5":"7c408f6d-0911-41c7-b495-80ace275c6f2","S2":"b295071f-7ea9-4e62-8d1a-919bf3732ff2","S4":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","E6":true,"E17":"ParentId"}
++ MetaData.Schema.D2 {"UId":"dfc4f2d2-ee03-479e-85ad-a86b5c67078e","A2":"Name","A3":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A4":"03d3b337-cda2-4993-ab53-d0bdf2c4bd43","A5":"e361335e-8405-403c-ae87-309c09fd3acb","S2":"ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd","E21":true}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","0c62cbfb-4c07-460c-ba26-67ea6a41f63f","c26ea7e2-0bdc-4886-b935-dc2082ddda7b","47ecc95a-0f87-4f4d-a872-22bd71593fa2","2e7ac2a0-e614-4bef-a4ba-0254a3399dc4","56da6b7d-f028-4107-ba85-7c60db4f85ec","dfc4f2d2-ee03-479e-85ad-a86b5c67078e"]
+= MetaData.Schema.D20.A2 "ForecastItemEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

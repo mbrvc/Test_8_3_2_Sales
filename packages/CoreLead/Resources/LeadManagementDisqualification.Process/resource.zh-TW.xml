@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="潛在商機被認定為聯絡人" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="從潛在客戶管理流程排除潛在客戶" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="潛在商機階段已更改" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="讀取聯絡" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="讀取潛在商機" />
+			<Item Name="Caption" Value="牽頭取消資格" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="牽頭取消資格" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="資格審核程序的識別碼" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

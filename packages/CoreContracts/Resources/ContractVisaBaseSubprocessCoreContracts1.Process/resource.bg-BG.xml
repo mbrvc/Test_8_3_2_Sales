@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="Ново одобрение" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="Режим на добавяне на запис" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="Създаден идентификатор на запис" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Дадено одобрение" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="Анулирай всички предишни одобрения" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="Обект" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="Ако обектът отговаря на следните условия" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Намерено предоставено одобрение" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Параметрите не са преминали" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Помисли за предишното одобрение" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Грешка" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="Намери положително одобрение" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="Прочети некачените данни" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Начало на процеса" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Дадено одобрение" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="Дадено одобрение" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="Уникален идентификатор на запис" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Одобрението е анулирано" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="Одобрението е анулирано" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="Уникален идентификатор на запис" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Одобрението е отхвърлено" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="Одобрението е отхвърлено" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="Уникален идентификатор на запис" />
+			<Item Name="Caption" Value="Получаване на одобрение на договора" />
+			<Item Name="LaneSets.ContractVisa.Caption" Value="Получаване на одобрение на договора" />
+			<Item Name="LaneSets.ContractVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Contract.Caption" Value="Договор" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Делегирането е разрешено" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Помисли за предишното одобрение" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Цел на одобрението" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Одобрител" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Резултат" />
+		</Items>
+	</Group>
+</Resources>

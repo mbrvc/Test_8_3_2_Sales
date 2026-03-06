@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAccountScriptTask.Caption" Value="Tạo hoặc cập nhật tài khoản theo kết quả thẩm định" />
+			<Item Name="BaseElements.ChangeContactAccount.Caption" Value="Liên kết liên hệ tới tổ chức" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;16be3651-8fe2-4159-8dd0-a803d4683dd3&quot;,&quot;ColumnMetaPath&quot;:&quot;5c6ca10e-1180-4c1e-8a50-55a72ff9bdd4&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{adff468f-5785-4238-a962-2d46a6df9207}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as account#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;25d7c1ab-1de0-4501-b402-02e0e5a72d6e&quot;,&quot;ResourceItemName&quot;:null,&quot;MetaDataCollectionValue&quot;:null}}]}" />
+			<Item Name="BaseElements.ChangeContactScriptTask.Caption" Value="Tạo hoặc cập nhật liên hệ theo kết quả thẩm định" />
+			<Item Name="BaseElements.ChangeLeadStageDistribution.Caption" Value="Giai đoạn của lead- Phân chia" />
+			<Item Name="BaseElements.ChangeLeadStageDistribution.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;bc0c2d60-5a3d-4840-aa4e-c60ea776e206&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;DisplayValue&quot;:&quot;[#Lookup.Stage.Distribution#]&quot;,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#Lookup.22341cd1-5b33-4c40-9011-6f7693ef6e44.14cfc644-e3ed-497e-8279-ed4319bb8093#]&quot;,&quot;MetaPath&quot;:null,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;22341cd1-5b33-4c40-9011-6f7693ef6e44&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Đồng ý" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="KHÔNG" />
+			<Item Name="BaseElements.ExclusiveGatewayAccountConnection.Caption" Value="Liên kết liên hệ tới tổ chức?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="Lead có được chỉ định chưa?" />
+			<Item Name="BaseElements.ExclusiveGatewayQualifiedAccount.Caption" Value="Tổ chức có tồn tại không?" />
+			<Item Name="BaseElements.LinkAccountToLead.Caption" Value="Liên kết tổ chức tới Lead" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;32949ae4-ff13-48f5-9f5d-45a74558ea55&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{adff468f-5785-4238-a962-2d46a6df9207}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as account#]&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;25d7c1ab-1de0-4501-b402-02e0e5a72d6e&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.LinkContactToLead.Caption" Value="Liên kết liên hệ tới Lead" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;ad490d58-054a-4d85-9246-dd8466eb3983&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{21f03e5d-1b78-48dc-9e30-1c86f9161488}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as contact#]&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;16be3651-8fe2-4159-8dd0-a803d4683dd3&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.QualifiedAccountExistsSequenceFlow.Caption" Value="Đồng ý" />
+			<Item Name="BaseElements.QualifiedContactExistsSequenceFlow.Caption" Value="Liên hệ tồn tại" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Đọc dữ liệu lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Value" Value="Id:0:0,LeadName:1:1" />
+			<Item Name="BaseElements.ReadSystemSettings.Caption" Value="Đọc cài đặt hệ thống" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.OrderInfo.Value" Value="SysSettings:1:1,Id:0:0" />
+			<Item Name="BaseElements.TerminateQualified.Caption" Value="Lead đủ điều kiện" />
+			<Item Name="Caption" Value="Thẩm định lead" />
+			<Item Name="LaneSets.LeadQualificationProcess.Caption" Value="Quy trình thẩm định lead" />
+			<Item Name="LaneSets.LeadQualificationProcess.Lanes.LeadQualification.Caption" Value="Thẩm định lead" />
+			<Item Name="Parameters.AccountId.Caption" Value="Được kiểm định như tài khoản" />
+			<Item Name="Parameters.ContactId.Caption" Value="Được kiểm định như tài khoản" />
+			<Item Name="Parameters.CreateAccountOnQualification.Caption" Value="Tạo tài khoản mới về thẩm định khách hàng tiềm năng" />
+			<Item Name="Parameters.CreateAccountOnQualification.DisplayValue" Value="[#Đọc các cài đặt hệ thống. Mục đầu tiên của bộ sưu tập kết quả.Giá trị Logic#]" />
+			<Item Name="Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="Parameters.LeadAccountCategory.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Loại#]" />
+			<Item Name="Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="Parameters.LeadAccountId.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Account #]" />
+			<Item Name="Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="Parameters.LeadAccountName.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Tên tài khoản #]" />
+			<Item Name="Parameters.LeadAccountName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{85e56029-bf1f-46b8-9293-a6395e7f00f9}]#]" />
+			<Item Name="Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="Parameters.LeadAddress.DisplayValue" Value="[#Đọc dữ liệu dẫn. Mục đầu tiên của bộ sưu tập kết quả.Đường phố #]" />
+			<Item Name="Parameters.LeadAddress.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{76b846c6-6af5-40c2-9576-5c5dbc0d6200}]#]" />
+			<Item Name="Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="Parameters.LeadAddressType.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Kiểu địa chỉ #]" />
+			<Item Name="Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="Parameters.LeadAnnualRevenue.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Doanh thu hằng năm #]" />
+			<Item Name="Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="Parameters.LeadBusinessPhone.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Điện thoại doanh nghiệp #]" />
+			<Item Name="Parameters.LeadBusinessPhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{94a3a853-08cb-485f-89f4-182878a5aaeb}]#]" />
+			<Item Name="Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="Parameters.LeadCity.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Thành phố #]" />
+			<Item Name="Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="Parameters.LeadContactId.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Liên hệ #]" />
+			<Item Name="Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="Parameters.LeadContactName.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Tên liên hệ #]" />
+			<Item Name="Parameters.LeadContactName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{865eb25f-3941-423f-a4c0-c7834368a7af}]#]" />
+			<Item Name="Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="Parameters.LeadCountry.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Quốc gia#]" />
+			<Item Name="Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="Parameters.LeadDear.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Biến đổi #]" />
+			<Item Name="Parameters.LeadDear.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{ee7282d6-232b-449f-bf7b-1bd2e1f36a58}]#]" />
+			<Item Name="Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="Parameters.LeadDecisionRole.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Vai trò #]" />
+			<Item Name="Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="Parameters.LeadDepartment.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Phòng ban#]" />
+			<Item Name="Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="Parameters.LeadEmail.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.email #]" />
+			<Item Name="Parameters.LeadEmail.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{fee32d81-7e24-4a34-91c7-3083e4d4938f}]#]" />
+			<Item Name="Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="Parameters.LeadEmployeesNumber.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Số nhân viên #]" />
+			<Item Name="Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="Parameters.LeadFax.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Fax #]" />
+			<Item Name="Parameters.LeadFax.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{75485248-dedd-4fa5-ace4-787e2d097627}]#]" />
+			<Item Name="Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="Parameters.LeadFullJobTitle.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Chức danh công việc đầy đủ #]" />
+			<Item Name="Parameters.LeadFullJobTitle.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{4d0cc359-3e5f-481c-b8aa-117ca6b24c06}]#]" />
+			<Item Name="Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="Parameters.LeadGender.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Giới tính #]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="Parameters.LeadIndustry.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Ngành #]" />
+			<Item Name="Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="Parameters.LeadJob.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Chức danh công việc #]" />
+			<Item Name="Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="Parameters.LeadMobilePhone.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. SĐT di động #]" />
+			<Item Name="Parameters.LeadMobilePhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{40fef1d9-f9d9-4246-a90f-389e256aacd4}]#]" />
+			<Item Name="Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="Parameters.LeadOwnership.DisplayValue" Value="[# Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Thực thể kinh doanh #]" />
+			<Item Name="Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="Parameters.LeadRegion.DisplayValue" Value="[# Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Tình/thành #]" />
+			<Item Name="Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="Parameters.LeadSalutation.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Biến đổi #]" />
+			<Item Name="Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="Parameters.LeadWebsite.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Web#]" />
+			<Item Name="Parameters.LeadWebsite.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e753916c-14d1-4213-bb77-9334d5e6bf7f}]#]" />
+			<Item Name="Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="Parameters.LeadZip.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Mã ZIP/ postal #]" />
+			<Item Name="Parameters.LeadZip.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e1f35c38-67f2-4da3-a3f6-d4294aada246}]#]" />
+		</Items>
+	</Group>
+</Resources>

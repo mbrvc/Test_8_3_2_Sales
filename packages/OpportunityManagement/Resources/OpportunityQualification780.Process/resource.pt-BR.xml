@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pt-BR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Preparar a apresentação" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Preparar a apresentação" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Preparar a apresentação" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Ligar para o cliente recebendo feedbacks e concordar com a apresentação" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Ligar para o cliente: especificar o interesse, organizar a apresentação" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Ligar para o cliente: especificar o interesse, organizar a apresentação" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Definir o estágio para Apresentação" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Concluído" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Reunião agendada" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Ligar mais tarde" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Mostrar a página do cliente da chamada" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="O estágio da oportunidade foi modificado, mas não para Qualificação" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Identidade do registro" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Inserir os detalhes da oportunidade" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="nulo" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Inserir os detalhes da oportunidade" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Inserir os detalhes da oportunidade" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Ler os dados da oportunidade" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Estágio da oportunidade modificado para Qualificação" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Identidade do registro" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Encerrar" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Iniciar o processo de apresentação" />
+			<Item Name="Caption" Value="Qualificação v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Conjunto de faixas 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Faixa 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Abrir imediatamente a página de chamada do cliente" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="falso" />
+		</Items>
+	</Group>
+</Resources>

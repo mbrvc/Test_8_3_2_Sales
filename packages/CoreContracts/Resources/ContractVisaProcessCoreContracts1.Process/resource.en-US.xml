@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Approval rejected" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Save" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Approval granted" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Caption" Value="Getting the contract approved" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.Contract.DisplayValue" Value="[#RecordId#]" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.IsAllowedToDelegate.Caption" Value="Delegation permitted" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.IsAllowedToDelegate.DisplayValue" Value="[#Specify approval parameters.Delegation permitted#]" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.IsPreviousVisaCounts.Caption" Value="Consider previous approval" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.IsPreviousVisaCounts.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaObjective.Caption" Value="Approval purpose" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaObjective.DisplayValue" Value="[#Specify approval parameters.Approval objective#]" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaOwner.Caption" Value="Approver" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaOwner.DisplayValue" Value="[#Specify approval parameters.Approver#]" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaResult.Caption" Value="Result" />
+			<Item Name="BaseElements.EmailBodyVisaApproved.Caption" Value="Generate email body" />
+			<Item Name="BaseElements.EmailBodyVisaRejected.Caption" Value="Generate email body" />
+			<Item Name="BaseElements.EmailSubjectVisaApproved.Caption" Value="Generate email subject" />
+			<Item Name="BaseElements.EmailSubjectVisaRejected.Caption" Value="Generate email subject" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Caption" Value="Send email to owner" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityCategory.DisplayValue" Value="[#Lookup.Activity category.Email#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Body.Caption" Value="Body" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyConfig.Caption" Value="Body config for content builder" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyTemplateType.Caption" Value="What kind of email to send?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyTemplateType.DisplayValue" Value="Custom message" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.CyclicTask.Caption" Value="Cyclic task" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateEntityId.Caption" Value="Record for macros" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateId.Caption" Value="Template message" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IgnoreErrors.Caption" Value="Ignore email errors" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IgnoreErrors.DisplayValue" Value="true" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Importance.Caption" Value="Importance" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Importance.DisplayValue" Value="Medium" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Listing.Caption" Value="Listing" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Property.Caption" Value="Property" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recipient1.Caption" Value="To 1" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recipient1.DisplayValue" Value="[#Read owner.First item of resulting collection.Email#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.DisplayValue" Value="Send email to owner" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Value" Value="Send email to owner" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.SendEmailType.Caption" Value="How is the message sent?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.SendEmailType.DisplayValue" Value="Send email automatically" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Sender.Caption" Value="From" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Sender.DisplayValue" Value="[#System setting.Mailbox for sending email with information on approval#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Subject.Caption" Value="Subject" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Subject.DisplayValue" Value="[#Email subject#]" />
+			<Item Name="BaseElements.ForbitContractChange.Caption" Value="Forbid contract editing" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.AddRights.Caption" Value="List of rights to add" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.AddRights.DisplayValue" Value="[]" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.DataSourceFilters.Caption" Value="Object meets condition" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.DeleteRights.Caption" Value="List of rights to delete" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.DeleteRights.DisplayValue" Value="[{Id:&quot;6e2fc91c-01aa-4c79-a2b9-7b0e1896b2f5&quot;,Name:&quot;All roles and users&quot;,CanRead:false,CanEdit:true,CanDelete:true,Source:&quot;1&quot;,Grantee:&quot;AllRolesAndUsers&quot;,Value:&quot;&quot;}]" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.EntitySchemaUId.DisplayValue" Value="897be3e4-0333-467d-88e2-b7a945c0d810" />
+			<Item Name="BaseElements.GiveRightsToOwner.Caption" Value="Allow owner to edit" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.AddRights.Caption" Value="List of rights to add" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.AddRights.DisplayValue" Value="[{Id:&quot;13c7b81c-15c4-41e0-872d-b3f630e982e7&quot;,ParameterName:&quot;Employee1&quot;,Name:&quot;[#Read contract.First item of resulting collection.Owner#]&quot;,CanRead:true,CanEdit:true,CanDelete:true,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{a870c1ce-bfa0-4d8b-8b91-f65750ebcaa7}].[Parameter:{7357770f-8b54-46b0-8ac6-9419f1e3851d}].[EntityColumn:{11951c89-228f-4178-a5df-6104b727af13}]#]&quot;,OperationRightLevel:&quot;2&quot;}]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DataSourceFilters.Caption" Value="Object meets condition" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DeleteRights.Caption" Value="List of rights to delete" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DeleteRights.DisplayValue" Value="[]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.Employee1.DisplayValue" Value="[#Read contract.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.EntitySchemaUId.DisplayValue" Value="897be3e4-0333-467d-88e2-b7a945c0d810" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Caption" Value="Allow approver to read" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.AddRights.Caption" Value="List of rights to add" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.AddRights.DisplayValue" Value="[{Id:&quot;c6d0a247-634d-4113-8471-9fce9fb79995&quot;,ParameterName:&quot;Role1&quot;,Name:&quot;[#Specify approval parameters. Approver#]&quot;,CanRead:true,CanEdit:false,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Role&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{836ca04a-78fa-4cf4-a449-453ee4c8b6cd}].[Parameter:{e0dd21fb-3d51-44e8-b854-0e07c860de49}]#]&quot;,OperationRightLevel:&quot;2&quot;}]" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DataSourceFilters.Caption" Value="Object meets condition" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DeleteRights.Caption" Value="List of rights to delete" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DeleteRights.DisplayValue" Value="[]" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.EntitySchemaUId.DisplayValue" Value="897be3e4-0333-467d-88e2-b7a945c0d810" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.Role1.Caption" Value="Role1" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.Role1.DisplayValue" Value="[#Specify approval parameters.Approver#]" />
+			<Item Name="BaseElements.InputVisaParameters.Caption" Value="Specify approval parameters" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Caption" Value="Buttons" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.DisplayValue" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;f3e3b4f4-4c3e-4efd-b334-bd6521c4fef7&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;ButtonOk&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;f3e3b4f4-4c3e-4efd-b334-bd6521c4fef7&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;ButtonOk&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Caption" Value="Items" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.DisplayValue" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e0dd21fb-3d51-44e8-b854-0e07c860de49&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Approver&quot;,&quot;name&quot;:&quot;VisaOwner&quot;,&quot;isRequired&quot;:true,&quot;dataSource&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;4e06d591-5e64-4ada-8d8c-ecc485ed6411&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Approval objective&quot;,&quot;name&quot;:&quot;Objective&quot;,&quot;isMultiline&quot;:true,&quot;isRequired&quot;:false,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e4157d41-c7c0-423c-90ea-9b31a9527bea&quot;,&quot;controlEditType&quot;:&quot;12&quot;,&quot;caption&quot;:&quot;Delegation permitted&quot;,&quot;name&quot;:&quot;IsAllowedToDelegate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e0dd21fb-3d51-44e8-b854-0e07c860de49&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Approver&quot;,&quot;name&quot;:&quot;VisaOwner&quot;,&quot;isRequired&quot;:true,&quot;dataSource&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;4e06d591-5e64-4ada-8d8c-ecc485ed6411&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Approval objective&quot;,&quot;name&quot;:&quot;Objective&quot;,&quot;isMultiline&quot;:true,&quot;isRequired&quot;:false,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e4157d41-c7c0-423c-90ea-9b31a9527bea&quot;,&quot;controlEditType&quot;:&quot;12&quot;,&quot;caption&quot;:&quot;Delegation permitted&quot;,&quot;name&quot;:&quot;IsAllowedToDelegate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntityId.Caption" Value="Object" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntitySchemaUId.Caption" Value="Object schema" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntryPointId.Caption" Value="Entry point" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ExtendedClientModule.Caption" Value="Extending custom module" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsAllowedToDelegate.Caption" Value="Delegation permitted" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsRunning.Caption" Value="Running" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Objective.Caption" Value="Approval objective" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.PressedButtonCode.Caption" Value="Code of the button that the user clicked" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Caption" Value="Title" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.DisplayValue" Value="New approval" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Value" Value="New approval" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.VisaOwner.Caption" Value="Approver" />
+			<Item Name="BaseElements.ReadContract.Caption" Value="Read contract" />
+			<Item Name="BaseElements.ReadContract.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadContract.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadContract.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadContract.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadContract.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadContract.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadContract.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadContract.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadContract.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadContract.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadContract.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadContract.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadOwner.Caption" Value="Read owner" />
+			<Item Name="BaseElements.ReadOwner.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadOwner.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadOwner.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadOwner.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadOwner.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadOwner.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadOwner.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadOwner.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadOwner.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.Start.Caption" Value="Process start" />
+			<Item Name="BaseElements.Terminate1.Caption" Value="Process end" />
+			<Item Name="Caption" Value="Contract approval" />
+			<Item Name="LaneSets.ContractVisa.Caption" Value="Contract approval" />
+			<Item Name="LaneSets.ContractVisa.Lanes.ContractAuthor.Caption" Value="Contract author" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.BodyApproved.Caption" Value="BodyApproved" />
+			<Item Name="Parameters.BodyApproved.DisplayValue" Value="Contract No. {0} is approved." />
+			<Item Name="Parameters.BodyApproved.Value" Value="Contract No. {0} is approved." />
+			<Item Name="Parameters.BodyReject.Caption" Value="BodyReject" />
+			<Item Name="Parameters.BodyReject.DisplayValue" Value="Approval for contract No. {0} is rejected." />
+			<Item Name="Parameters.BodyReject.Value" Value="Approval for contract No. {0} is rejected." />
+			<Item Name="Parameters.EmailBody.Caption" Value="Email body" />
+			<Item Name="Parameters.EmailSubject.Caption" Value="Email subject" />
+			<Item Name="Parameters.RecordId.Caption" Value="RecordId" />
+			<Item Name="Parameters.SubjectApproved.Caption" Value="SubjectApproved" />
+			<Item Name="Parameters.SubjectApproved.DisplayValue" Value="Contract approved" />
+			<Item Name="Parameters.SubjectApproved.Value" Value="Contract approved" />
+			<Item Name="Parameters.SubjectReject.Caption" Value="SubjectReject" />
+			<Item Name="Parameters.SubjectReject.DisplayValue" Value="Approval rejected" />
+			<Item Name="Parameters.SubjectReject.Value" Value="Approval rejected" />
+		</Items>
+	</Group>
+</Resources>

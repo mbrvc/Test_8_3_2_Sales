@@ -1,0 +1,101 @@
+.dashboard-grid-container {
+	height: 100%;
+	.empty-container-list-message {
+		font-size: 18px;
+	}
+	.dashboard-grid-list {
+		padding: 45px 14px 12px 14px;
+		background: white;
+		height: 100%;
+		overflow: auto;
+		margin-top: 5px;
+		.grid-layout-column {
+			min-height: 14px;
+			.t-label {
+				font-size: 16px;
+			}
+			.t-label.grid-number {
+				text-align: right;
+				font-weight: bold;
+			}
+			.t-label.grid-header {
+				font-size: 14px;
+				color: #444;
+			}
+		}
+		.grid-layout-row {
+			min-height: 34px;
+		}
+	}
+}
+
+.dashboard-grid-container.widget-green {
+	.dashboard-grid-list {
+		.grid-layout-column {
+			.t-label {
+				color: #6cb039;
+			}
+			.t-label.grid-header {
+				color: #444;
+			}
+		}
+	}
+}
+
+.dashboard-grid-container.widget-turquoise {
+	.dashboard-grid-list {
+		.grid-layout-column {
+			.t-label {
+				color: #5bc8c4;
+			}
+			.t-label.grid-header {
+				color: #444;
+			}
+		}
+	}
+}
+
+.dashboard-grid-createbutton, .dashboard-grid-gotobutton {
+	float: right;
+	background-color: transparent;
+	border: 1px solid #FFF;
+	margin: 1px 4px 0px 0px;
+	font-size: 18px;
+	color: #FFF;
+	padding-top: 0.1em;
+    padding-bottom: 0em;
+}
+
+.t-btn-style-default.dashboard-grid-createbutton {
+	background: #20c964;
+	&:hover {
+		background: #20c964 !important;
+	}
+}
+
+.t-btn-style-default.dashboard-grid-gotobutton {
+	background: #00bfa5;
+	&:hover {
+		background: #00bfa5;
+	}
+}
+
+#PortalCasePageNumberLabel{
+	font-size: 1.5em;
+	text-align: right;
+}
+
+.DashboardModuleContainer {
+	.default-widget-header {
+		z-index: 1400;
+	}
+}
+
+.portal-dashboard-grid-list {
+	padding: 45px 12px 14px 12px;
+	margin: 0.5em;
+}
+
+.dashboard-grid-container.portal-list {
+	font-size: inherit;
+}

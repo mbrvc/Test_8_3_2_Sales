@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "97991cdc-e919-44d6-88ae-b08b504b3325",
+    "Name": "MessagePublisherBySection",
+    "ModifiedOnUtc": "\/Date(1458555447000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "1bd40929-9ab9-40ad-9af7-d6abcab85bf8",
+      "Name": "MessagePublisherBySection"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "e182df32-2660-448d-b97e-ce6721de888c",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Section",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "fb377f13-6cad-4a71-9f5a-064d198cb667",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "MessagePublisher",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hu-HU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Caption" Value="Adjon engedélyt a tulajdonosnak a fiók módosítására" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.Caption" Value="A hozzáadandó jogok listája" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DataSourceFilters.Caption" Value="Az objektum megfelel a feltételnek" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.Caption" Value="A törölni kívánt jogok listája" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.Caption" Value="Alkalmazott 1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.EntitySchemaUId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Caption" Value="Engedélyt ad a tulajdonosnak a fiók összes lehetőségének megtekintéséhez" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.AddRights.Caption" Value="A hozzáadandó jogok listája" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DataSourceFilters.Caption" Value="Az objektum megfelel a feltételnek" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DeleteRights.Caption" Value="A törölni kívánt jogok listája" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.Employee1.Caption" Value="Alkalmazott 1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.EntitySchemaUId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Caption" Value="Adjon engedélyt a tulajdonosnak a kapcsolattartás módosítására" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.AddRights.Caption" Value="A hozzáadandó jogok listája" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DataSourceFilters.Caption" Value="Az objektum megfelel a feltételnek" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DeleteRights.Caption" Value="A törölni kívánt jogok listája" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.Employee1.Caption" Value="Alkalmazott 1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.EntitySchemaUId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Caption" Value="Adjon engedélyt a tulajdonosnak a kapcsolattartás módosítására" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.AddRights.Caption" Value="A hozzáadandó jogok listája" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DataSourceFilters.Caption" Value="Az objektum megfelel a feltételnek" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DeleteRights.Caption" Value="A törölni kívánt jogok listája" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.Employee1.Caption" Value="Alkalmazott 1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.EntitySchemaUId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Nem" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Igen" />
+			<Item Name="BaseElements.DefaultSequenceFlow4.Caption" Value="Nem" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Telepített fiók" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Olvassa el a lehetőség tulajdonosát" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Az összesített függvény oszlopának neve" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="A nem véglegesített adatok olvasása" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Vegye figyelembe az időt a szűrőben" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="A szűrők adatforrása" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Olvasható oszlopok" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Összesített függvénytípus" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Ne olvassa el a keresőoszlopok megjelenített értékeit" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Az olvasandó rekordok száma" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Oszlopok sorrendje" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Először olvassa el" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Feljegyzések gyűjteménye" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Rekordok száma" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Az így létrejött gyűjtemény első tétele" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Eredményes gyűjtemény" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Olvasott rekordok száma" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Az eredmény típusa" />
+			<Item Name="BaseElements.ScriptTask4.Caption" Value="Az értékesítést nyilvántartások adminisztrálják?" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Lehetőség tulajdonosának megváltoztatása" />
+			<Item Name="Caption" Value="Hozzáférési jogok beállítása a lehetőség tulajdonosának megváltozásakor" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="1. medence" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="1. sáv" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.Caption" Value="IsOpportunityRightsUsed" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.DisplayValue" Value="hamis" />
+		</Items>
+	</Group>
+</Resources>

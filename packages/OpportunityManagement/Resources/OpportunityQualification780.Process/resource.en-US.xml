@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Prepare presentation" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Account#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Contact.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Contact#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Duration.DisplayValue" Value="20" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Opportunity.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Id#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Prepare presentation" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Prepare presentation" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Call customer to receive feedback and agree on presentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Account#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.ActivityCategory.DisplayValue" Value="[#Lookup.Activity category.Call#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Contact.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Contact#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Opportunity.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Id#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Call customer: specify interest, arrange presentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Call customer: specify interest, arrange presentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.ShowExecutionPage.DisplayValue" Value="[#Open call customer page immediately#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Set stage to Presentation" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Completed" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Meeting scheduled" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Call later" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Show call customer page" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Opportunity stage was modified but not to Qualification" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;17c0a3c8-5502-44f7-b107-9b21796767b3&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,uId:&quot;49ce241b-3c4f-48d0-9d8d-736ccf66017d&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;797ac352-4979-4d28-906f-82feb6dbc9dc&quot;,caption:&quot;Stage&quot;,referenceSchemaUId:&quot;ccf7d813-fc83-47ad-be61-8f3b3b98a54f&quot;,dataValueType:{id:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,name:&quot;Lookup&quot;,isNumeric:false,editor:{controlTypeName:&quot;LookupEdit&quot;,controlXType:&quot;lookupedit&quot;},useClientEncoding:true}},comparisonType:&quot;NotEqual&quot;,rightExpression:{expressionType:&quot;Parameter&quot;,dataValueType:{id:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,name:&quot;Lookup&quot;,isNumeric:false,editor:{controlTypeName:&quot;LookupEdit&quot;,controlXType:&quot;lookupedit&quot;},useClientEncoding:true},parameterValues:[{displayValue:&quot;&amp;quot;Qualification&amp;quot;&quot;,parameterValue:&quot;&amp;quot;c2067b11-0ee0-df11-971b-001d60e938c6&amp;quot;&quot;}]}}]}" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Id#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Enter the opportunity details" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.GenerateDecisionsFromColumn.DisplayValue" Value="false" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Enter the opportunity details" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Enter the opportunity details" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read opportunity data" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Opportunity stage modified to Qualification" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Terminate" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Start presentation process" />
+			<Item Name="BaseElements.UserTask1.Parameters.CustomPropertyValues.DisplayValue" Value="{&quot;OpenConductPresentationCard&quot;:true}" />
+			<Item Name="BaseElements.UserTask1.Parameters.OpportunityId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Id#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.ProcessSchemaUId.DisplayValue" Value="[#Lookup.Workspace process in package (view).Presentation v7.8.0#]" />
+			<Item Name="Caption" Value="Qualification v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Open call customer page immediately" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="false" />
+		</Items>
+	</Group>
+</Resources>

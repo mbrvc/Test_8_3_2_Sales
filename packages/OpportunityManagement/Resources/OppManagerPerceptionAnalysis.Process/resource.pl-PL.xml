@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pl-PL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Przygotuj i prześlij obliczenie wniosku" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Przygotuj i prześlij obliczenie wniosku" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Przygotuj i prześlij obliczenie wniosku" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Przygotuj wniosek" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Przygotuj wniosek" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Przygotuj wniosek" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Nie" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Anulowane, zakończone" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Anulowane, zakończone" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Zmodyfikowano etap" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Zmieniono etap szansy sprzedaży" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Odczytaj dane z wyszukiwania &quot;Podział sprzedaży&quot;" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Name:1:1" />
+			<Item Name="BaseElements.ReadOpportunityData.Caption" Value="Odczyt danych szans sprzedaży" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow5.Caption" Value="Tak" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Czy wymagane jest obliczenie wniosku?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;2f2b2cb9-f22b-4966-8f9b-47b437803b07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;ba47c6c2-59c7-48a7-9cb3-82748390f533&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Czy wymagane jest obliczenie wniosku?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Czy wymagane jest obliczenie wniosku?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Czy wymagane jest obliczenie wniosku?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Strona wybierania odpowiedzi na pytanie &quot;Czy wymagana jest kalkulacja propozycji?&quot;" />
+			<Item Name="Caption" Value="Rozwój oferty" />
+			<Item Name="LaneSets.PerceptionAnalysis.Caption" Value="Rozwój oferty" />
+			<Item Name="LaneSets.PerceptionAnalysis.Lanes.SalesManager.Caption" Value="Przedstawiciel handlowy" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Bieżąca szansa sprzedaży" />
+			<Item Name="Parameters.MainContact.Caption" Value="Kontakt główny" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Zmodyfikowano etap" />
+		</Items>
+	</Group>
+</Resources>

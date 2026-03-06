@@ -1,0 +1,77 @@
+﻿{
+  "Descriptor": {
+    "UId": "1a146b5e-55c4-4582-98c1-80182ce44f58",
+    "Name": "ProjectRole",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 1,
+    "Schema": {
+      "UId": "fea6a5b4-c59a-4824-9844-49b5694b53df",
+      "Name": "ProjectRole"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "1c0f586f-b552-444a-9126-d5ef80205f70",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ExternalRate",
+        "DataTypeValueUId": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+      },
+      {
+        "ColumnUId": "3fabd836-6a53-4d8d-9069-6df88d9dae1e",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ProcessListeners",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "60d0cd19-0ac3-4f03-a125-35421aaeee0e",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "JobTitle",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "9928edec-4272-425a-93bb-48743fee4b04",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ModifiedOn",
+        "DataTypeValueUId": "d21e9ef4-c064-4012-b286-fa1a8171da44"
+      },
+      {
+        "ColumnUId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "e4dc8763-b985-4d80-ab26-5a9fd007e63b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "InternalRate",
+        "DataTypeValueUId": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+      },
+      {
+        "ColumnUId": "e80190a5-03b2-4095-90f7-a193a960adee",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "CreatedOn",
+        "DataTypeValueUId": "d21e9ef4-c064-4012-b286-fa1a8171da44"
+      }
+    ]
+  }
+}

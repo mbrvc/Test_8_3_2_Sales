@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hr-HR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Nazovite kupca: odredite interes, dogovorite prezentaciju" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Navedite potrebe i zahtjeve korisnika.&#xA;2. Navedite vremenski okvir.&#xA;3. Odredite proračun korisnika.&#xA;4. Navedite datum i vrijeme prezentacije.&#xA;5. Navedite sudionike prezentacije.&#xA;6. Navedite izvor prilike.&#xA;7. Navedite konkurente ako ih ima." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Nazovite kupca: odredite interes, dogovorite prezentaciju" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Nazovite kupca: odredite interes, dogovorite prezentaciju" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Nazovite kupca: odredite interes, dogovorite prezentaciju" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Navedite potrebe i zahtjeve korisnika.&#xA;2. Navedite vremenski okvir.&#xA;3. Odredite proračun korisnika.&#xA;4. Navedite datum i vrijeme prezentacije.&#xA;5. Navedite sudionike prezentacije.&#xA;6. Navedite izvor prilike.&#xA;7. Navedite konkurente ako ih ima." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Nazovite kupca: odredite interes, dogovorite prezentaciju" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Nazovite kupca: odredite interes, dogovorite prezentaciju" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Kontakt" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Nazovi kasnije, nema odgovora" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Nazovi kasnije, nema odgovora" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Račun" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Izmijenjena faza" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Izmijenjena faza prilike" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Prikupite informacije o kupcima s javnih izvora" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Napravite popis donositelja odluka i vlasnika poduzeća.&#xA;2. Pronađite korisne informacije o donositeljima odluka i vlasnicima tvrtki i priložite ih u tab &quot;Privitci&quot;.&#xA;3. Pronađite profile donositelja odluka na društvenim mrežama.&#xA;4. Pronađite korisne informacije o povijesti tvrtke i priložite ih u tab &quot;Privitci&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Prikupite informacije o kupcima s javnih izvora" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Prikupite informacije o kupcima s javnih izvora" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Prikupite informacije o kupcima s javnih izvora" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Napravite popis donositelja odluka i vlasnika poduzeća.&#xA;2. Pronađite korisne informacije o donositeljima odluka i vlasnicima tvrtki i priložite ih u &quot;Privitke&quot; tab.&#xA;3. Pronađite profile donositelja odluka na društvenim mrežama.&#xA;4. Pronađite korisne informacije o povijesti tvrtke i priložite ih u &quot;Privitke&quot; tab." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Prikupite informacije o kupcima s javnih izvora" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Prikupite informacije o kupcima s javnih izvora" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Čitaj podatke o prilikama" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Potrebna analiza" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Potrebna analiza" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Prodajni predstavnik" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Trenutna prilika" />
+			<Item Name="Parameters.MainContact.Caption" Value="Glavni kontakt" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Izmijenjena faza" />
+		</Items>
+	</Group>
+</Resources>

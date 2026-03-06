@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="OrderPassportHelper" />
+			<Item Name="LocalizableStrings.CannotSetProductCountMessage.Value" Value="Quantity of one of the products is higher than in the order" />
+			<Item Name="LocalizableStrings.CascadeCycleMessage.Value" Value="Unable to link the specified step as it will cause chart looping" />
+			<Item Name="LocalizableStrings.ValidateOrderProductQuantityErrorMessage.Value" Value="Incorrect number. {0} is already distributed in the installment plan steps of &quot;{1}&quot; type" />
+			<Item Name="LocalizableStrings.ValidateTotalAmountPlanErrorMessage.Value" Value="Sum of the &quot;Expected amount&quot; field values cannot exceed order amount. Maximum value is {0}" />
+			<Item Name="LocalizableStrings.ValidateTotalPercentageErrorMessage.Value" Value="Sum of the &quot;Percentage, %&quot; field values cannot exceed 100%. Maximum value is {0}%" />
+		</Items>
+	</Group>
+</Resources>

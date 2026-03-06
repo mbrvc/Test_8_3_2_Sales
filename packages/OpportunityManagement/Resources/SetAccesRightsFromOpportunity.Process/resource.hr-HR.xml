@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hr-HR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Caption" Value="Daj dopuštenje vlasniku za izmjenu korisnika" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.Caption" Value="Popis prava za dodavanje" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DataSourceFilters.Caption" Value="Objekt zadovoljava uvjet" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.Caption" Value="Popis prava za brisanje" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Caption" Value="Dopustite vlasniku da vidi sve prilike korisnika" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.AddRights.Caption" Value="Popis prava za dodavanje" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DataSourceFilters.Caption" Value="Objekt zadovoljava uvjet" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DeleteRights.Caption" Value="Popis prava za brisanje" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Caption" Value="Dati dopuštenje vlasniku za izmjenu kontakta" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.AddRights.Caption" Value="Popis prava za dodavanje" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DataSourceFilters.Caption" Value="Objekt zadovoljava uvjet" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DeleteRights.Caption" Value="Popis prava za brisanje" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Caption" Value="Dopusti vlasniku izmjenu kontakta" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.AddRights.Caption" Value="Popis prava za dodavanje" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DataSourceFilters.Caption" Value="Objekt zadovoljava uvjet" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DeleteRights.Caption" Value="Popis prava za brisanje" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Ne" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Da" />
+			<Item Name="BaseElements.DefaultSequenceFlow4.Caption" Value="Ne" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Korisnik instaliran" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Pročitaj vlasnika prilike" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Naziv stupca agregatne funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Pročitaj neizvršene podatke" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Uzmite u obzir vrijeme u filtru" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Izvor podataka filtera" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Stupci za čitanje" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Vrsta agregatne funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Nemojte čitati prikazane vrijednosti stupaca pretraživanja" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Broj zapisa za čitanje" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Redoslijed stupaca" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Pročitaj prvo" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Zbirka zapisa" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Broj zapisa" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Rezultat funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Prva stavka u konačnoj zbirci" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Dobivena kolekcija" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Rezultat funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Rezultat funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Broj pročitanih zapisa" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Vrsta rezultata" />
+			<Item Name="BaseElements.ScriptTask4.Caption" Value="Prodaja se administrira putem zapisa?" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Promijeni vlasnika prilike" />
+			<Item Name="Caption" Value="Postavi prava pristupa kada se promijeni vlasnik prilike" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Bazen 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Traka 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.Caption" Value="IsOpportunityRightsUsed" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.DisplayValue" Value="netočno" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,128 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+      "A2": "ForecastsModule",
+      "A5": "2bf6d2fe-ec32-4883-8072-43f34d7a4a06",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "ac31baee-da21-4a6a-8206-cc9cad5b9385",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 1,
+      "HD6": "null",
+      "HD5": [
+        {
+          "UId": "61251f68-bb38-4ef8-8b26-d076fdf2329c",
+          "A2": "BaseSchemaModuleV2",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HW1": "6eab7f29-8988-47df-874f-ca2d8b6da237",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "69fad4e9-701c-4118-a7e6-c83da62159af",
+          "A2": "LocalizationUtilities",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HW1": "77e1761d-aa26-4a2e-8775-3ce620f54937",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "962cb241-937b-4406-96d4-141edbb20778",
+          "A2": "ViewGeneratorV2",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HW1": "7e110d23-daea-4c33-a707-a95d7780598c",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "665dd137-1a3b-4a65-954b-984a34a23d91",
+          "A2": "ForecastBuilder",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HW1": "88dc986b-e61c-471e-a676-74d87dd5431f",
+          "HW2": "ClientUnitSchemaManager"
+        }
+      ],
+      "HD7": [
+        {
+          "UId": "bbb8da2e-3343-492d-9c2d-87cef441450c",
+          "A2": "GetForecastInfo",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX2": 1
+        },
+        {
+          "UId": "adb06f1d-0e57-4cc1-bf0f-17a7bb589ba6",
+          "A2": "ReloadForecast",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX1": 1,
+          "HX2": 1
+        },
+        {
+          "UId": "89e02353-ffd3-40d8-80d6-fddb4664daaa",
+          "A2": "GetHistoryState",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX1": 1,
+          "HX2": 1
+        },
+        {
+          "UId": "28e5a2de-d335-4dd4-9bc6-c73fd1124674",
+          "A2": "ReplaceHistoryState",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX1": 1
+        },
+        {
+          "UId": "b9069c89-8464-48c7-8f2f-2900d56d9ea4",
+          "A2": "PushHistoryState",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX1": 1
+        },
+        {
+          "UId": "4ef87fbd-c750-44a6-b0ad-3699f041a93f",
+          "A2": "InitDataViews",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX1": 1,
+          "HX2": 1
+        },
+        {
+          "UId": "23ce8c51-8294-4ba1-8950-2932d7445061",
+          "A2": "InitContextHelp",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX1": 1,
+          "HX2": 1
+        },
+        {
+          "UId": "2986ccb3-6edc-4bc9-9b7d-5cd3ecb7453c",
+          "A2": "SetForecastResult",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX2": 1
+        },
+        {
+          "UId": "e13f8e6a-a235-4e94-8df4-2a7e22109337",
+          "A2": "GetRecordInfo",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "HX2": 1
+        },
+        {
+          "UId": "ef171030-aab8-4c8c-a444-9aedd681908e",
+          "A2": "CardModuleResponse",
+          "A3": "f38a00d3-94e1-46ab-89b5-2fcb685754c4",
+          "A4": "f38a00d3-94e1-46ab-89b5-2fcb685754c4"
+        }
+      ],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "Input": {
+    "Readonly": "Нередактируемое поле",
+    "ShowPassword": "Показать пароль",
+    "HidePassword": "Скрыть пароль"
+  },
+  "ButtonToggleGroup": {
+    "ButtonToggleGroupItem": {
+      "NotificationsPostfix": "c уведомлениями"
+    }
+  },
+  "Carousel": {
+    "NoData": "Нет данных",
+    "PrevButtonCaption": "Предыдущий элемент",
+    "NextButtonCaption": "Следующий элемент"
+  },
+  "ChipList": {
+    "ChipListOverlay": {
+      "CloseButtonTitle": "Закрыть",
+      "NoData": "Нет данных"
+    },
+    "AriaLabel": "Выбранные значения",
+    "AriaLabelFor": "Выбранные значения для",
+    "Chip": {
+      "RemoveButtonCaption": "Удалить"
+    }
+  },
+  "ComboBox": {
+    "Readonly": "Нередактируемое поле",
+    "NoData": "Нет данных",
+    "EmptyDisplayValue": "Нет отображаемого значения",
+    "AddNewRecord": "Добавить",
+    "InvalidValueSyntax": "Выберите значение из списка",
+    "IsGoToSourceAllowedTooltip": "Перейти к списку записей",
+    "OpenSection": "Открыть секцию",
+    "CheckAll": "Выбрать всё",
+    "ClearAll": "Скинуть всё",
+    "SelectValue": "Выбрать значение",
+    "ClearValue": "Очистить значение"
+  },
+  "DataGrid": {
+    "AddColumns": "Добавить колонки",
+    "AddColumnsTo": "Добавить колонки в",
+    "Title": "Реестр {0}",
+    "ColumnToolbar": {
+      "Hide": "Спрятать",
+      "Freeze": "Закрепить",
+      "Unfreeze": "Открепить",
+      "Rename": "Переименовать",
+      "Edit": "Свойства",
+      "Title": "Меню колонки",
+      "SortAscending": "Сортировать по возрастанию",
+      "SortDescending": "Сортировать по убыванию",
+      "ClearSorting": "Очистить сортировку",
+      "AriaLabel": "Меню колонки"
+    },
+    "ActionsToolbar": {
+      "AriaLabel": "Меню списка",
+      "Title": "Меню списка",
+      "DataGridSettingsLabel": "Общие настройки реестра",
+      "SaveDataGridSettings": {
+        "Label": "Сохранить новые настройки по умолчанию",
+        "Confirmation": "Новые настройки списка по умолчанию будут сохранены для всех пользователей. Продолжить?",
+        "SuccessStatus": "Настройки сохранены"
+      },
+      "OverwriteDataGridSettings": {
+        "Label": "Перезаписать текущие настройки для всех",
+        "Confirmation": "Новые настройки списка по умолчанию будут сохранены и заменят текущие настройки для всех пользователей. Продолжить?",
+        "SuccessStatus": "Настройки сохранены"
+      },
+      "ResetDataGridSettings": {
+        "Label": "Восстановить настройки по умолчанию",
+        "Confirmation": "Вернуть для списка настройки по умолчанию?",
+        "SuccessStatus": "Настройки реестра по умолчанию успешно восстановлены"
+      }
+    },
+    "RowToolbar": {
+      "Open": "Открыть",
+      "Copy": "Копировать",
+      "Delete": "Удалить",
+      "Title": "Меню строки",
+      "RunBusinessProcess": "Запустить бизнес процесс"
+    },
+    "Statuses": {
+      "ColumnAddedSuccessfully": "Колонка успешно добавлена",
+      "ColumnsAddedSuccessfully": "Колонки успешно добавлены",
+      "ColumnHiddenSuccessfully": "Колонка успешно спрятана",
+      "ColumnFrozenSuccessfully": "Колонка успешно закреплена",
+      "ColumnUnfrozenSuccessfully": "Колонка успешно откреплена",
+      "ColumnChangedSuccessfully": "Колонка успешно изменена"
+    }
+  },
+  "BulkActions": {
+    "Delete": "Удалить",
+    "Export": "Экспорт в Excel",
+    "AddTag": "Добавить тег",
+    "RemoveTag": "Удалить тег",
+    "Merge": "Объединить",
+    "RowsSelection": {
+      "Selected": "выбрано",
+      "SelectAll": "Выбрать все",
+      "ClearSelection": "Отменить выбор"
+    }
+  },
+  "DataTable": {
+    "BulkActions": {
+      "MoreActions": "Больше действий",
+      "AriaLabel": "Массовые действия для {0}"
+    },
+    "StatusBar": {
+      "AriaLabel": "Действия редактирования для {0}"
+    },
+    "NoData": "Нет данных",
+    "NoColumns": "Нет добавленных колонок",
+    "NotFoundColumn": "Колонка не найдена",
+    "ColumnSticky": "Закрепленная колонка",
+    "Columns": {
+      "ChangeWidth": "Изменить ширину",
+      "ChangeWidthOf": "Изменить ширину {0}"
+    },
+    "Hints": {
+      "Sort": "Сортировать",
+      "SortWithCaption": "Сортировать {0}",
+      "NotSorted": "сейчас без сортировки",
+      "SortedAscending": "сейчас отсортировано по возрастанию",
+      "SortedDescending": "сейчас отсортировано по убыванию",
+      "SortAscending": "Сортировать по возрастанию",
+      "SortDescending": "Сортировать по убыванию",
+      "StartEditing": "Изменить",
+      "ReadonlyCell": "Нередактируемое поле",
+      "CancelChanges": "Отменить",
+      "AddItem": "Добавить новую запись",
+      "RowControls": "Управление строкой"
+    },
+    "AddItem": "Добавить",
+    "SaveItemsChanges": "Сохранить все",
+    "CancelItemsChanges": "Отменить",
+    "RowsSelection": {
+      "Selected": "выбрано",
+      "SelectAll": "Выбрать все",
+      "SelectRow": "Выбрать строку",
+      "ClearSelection": "Отменить выбор",
+      "RowsSelected": "Строк выбрано: {0}"
+    }
+  },
+  "Dialog": {
+    "Ok": "ОК",
+    "Yes": "Да",
+    "No": "Нет",
+    "Save": "Сохранить",
+    "DoNotSave": "Не сохранять",
+    "Close": "Закрыть",
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "Notification": "Уведомление",
+    "Overwrite": "Перезаписать",
+    "ProcessSchemaSavedWithValidationError": "Схема процесса успешно сохранена, однако ошибки валидации препятствуют его запуску."
+  },
+  "CanDiscardUnsavedData": {
+    "Default": {
+      "Message": "У вас есть несохраненные изменения, которые будут утеряны. Продолжить?"
+    },
+    "List": {
+      "Message": "Реестр содержит несохраненные изменения. Они будут утеряны, если вы продолжите. Сохранить изменения?"
+    },
+    "Page": {
+      "Message": "Страница содержит несохраненные изменения. Они будут утеряны, если вы продолжите. Сохранить изменения?"
+    }
+  },
+  "Gallery": {
+    "NoData": "Нет данных",
+    "MenuActions": "Действия",
+    "DateAdded": "Добавлен",
+    "SelectItem": "Выберите элемент",
+    "Item": {
+      "ActionsButtonCaption": "Действия для элемента"
+    }
+  },
+  "WebInput": {
+    "LinkButtonHint": "Открыть ссылку"
+  },
+  "EmailInput": {
+    "AddEmailHint": "Отправить email"
+  },
+  "FileInput": {
+    "Delete": "Удалить",
+    "Cancel": "Отмена",
+    "Attach": "Прикрепить",
+    "FileIcon": "Иконка файла",
+    "EmptyFileName": "Файл без имени",
+    "MaxFileSizeLimitReached": "Размер файла не должен превышать {0}MB"
+  },
+  "FileList": {
+    "RowToolbar": {
+      "Download": "Загрузить"
+    },
+    "Placeholder": {
+      "Title": "Перетащите файлы сюда",
+      "Description": "или нажмите",
+      "Upload": "Загрузить"
+    }
+  },
+  "NumberInput": {
+    "AriaLabel": "Число"
+  },
+  "ImageInput": {
+    "Alt": "Поле изображения",
+    "Upload": "Загрузить",
+    "Change": "Сменить",
+    "Clear": "Удалить",
+    "AltAbbreviation": "Аббревиатура",
+    "AltIcon": "Пустое значение поля изображения"
+  },
+  "DataGridColumnEditDialog": {
+    "SaveButton": "Сохранить",
+    "CancelButton": "Отмена",
+    "ColumnProperties": "Свойства колонки",
+    "Title": "Заголовок",
+    "FilterHeader": "Как отфильтровать записи",
+    "SortingHeader": "Сотрировать записи",
+    "SortColumn": "Сортировать по",
+    "WhatToDisplay": "Что отобразить",
+    "AggregationColumn": "Колонка",
+    "SortOrder": "Направление сортировки",
+    "SetupFilters": "Настроить фильтры",
+    "EditFilters": "Изменить фильтры"
+  },
+  "DataTableBooleanCell": {
+    "BooleanValue": {
+      "True": "Да",
+      "False": "Нет"
+    }
+  },
+  "MessageEditor": {
+    "ErrorCode": {
+      "AuthorizationError": "Не удалось авторизоваться. Попробуйте еще раз позже или обратитесь к администратору системы.",
+      "FormatError": "Неверный формат запроса. Проверьте правильность структуры исходных данных и выходных параметров ваших действий.",
+      "LimitError": "Достигнут лимит токенов. Работа с Creatio.ai временно приостановлена. Обратитесь к администратору для пополнения токенов.",
+      "ServiceAvailabilityError": "Сервис временно недоступен. Попробуйте снова позже.",
+      "ExecutionError": "Возникла ошибка при обработке запроса. Повторите попытку позже или обратитесь к администратору.",
+      "ConfigurationError": "Обнаружена проблема конфигурации. Проверьте настройки системы или обратитесь к администратору.",
+      "InsufficientPermissions": "У вас нет прав доступа к этому агенту или скиллу. Обратитесь к администратору для настройки.",
+      "UnknownError": "Возникла неизвестная ошибка. Попробуйте снова позже или обратитесь к администратору.",
+      "CharacterLimitExceededError": "Достигнут лимит символов в запросе пользователя. Проверьте настройки системы или обратитесь к администратору за помощью.",
+      "ToolCallsInvokesLimitExceeded": "Превышен лимит вызовов функции: слишком много последовательных автоматических вызовов без ввода от пользователя или повторного выполнения одной и той же функции."
+    }
+  },
+  "SmartDateTimeFormat": {
+    "At": "в",
+    "TodayAt": "Сегодня в {0}",
+    "YesterdayAt": "Вчера в {0}",
+    "DayBeforeYesterdayAt": "Позавчера в {0}"
+  },
+  "LookupFormat": {
+    "EmptyDisplayValue": "Нет отображаемого значения"
+  },
+  "TimerDateTimeFormat": {
+    "MonthAbbreviation": "мес",
+    "DaysAbbreviation": "d",
+    "HoursAbbreviation": "ч",
+    "MinutesAbbreviation": "м"
+  },
+  "TabPanel": {
+    "CloseTabHint": "Закрыть вкладку"
+  },
+  "AppToolbar": {
+    "Logo": {
+      "Title": "Перейти к рабочему столу"
+    },
+    "QuickRunProcess": {
+      "Title": "Запустить процесс",
+      "SuccessMessage": "Процесс успешно запущен",
+      "NotConfiguredQuickProcessesMessage": "Быстрое создание записей еще не настроено",
+      "OtherProcessesCaption": "Остальные процессы"
+    },
+    "Settings": {
+      "Title": "Настройки"
+    },
+    "UserProfile": {
+      "Title": "Профиль пользователя",
+      "MenuItems": {
+        "Profile": "Профиль пользователя",
+        "Logout": "Выйти",
+        "OrganizationProfile": "Профиль организации"
+      }
+    },
+    "New": {
+      "Title": "Добавить",
+      "NoItemTitle": "Быстрое создание записей еще не настроено"
+    },
+    "Help": {
+      "Title": "Помощь",
+      "MenuItems": {
+        "OnlineHelp": "Перейти к справке",
+        "NeedHelp": "Задать вопрос в поддержку",
+        "ReleaseNotes": "Описание релизов",
+        "ExternalAccess": "Предоставить доступ поддержке"
+      },
+      "ReleaseNotesUrl": "https://academy.creatio.com/docs/8.x/resources/category/release-notes",
+      "EmailBodyTemplate": "body=%0D%0A%0D%0ASite: {0}%0D%0ACustomer ID: {1}%0D%0AProduct: {2}%0D%0AVersion: {3}%0D%0AScreen size: {4}%0D%0ALocalization: {5}%0D%0APage: {6}",
+      "SupportSubject": "Вопрос по",
+      "AccessGrantedMessage": "Доступ предоставлен"
+    },
+    "NavigationPanelButton": {
+      "Title": "Панель навигации"
+    },
+    "LegacySidePanelButton": {
+      "Title": "Панель дополнений"
+    },
+    "CommunicationPanelButton": {
+      "Title": "Коммуникационная панель"
+    },
+    "NotificationsPanelButton": {
+      "Title": "Панель уведомлений"
+    },
+    "WorkspaceExplorer": {
+      "Title": "Конфигурация"
+    },
+    "ConfigurationErrorsButton": {
+      "Title": "Ошибки компиляции",
+      "WorkspaceExplorerTemplate": "Чтобы просмотреть список ошибок и исправить их перейдите в раздел <a href ='{0}' target='_blank'>Управление конфигурацией</a>."
+    },
+    "WebfarmErrorsButton": {
+      "ErrorsLabel": "<strong>Подробности ошибки:</strong><br/>",
+      "LIMITED_DESIGN_MODE_ERROR_TITLE": "Ограниченный режим конфигурации",
+      "LIMITED_DESIGN_MODE_ERROR_MESSAGE": "Маршрутизировано на обычный узел приложения. Не используйте его для настройки, так как изменения могут не распространиться на другие узлы. Дизайнерский узел может быть недоступен по разным причинам. Подробнее можно узнать в логах Creatio и/или оркестратора. Обычное использование может быть продолжено."
+    }
+  },
+  "NavigationPanel": {
+    "CollapseButton": {
+      "CollapseCaption": "Свернуть навигационную панель",
+      "ExpandCaption": "Развернуть навигационную панель"
+    },
+    "SearchFilter": {
+      "PlaceholderCaption": "Поиск приложения..."
+    },
+    "SearchResultsCaption": "Результаты поиска",
+    "EmptySearchResult": {
+      "Title": "Не найдено элементов, соответствующих критериям поиска.",
+      "Subhead": "Очистите или измените критерии поиска."
+    }
+  },
+  "ReadMoreDirective": {
+    "Label": "Показать больше"
+  },
+  "ChatSettings": {
+    "ChatWindow": {
+      "Bots": {
+        "Name": "Creatio.ai"
+      }
+    },
+    "Channel": {
+      "ActiveChatsValidationError": "Канал не может быть удален, пока есть активные чаты или чаты на распределении. Пожалуйста завершите чаты и попробуйте снова."
+    },
+    "History": {
+      "Captions": {
+        "StartDate": "Чат начат: {0}, ",
+        "EndDate": "Чат завершен: {0}, "
+      }
+    }
+  },
+  "Timer": {
+    "timePassedTpl": "Прошло {0}",
+    "timeBeforeCountStartTpl": "До даты начала отсчета осталось {0}",
+    "overdueTpl": "Просрочено на {0}",
+    "timeLeftTpl": "Осталось {0}",
+    "timeIsUpTpl": "Время истекло",
+    "waitingForStartDateTpl": "Дата начала отсчета не наступила",
+    "dateNotSet": "0ч 0м"
+  },
+  "SearchFilter": {
+    "ColumnsGroups": {
+      "SelectMenuLabel": "Поиск по колонке",
+      "AllOption": "Все",
+      "Title": "Выберите колонку фильтрации"
+    },
+    "ClearIconTitle": "Очистить поиск"
+  },
+  "AppBackground": {
+    "Dialog": {
+      "SuccessfullySaved": "Изменения успешно сохранены",
+      "ErrorOnSave": "Ошибка при попытке применить изменения"
+    },
+    "SetupAppearance": {
+      "DeleteDesktop": {
+        "ConfirmationDialogTitle": "Вы уверенны, что хотите удалить рабочий стол \"{0}\"?",
+        "Error": {
+          "Deletion": "Ошибка удаления рабочего стола",
+          "Configuration": "Ошибка конфигурации"
+        },
+        "Success": "Рабочий стол \"{0}\" был успешно удален"
+      }
+    }
+  },
+  "SpecificationFilter": {
+    "NoData": "Нет данных",
+    "Boolean": {
+      "Yes": "Да",
+      "No": "Нет"
+    },
+    "String": {
+      "Placeholder": "Введите текст"
+    },
+    "Numeric": {
+      "Placeholder": "Введите число",
+      "To": "до",
+      "MaxValueError": "Значение выше максимального",
+      "MinValueError": "Значение ниже минимального"
+    }
+  },
+  "GlobalSearch": {
+    "PlaceholderCaption": "Поиск..."
+  },
+  "AllowedResults": {
+    "Caption": "Возможные результаты",
+    "TaskCompleted": "Задача завершена."
+  },
+  "LicenseIndicator": {
+    "Title": "Требуется лицензия"
+  },
+  "TagSelect": {
+    "AddTagInRecordButtonCaption": "Добавить тег",
+    "CreateNewTagButtonCaption": "Создать новый тег"
+  },
+  "SelectList": {
+    "EditItemActionButtonCaption": "Редактировать запись",
+    "DeleteItemActionButtonCaption": "Удалить запись",
+    "NoData": "Нет данных"
+  },
+  "Playbook": {
+    "Caption": "Плейбук",
+    "Hint": "Компонент отображает подсказки и инструкции пользователям для получения информации из базы знаний на каждом шаге работы по динамическому кейсу",
+    "Placeholder": {
+      "Title": "Нет связанных статей базы знаний",
+      "Description": "Пожалуйста, настройте связанные статьи для текущей стадии динамического кейса в разделе Playbooks"
+    },
+    "Actions": {
+      "Back": "Назад",
+      "OpenInDialog": "Открыть в модальном окне"
+    },
+    "Dialog": {
+      "Actions": {
+        "Close": "Закрыть",
+        "OpenPage": "Открыть в новой вкладке"
+      }
+    }
+  },
+  "Conversation": {
+    "Caption": "Диалог",
+    "Copilot": {
+      "TypingMessage": "Подготовка ответа",
+      "Action": {
+        "Replace": "Заменить выделенное",
+        "InsertAbove": "Вставить выше",
+        "InsertBelow": "Вставить ниже"
+      }
+    }
+  },
+  "Breadcrumbs": {
+    "AriaLabel": "Навигационная цепочка"
+  },
+  "ExpansionPanel": {
+    "Collapse": "Свернуть",
+    "Expand": "Развернуть"
+  },
+  "ProgressBar": {
+    "AriaLabel": "Индикатор выполнения"
+  },
+  "OperatorState": {
+    "ChatStatesMenuCaption": "Статус чата",
+    "CtiStatesMenuCaption": "Статус телефонии"
+  },
+  "MultiList": {
+    "NoDataMessage": "Пока нет недавних элементов",
+    "NoDataBySearchFilter": "Нет записей, соответствующих условиям фильтра",
+    "NoDataBySearchFilterSubtitle": "Очистите фильтр или измените его условия"
+  },
+  "SkeletonLoader": {
+    "Loading": "Загрузка..."
+  },
+  "CopyClipboard": {
+    "Copied": "Скопировано"
+  },
+  "Placeholder": {
+    "Default": {
+      "Title": "Здесь еще ничего нет",
+      "Subhead": "Добавьте данные и начинайте работу"
+    }
+  },
+  "MaskLoader": {
+    "Loading": "Загрузка"
+  },
+  "Tooltip": {
+    "Mode": {
+      "Error": "Ошибка",
+      "Default": "Подсказка"
+    }
+  },
+  "Validators": {
+    "Autocomplete": {
+      "Message": "Выберите значение из списка",
+      "SelectionWindowMessage": "Выберите значение из списка или окна выбора"
+    },
+    "Required": {
+      "Message": "Необходимо указать значение"
+    },
+    "MaxLength": {
+      "Message": "Превышена допустимая длина текста ({{actualLength}}/{{maxLength}})"
+    },
+    "MinLength": {
+      "Message": "Не достигнута допустимая длина текста ({{actualLength}}/{{minLength}})"
+    },
+    "DatetimePickerSyntax": {
+      "Message": "Неправильный формат даты и времени"
+    },
+    "DatePickerSyntax": {
+      "Message": "Неправильный формат даты"
+    },
+    "TimePickerSyntax": {
+      "Message": "Неправильный формат времени"
+    },
+    "RegExp": {
+      "Message": "Неправильный формат значения"
+    },
+    "PhoneNumber": {
+      "Message": "Неправильный номер телефона"
+    },
+    "SchemaNamePrefix": {
+      "NoSchemaNamePrefixMessage": "Код должен начинаться с префикса {{schemaNamePrefix}}.",
+      "OnlySchemaNamePrefixMessage": "Введите хотя бы еще один символ."
+    },
+    "SchemaNameAllowedSymbols": {
+      "Message": "Используйте a-z, A-Z, 0-9, нижнее подчеркивание или тире. Только буквы могут быть первыми."
+    },
+    "UniqueCodeColumnValue": {
+      "Message": "Значение '{{controlValue}}' уже существует в колонке 'Код'."
+    }
+  },
+  "BaseViewModel": {
+    "DataSourceAttributeRemoved": "Колонка удалена",
+    "ValidationErrorMessageSingleErrorField": "Поле: {0}. Ошибка: {1}",
+    "ValidationErrorMessageSeveralErrorFields": "Поля: {0}. Ошибка: {1}",
+    "RefreshModelDataConflict": "В системе есть обновленные данные для текущей страницы. Чтобы их отобразить. сохраните или отмените внесенные изменения и обновите страницу.",
+    "WarningModelsWithCircularDependencies": "Некоторые модели имеют циклические зависимости и не были загружены",
+    "LoadingModelErrorMessage": "Произошла ошибка при выполнении запроса",
+    "ErrorMessageOnEmptyRelationColumn": "Невозможно сохранить страницу. Заполните значение поля  {{caption}} или удалите значения связанных полей."
+  },
+  "LoadDataRequest": {
+    "SuccessMessage": "Данные обновлены"
+  },
+  "CopilotIntentDataSource": {
+    "DefaultValues": {
+      "Prompt": "Четко и кратко опишите цель пользователя. Подробно изложите шаги, необходимые для достижения цели пользователя. Опишите ожидаемый результат от LLM. Это должно включать любую необходимую информацию или контекст, который необходимо знать LLM.\n\n## Общие правила\n1. Вы не можете создавать новые объекты без явного подтверждения от пользователя.\n2. Правило 2: ...\n3. ...\n\n## Общие ограничения\n1. Избегайте предположений о намерениях пользователя; уточняйте запросы, когда это необходимо.\n2. Ограничение 2: ...\n3. ...\n\n## Требования к выводу\n1. Вывод должен быть менее 300 символов и не более 2-3 предложений.\n2. Требование 2: ...\n3. ...\n\n## Процесс\n1. Используйте контекст текущей страницы для чтения данных и полей страницы. На основе этой информации ...\n2. Шаг 2: ...\n3. ..."
+    }
+  },
+  "PhoneInput": {
+    "CallButtonHint": "Позвонить"
+  },
+  "Navigation": {
+    "DoesntHaveAddPageMessage": "Для записи нет страницы редактирования. Системному администратору необходимо проверить настройку параметров кнопки в дизайнере Freedom UI",
+    "GoToEntityDesignerMessage": "Для настройки страниц перейдите по ссылке: {0}"
+  },
+  "Sidebar": {
+    "PredefinedSidebarGroups": {
+      "CommunicationPanel": "Коммуникационная панель",
+      "NotificationsPanel": "Панель уведомлений"
+    }
+  },
+  "TranslateToggle": {
+    "DefaultCaption": {
+      "Translated": "Показать оригинал",
+      "Original": "Перевод"
+    }
+  },
+  "DateTimePicker": {
+    "AriaNextMonthLabel": "Следующий месяц",
+    "AriaPrevMonthLabel": "Предыдущий месяц",
+    "AriaNextYearLabel": "Следующий год",
+    "AriaPrevYearLabel": "Предыдущий год",
+    "DateTimePickerIconTitle": "Date/Time",
+    "DatePickerIconTitle": "Календарь",
+    "TimePickerIconTitle": "Время",
+    "Readonly": "Нередактируемое поле"
+  }
+}

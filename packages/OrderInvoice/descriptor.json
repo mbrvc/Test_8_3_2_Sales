@@ -1,0 +1,21 @@
+﻿{
+  "Descriptor": {
+    "UId": "25b0287a-c3a8-4066-b6ef-e5dad7c3be5a",
+    "PackageVersion": "7.8.0",
+    "Name": "OrderInvoice",
+    "ModifiedOnUtc": "\/Date(1732030536000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+        "PackageVersion": "7.8.0",
+        "Name": "Invoice"
+      },
+      {
+        "UId": "ef11e995-ba92-40e9-9077-1a6fee8d4c35",
+        "PackageVersion": "7.8.0",
+        "Name": "Order"
+      }
+    ]
+  }
+}

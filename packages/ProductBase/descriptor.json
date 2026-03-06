@@ -1,0 +1,27 @@
+﻿{
+  "Descriptor": {
+    "UId": "4a37386b-d976-41f8-a469-63bd93d24027",
+    "PackageVersion": "7.8.0",
+    "Name": "ProductBase",
+    "ModifiedOnUtc": "\/Date(1732030536000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "613fd913-be03-46ce-909b-f44e4225469e",
+        "PackageVersion": "7.8.0",
+        "Name": "UIv2"
+      },
+      {
+        "UId": "650ba69a-f061-ae66-b69b-aa0708ee0631",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtProductBase",
+        "Type": 1
+      },
+      {
+        "UId": "a7d9c356-450c-46d7-bc85-72dca4e280ba",
+        "PackageVersion": "7.8.0",
+        "Name": "NUI"
+      }
+    ]
+  }
+}

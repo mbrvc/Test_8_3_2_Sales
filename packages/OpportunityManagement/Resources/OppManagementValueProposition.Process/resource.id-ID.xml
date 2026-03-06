@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="id-ID">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Ya" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Dibatalkan" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Dibatalkan" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Apakah presentasi sudah dijadwalkan?" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Tahap dimodifikasi" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Tahap opportunity dimodifikasi" />
+			<Item Name="BaseElements.MakePresentation2.Caption" Value="Adakan presentasi" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.DisplayValue" Value="Adakan presentasi" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.Value" Value="Adakan presentasi" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Perbarui informasi opportunity dengan hasil presentasi" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Perbarui daftar kontak dengan rincian peserta.&#xA;2. Tentukan pembuat keputusan dan tambahkan mereka ke &quot;Kontak&quot;.&#xA;3. Isi anggaran pelanggan.&#xA;4. Isi informasi tentang pesaing.&#xA;5. Tentukan kebutuhan pelanggan dan taktik peluang.&#xA;6. Isi produk di tab &quot;Produk&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Perbarui informasi opportunity dengan hasil presentasi" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Perbarui informasi opportunity dengan hasil presentasi" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.PresentationStateChanged.Caption" Value="Status presentasi dimodifikasi" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Baca data kesempatan" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Title:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadPresentation.Caption" Value="Baca presentasi" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.OrderInfo.Value" Value="Id:0:0" />
+			<Item Name="BaseElements.SequenceFlow7.Caption" Value="Tidak" />
+			<Item Name="Caption" Value="Presentasi" />
+			<Item Name="LaneSets.ValueProposition.Caption" Value="Presentasi" />
+			<Item Name="LaneSets.ValueProposition.Lanes.SalesManager.Caption" Value="Perwakilan sales" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunity saat ini" />
+			<Item Name="Parameters.MainContact.Caption" Value="Kontak utama" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Tahap dimodifikasi" />
+			<Item Name="Parameters.Presentation.Caption" Value="Presentasi" />
+		</Items>
+	</Group>
+</Resources>

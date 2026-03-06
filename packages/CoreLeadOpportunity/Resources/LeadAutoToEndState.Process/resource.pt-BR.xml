@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pt-BR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="Alterar os dados do Lead - Necessidades atendidas" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Caption" Value="Alterar dados do Lead - Distribuição" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Fechado com resultado positivo" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Não" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Sim" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Fechado com resultado negativo" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Ler os dados da oportunidade" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Ler os dados do estágio" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="A oportunidade está fechada" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="As necessidades do Lead estão atendidas?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.0899f09b-c748-4fa2-bec9-78da0aa4f481.Caption" Value="Sim" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.fb70b35b-100e-48e7-8ed3-5c24cb373651.Caption" Value="Não" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="&quot;As necessidades do Lead foram atendidas pela oportunidade&quot; + [#[IsOwnerSchema:false].[IsSchema:false].[Elemento:{b83c62d8-6c83-4638-8270-2aa30715adc3}].[Parâmetro:{d3d56bf1-777a-4bc7-aa00-24988a0b714f}].[EntityColumn: {790563cf-fd14-4d5d-a5fd-b6eddb10d6d3}]#] +&quot;?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="As necessidades do Lead estão atendidas?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="As necessidades do Lead estão atendidas?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Página de seleção de respostas para o item &amp;quot;As necessidades do Lead foram atendidas?&amp;quot;" />
+			<Item Name="Caption" Value="Fechamento da oportunidade" />
+		</Items>
+	</Group>
+</Resources>

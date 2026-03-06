@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="tr-TR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Installment plan page" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Value in the &quot;Actual amount&quot; cannot be negative" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Amount cannot be negative" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Value in the &quot;Expected amount&quot; cannot be negative" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Expected delivery or payment amount. The amount is calculated based on the order rate or products added to the installment plan step" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="An invoice has been generated for the payment. Do you want to modify the invoice data?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Are you sure you want to cancel the invoice and disconnect it from the installment plan?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Para birimi" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Para birimi oranları" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Delivery and payment due date. The date is calculated automatically based on the previous step and the number of deferment days. You have to fill in the value manually when selecting the “Fixed date” deferment type" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Deferment type to calculate the planned date of payment or delivery. The “Fixed date” value  is used manually for the planned date and is always specified for the first record in the detail. The “Defer from due date” and “Defer from actual date” deferment types are used for automatic date calculation from the planned or actual date of payment or delivery. The [Previous entry] field is required when those values are selected. If the “Defer from actual date” deferment type contains no actual date specified on the previous step, the calculation is performed with the planed date of the previous step" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="The &quot;Percentage, %&quot; field is non-editable for payments containing products" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="The &quot;Percentage, %&quot; field is non-editable for delivery" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="The planned payment percentage or delivery percentage of the total order. The field automatically fills with the percentage that is not distributed between the delivery and payment for the current order. Products added during the delivery or payment step are included in the calculation" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Previous payment or delivery date used to calculate the planned date of the current payment or delivery. This field is required if the “Defer from due date” or “Defer from actual date” value is specified in the [Deferment type] field" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Ürünler" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sq-AL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Klienti i mundshëm i kualifikuar si kontakt" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Përjashto klientin e mundshëm nga procesi i menaxhimit të klientit të mundshëm" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Ndryshoi faza e klientit të mundshëm" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Lexo kontaktin" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Lexo klientin e mundshëm" />
+			<Item Name="Caption" Value="Skualifikimi i klientit të mundshëm" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Skualifikimi i klientit të mundshëm" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Identifikuesi i procesit të kualifikimit" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

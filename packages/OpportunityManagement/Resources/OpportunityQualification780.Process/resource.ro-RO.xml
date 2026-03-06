@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ro-RO">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Pregătește prezentarea" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Pregătește prezentarea" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Pregătiți prezentarea" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Apelați clientul pentru a primi feedback și de a cădea de acord cu prezentarea" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Sună client: specifică interes, aranjează prezentare" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Sună client: specifică interes, aranjează prezentare" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Setează etapa în prezentare" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Finalizat" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Ședință programată" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Sună mai târziu" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Afișare pagină client apel" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Etapa de oportunitate a fost modificată, dar nu în Calificare" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Id-ul înregistrării" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Introduceți detaliile despre oportunitate" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="nul" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Introduceți detaliile despre oportunitate" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Introduceți detaliile despre oportunitate" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Citește datele despre oportunitate" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Etapa de oportunitate a fost modificată în Calificare" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Id-ul înregistrării" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Terminare" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Începeți procesul de prezentare" />
+			<Item Name="Caption" Value="Calificare v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Linia 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Deschideți imediat pagina de client a apelului" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="fals" />
+		</Items>
+	</Group>
+</Resources>

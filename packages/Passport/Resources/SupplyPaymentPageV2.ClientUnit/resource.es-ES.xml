@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="es-ES">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Página de plan de pagos" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Valor en el campo &quot;Importe real&quot; no puede ser negativo" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="El importe no puede ser negativo" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Valor de &quot;Importe esperado&quot; no puede ser negativo" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Importe esperado de entrega o pago. El importe se calcula a base de la tasa del pedido o productos añadidos al paso del plan de pagos" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Se ha generado una factura para el pago. ¿Desea modificar los datos de la factura?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="¿Está seguro de que desea cancelar la factura y desconectarla del plan de pagos?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Moneda" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Tasa de cambio" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Fecha de vencimiento de entrega y pago. La fecha se calcula de forma automática a base del paso anterior y el número de días de aplazamiento.  En caso de seleccionar el tipo de aplazamiento de &quot;Fecha determinada&quot;, debe introducir el valor manualmente" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Tipo de aplazamiento para el cálculo de la fecha prevista de pago o entrega. El valor &quot;Fecha determinada&quot; se utiliza para el cálculo manual de la fecha prevista y siempre se especifica para el primer registro del detalle. Los tipos de aplazamiento &quot;Aplazamiento de fecha de vencimiento&quot; y &quot;Aplazamiento de fecha real&quot; se utilizan para el cálculo automático de la fecha a partir de la fecha prevista o real de pago o entrega. El campo [Entrada anterior] es obligatorio si estos valores están seleccionados. Si el tipo de aplazamiento &quot;Aplazamiento de fecha real&quot; no contiene ninguna fecha real especificada en el paso anterior, el cálculo se realiza a partir de la fecha prevista del paso anterior" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="Estado de lanzamiento" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="El campo &quot;Porcentaje, %&quot;  no se puede tratar para los pagos que contienen productos" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="El campo &quot;Porcentaje, %&quot;  no se puede tratar para la entrega" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="El porcentaje esperado de pago o el porcentaje de la entrega en el total de pedido. El campo se completa automáticamente con el porcentaje que no está distribuido entre la entrega y el pago del pedido actual. En el cálculo se incluyen los productos añadidos durante los pasos de entrega o pago" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Pago o fecha de entrega anterior utilizados para calcular la fecha prevista de pago o entrega actual. Este campo es obligatorio si el campo [Tipo de aplazamiento] contiene valores &quot;Aplazamiento de fecha de vencimiento&quot; o &quot;Aplazamiento de fecha real&quot;" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Productos" />
+		</Items>
+	</Group>
+</Resources>

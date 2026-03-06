@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="id-ID">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Siapkan dan unggah perhitungan proposal" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Siapkan dan unggah perhitungan proposal" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Siapkan dan unggah perhitungan proposal" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Siapkan proposal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Siapkan proposal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Siapkan proposal" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Tidak" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Dibatalkan, selesai" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Dibatalkan, selesai" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Tahap dimodifikasi" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Tahap opportunity dimodifikasi" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Baca data dari lookup &quot;Divisi penjualan&quot;" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Name:1:1" />
+			<Item Name="BaseElements.ReadOpportunityData.Caption" Value="Baca data kesempatan" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow5.Caption" Value="Ya" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Apakah perhitungan proposal diperlukan?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;2f2b2cb9-f22b-4966-8f9b-47b437803b07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;ba47c6c2-59c7-48a7-9cb3-82748390f533&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Apakah perhitungan proposal diperlukan?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Apakah perhitungan proposal diperlukan?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Apakah perhitungan proposal diperlukan?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Halaman untuk memilih jawaban untuk item&quot;Apakah perhitungan proposal diperlukan?&quot;" />
+			<Item Name="Caption" Value="Proposal pengembangan" />
+			<Item Name="LaneSets.PerceptionAnalysis.Caption" Value="Proposal pengembangan" />
+			<Item Name="LaneSets.PerceptionAnalysis.Lanes.SalesManager.Caption" Value="Perwakilan sales" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunity saat ini" />
+			<Item Name="Parameters.MainContact.Caption" Value="Kontak utama" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Tahap dimodifikasi" />
+		</Items>
+	</Group>
+</Resources>

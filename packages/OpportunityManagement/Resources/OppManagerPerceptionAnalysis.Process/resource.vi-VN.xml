@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Chuẩn bị và tải lên tính toán đề xuất" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Chuẩn bị và tải lên tính toán đề xuất" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Chuẩn bị và tải lên tính toán đề xuất" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Chuẩn bị lời đề nghị" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Chuẩn bị lời đề nghị" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Chuẩn bị lời đề nghị" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="KHÔNG" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Đã hủy, hoàn tất" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Đã hủy, hoàn tất" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Giai đoạn đã sửa đổi" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Giai đoạn cơ hội đã sửa đổi" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Đọc dữ liệu từ lookup &quot;Phân chia bán hàng&quot;" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id: 0: 0, Tên: 1: 1" />
+			<Item Name="BaseElements.ReadOpportunityData.Caption" Value="Đọc dữ liệu cơ hội" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow5.Caption" Value="Đồng ý" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Tính toán đề xuất có được yêu cầu hay không?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;2f2b2cb9-f22b-4966-8f9b-47b437803b07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;ba47c6c2-59c7-48a7-9cb3-82748390f533&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Tính toán đề xuất có được yêu cầu hay không?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Tính toán đề xuất có được yêu cầu hay không?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Tính toán đề xuất có được yêu cầu hay không?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Trang để chọn trả lời cho mục &quot;Tính toán đề xuất có được yêu cầu hay không?&quot;" />
+			<Item Name="Caption" Value="Phát triển đề xuất" />
+			<Item Name="LaneSets.PerceptionAnalysis.Caption" Value="Phát triển đề xuất" />
+			<Item Name="LaneSets.PerceptionAnalysis.Lanes.SalesManager.Caption" Value="Đại diện bán hàng" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Cơ hội hiện tại" />
+			<Item Name="Parameters.MainContact.Caption" Value="Liên hệ chính" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Giai đoạn đã sửa đổi" />
+		</Items>
+	</Group>
+</Resources>

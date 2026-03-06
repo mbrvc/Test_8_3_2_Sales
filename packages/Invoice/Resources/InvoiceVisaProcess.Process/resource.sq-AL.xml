@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sq-AL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Miratimi i refuzuar" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Ruaj" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Miratimi u sigurua" />
+			<Item Name="BaseElements.EmailBodyVisaApproved.Caption" Value="Gjenero trupin e emailit" />
+			<Item Name="BaseElements.EmailBodyVisaRejected.Caption" Value="Gjenero trupin e emailit" />
+			<Item Name="BaseElements.EmailSubjectVisaApproved.Caption" Value="Gjenero subjektin e emailit" />
+			<Item Name="BaseElements.EmailSubjectVisaRejected.Caption" Value="Gjenero subjektin e emailit" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Caption" Value="Ndalo modifikimin e faturës" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.AddRights.Value" Value="[]" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.DeleteRights.Value" Value="[{Id:&quot;38bf63bd-a268-4fd5-aca8-448c00e844fa&quot;,CanRead:false,CanEdit:true,CanDelete:true,Source:&quot;1&quot;,Grantee:&quot;AllRolesAndUsers&quot;,Name:&quot;All roles and users&quot;}]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Caption" Value="Lejo pronarin të modifikojë" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.AddRights.Value" Value="[{Id:&quot;c5491b2a-fa9b-4478-b719-f8aa9946c0a8&quot;,CanRead:true,CanEdit:true,CanDelete:true,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Name:&quot;[#[#Read invoice.First item of resulting collection.Owner#]#]&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{a870c1ce-bfa0-4d8b-8b91-f65750ebcaa7}].[Parameter:{7357770f-8b54-46b0-8ac6-9419f1e3851d}].[EntityColumn:{c3d2e53a-5062-4930-adac-7cbcd9d3f58c}]#]&quot;,OperationRightLevel:&quot;2&quot;}]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DeleteRights.Value" Value="[]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.Employee2.Caption" Value="Punonjësi 2" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Caption" Value="Lejo miratuesin të lexojë" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.AddRights.Value" Value="[{Id:&quot;febfaf4a-4694-4c8c-a0f4-91c1d6a1ce10&quot;,CanRead:true,CanEdit:false,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Role&quot;,Name:&quot;[#Specify approval parameters. Approver#]&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{836ca04a-78fa-4cf4-a449-453ee4c8b6cd}].[Parameter:{e0dd21fb-3d51-44e8-b854-0e07c860de49}]#]&quot;,OperationRightLevel:&quot;2&quot;}]" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DeleteRights.Value" Value="[]" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.Role1.Caption" Value="Roli1" />
+			<Item Name="BaseElements.InputVisaParameters.Caption" Value="Specifiko parametrat e miratimit" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;f3e3b4f4-4c3e-4efd-b334-bd6521c4fef7&quot;,&quot;name&quot;:&quot;ButtonOk&quot;,&quot;caption&quot;:&quot;Save&quot;,&quot;style&quot;:&quot;green&quot;,&quot;performValidation&quot;:true,&quot;isEnabled&quot;:true,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e0dd21fb-3d51-44e8-b854-0e07c860de49&quot;,&quot;name&quot;:&quot;VisaOwner&quot;,&quot;caption&quot;:&quot;Approver&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;isRequired&quot;:true,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dataSource&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;4e06d591-5e64-4ada-8d8c-ecc485ed6411&quot;,&quot;name&quot;:&quot;Objective&quot;,&quot;caption&quot;:&quot;Approval objective&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;isMultiline&quot;:true,&quot;isRequired&quot;:false},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e4157d41-c7c0-423c-90ea-9b31a9527bea&quot;,&quot;name&quot;:&quot;IsAllowedToDelegate&quot;,&quot;caption&quot;:&quot;Delegation permitted&quot;,&quot;controlEditType&quot;:&quot;12&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsAllowedToDelegate.Caption" Value="Delegimi u lejua" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Objective.Caption" Value="Objektivi i miratimit" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Value" Value="Miratimi i ri" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.VisaOwner.Caption" Value="Miratuesi" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Caption" Value="Marrja e miratimit të faturës" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.VisaObjective.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{836ca04a-78fa-4cf4-a449-453ee4c8b6cd}].[Parameter:{4e06d591-5e64-4ada-8d8c-ecc485ed6411}]#]" />
+			<Item Name="BaseElements.ReadInvoice.Caption" Value="Lexo faturën" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.AggregationColumnName.Value" Value="Id" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.OrderInfo.Value" Value="Number:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadOwner.Caption" Value="Lexo pronarin" />
+			<Item Name="BaseElements.ReadOwner.Parameters.OrderInfo.Value" Value="Id:0:0,Emri:1:1" />
+			<Item Name="BaseElements.SendEmailToOwner.Caption" Value="Dërgo email te pronari" />
+			<Item Name="BaseElements.SendEmailToOwner.Parameters.Body.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{74993b60-74e2-40cb-9814-23ff874d9202}]#]" />
+			<Item Name="BaseElements.SendEmailToOwner.Parameters.Recepient.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{bff63975-7641-445b-a526-7e12cd421a7e}].[Parameter:{31f0b17f-eb70-4992-b1b1-bca006ff0170}].[EntityColumn:{dbf202ec-c444-479b-bcf4-d8e5b1863201}]#]" />
+			<Item Name="BaseElements.SendEmailToOwner.Parameters.Subject.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{3cb8a4b7-f45b-44ff-b96d-91b115085a87}]#]" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="Miratimi është anuluar ose ka ndodhur një gabim" />
+			<Item Name="BaseElements.Start.Caption" Value="Nisja e procesit" />
+			<Item Name="BaseElements.Terminate1.Caption" Value="Fundi i procesit" />
+			<Item Name="Caption" Value="Miratimi i faturës" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="Miratimi i faturës" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.InvoiceAuthor.Caption" Value="Autori i faturës" />
+			<Item Name="LocalizableStrings.BodyApproved.Value" Value="Fatura Nr. {0} është miratuar." />
+			<Item Name="LocalizableStrings.BodyRejected.Value" Value="Aprovimi për faturën Nr. {0} është refuzuar." />
+			<Item Name="LocalizableStrings.SubjectApproved.Value" Value="Fatura është miratuar" />
+			<Item Name="LocalizableStrings.SubjectRejected.Value" Value="Miratimi u refuzua" />
+			<Item Name="Parameters.EmailBody.Caption" Value="Trupi i emailit" />
+			<Item Name="Parameters.EmailSubject.Caption" Value="Subjekti i emailit" />
+			<Item Name="Parameters.RecordId.Caption" Value="RecordId" />
+		</Items>
+	</Group>
+</Resources>

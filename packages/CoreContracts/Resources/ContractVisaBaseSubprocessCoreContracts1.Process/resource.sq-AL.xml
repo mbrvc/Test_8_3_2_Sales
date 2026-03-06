@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sq-AL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="Miratim i ri" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="Filtrat e burimit të dhënave" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="Objekti" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="Objekti" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="Modaliteti i shtimit të të dhënave" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="Përcakto vlerat e kolonës" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="Të dhëna të krijuara Id" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Miratimi u sigurua" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="Anullo të gjitha miratimet e mëparshme" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="Filtrat e burimit të dhënave" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="Objekti" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="Nëse objekti përmbush kushtet vijuese" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="Përcakto vlerat e kolonës" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="U gjet miratimi i siguruar" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Nuk janë tejkaluar parametrat" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Konsidero miratimin e mëparshëm" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Gabim" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="Gjej miratimin pozitiv" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="Emri i kolonës së funksionit agregat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="Lexo të dhëna të paangazhuara" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="Konsidero kohën në filtrim" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="Filtrat e burimit të të dhënave" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="Kolona për të lexuar" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="Lloji i funksionit agregat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="Mos lexo vlerat e paraqitura të kolonave të rezultateve të kërkimit" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="Numri i të dhënave për të lexuar" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="Renditja e kolonave" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="Lexo në fillim" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="Mbledhje e të dhënave" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="Numri i të dhënave" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="Rezultati i funksionit" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="Artikulli i parë i mbledhjes rezultuese" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="Mbledhja rezultuese" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="Rezultati i funksionit" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="Rezultati i funksionit" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="Numri i të dhënave për të lexuar" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="Lloji i rezultatit" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Specifiko rezultatin" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Specifiko rezultatin" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Specifiko rezultatin" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Specifiko rezultatin" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Specifiko rezultatin" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Nisja e procesit" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Miratimi u sigurua" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="Miratimi u sigurua" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="Id e të dhënave" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Miratimi u anulua" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="Miratimi u anulua" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="Id e të dhënave" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Miratimi u refuzua" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="Miratimi i refuzuar" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="Id e të dhënave" />
+			<Item Name="Caption" Value="Miratimi i kontratës" />
+			<Item Name="LaneSets.ContractVisa.Caption" Value="Miratimi i kontratës" />
+			<Item Name="LaneSets.ContractVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Contract.Caption" Value="Kontrata" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegimi u lejua" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Konsidero miratimin e mëparshëm" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Qëllimi i miratimit" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Miratuesi" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Rezultati" />
+		</Items>
+	</Group>
+</Resources>

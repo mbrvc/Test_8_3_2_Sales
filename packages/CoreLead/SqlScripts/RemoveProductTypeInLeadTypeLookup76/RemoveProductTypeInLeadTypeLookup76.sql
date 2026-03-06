@@ -1,0 +1,4 @@
+DELETE FROM LookupInFolder WHERE LookupId IN (
+	SELECT Id FROM Lookup WHERE SysEntitySchemaUId = '50576F45-9A5E-4DF8-B7AD-76BCFE5B5073'/*ProductTypeInLeadType*/
+);
+DELETE FROM Lookup WHERE SysEntitySchemaUId = '50576F45-9A5E-4DF8-B7AD-76BCFE5B5073'/*ProductTypeInLeadType*/

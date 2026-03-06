@@ -1,0 +1,28 @@
+﻿{
+  "SqlScript": {
+    "UId": "728710b7-4bc3-4d9a-a02f-19a7d1ee275b",
+    "Name": "tsp_FindAccountSimilarRecordsMSSQL",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1523625700000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "f075590d-0b82-44be-b210-fb6204f0d5ad",
+        "Name": "VwAccountCleanDataValues"
+      },
+      {
+        "UId": "487581fb-db39-48a5-b694-80e9eb370759",
+        "Name": "fn_GetPhoneNumberSearchFormMSSql"
+      },
+      {
+        "UId": "0cfc199b-b831-408a-a4ab-f189274beaca",
+        "Name": "VwAccountCommunicationCleanDataValuesMSSQL"
+      },
+      {
+        "UId": "92660fdf-559d-475c-81ac-a3d9b137a1d9",
+        "Name": "fn_QuoteLongNameMSSQL"
+      }
+    ]
+  }
+}

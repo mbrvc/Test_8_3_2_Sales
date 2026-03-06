@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Нуждата е квалифицирана като контакт" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Изключи нуждата от процеса на управление на нужди" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Променен етап на нуждата" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Прочети контакта" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Прочети нуждата" />
+			<Item Name="Caption" Value="Дисквалификация на нуждата" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Дисквалификация на нуждата" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Идентификатор на процеса на квалификация" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Add products" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Value.5d91c041-5db5-463f-811f-0fd4cfbdacd5.displayValue" Value="[#Selection result.Custom product#]" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Value.5d91c041-5db5-463f-811f-0fd4cfbdacd5.value" Value="237ca70c-b45e-46e8-a8eb-67e30584af32" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Value.b74a8358-a1f5-4b8b-84aa-c5c2b1fc1086.displayValue" Value="[#Selection result.Name#]" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Value.b74a8358-a1f5-4b8b-84aa-c5c2b1fc1086.value" Value="037591ee-fc21-4788-9b2e-a005dd21882d" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Yes" />
+			<Item Name="BaseElements.CreateInvoiceByOrderScriptTask.Caption" Value="New invoice based on opportunity" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Has the order Id been passed?" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Open invoice page" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Fill in the needed fields and save the invoice" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Fill in the needed fields and save the invoice" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordId.DisplayValue" Value="[#New invoice Id#]" />
+			<Item Name="Caption" Value="New invoice based on this order" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Pool 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="Parameters.CreatedInvoiceId.Caption" Value="New invoice Id" />
+			<Item Name="Parameters.CurrentOrder.Caption" Value="Current order" />
+		</Items>
+	</Group>
+</Resources>

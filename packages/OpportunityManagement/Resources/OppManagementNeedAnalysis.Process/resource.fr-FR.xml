@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Définir l'intérêt, organiser la présentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Définir les besoins et les exigences du client. \ N2. Préciser le calendrier. \ N3. Préciser le budget du client. \ N4. Indiquer la date et l'heure de la présentation. \ N5. lister les participants à la présentation. \ N6. Indiquer la source de l'opportunité. \ N7. Préciser les concurrents, le cas échéant." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Préciser les besoins, organiser la présentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Définir l'intérêt, organiser la présentation" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Définir l'intérêt, organiser la présentation" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Définir les besoins et les exigences du client. \ N2. Préciser le calendrier. \ N3. Préciser le budget du client. \ N4. Indiquer la date et l'heure de la présentation. \ N5. lister les participants à la présentation. \ N6. Indiquer la source de l'opportunité. \ N7. Préciser les concurrents, le cas échéant." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Définir l'intérêt, organiser la présentation" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Définir l'intérêt, organiser la présentation" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Contact" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Appeler plus tard, pas de réponse" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Appeler plus tard, pas de réponse" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Compte" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Etape modifiée" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="L'étape de l'opportunité a été modifiée" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Collecter l'information client de sources publiques" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Créer une liste des décideurs et des propriétaires d'entreprise.&#xA;2. Trouver des informations utiles sur les décideurs et les propriétaires d'entreprise, et les joindre à l'onglet &quot;Pièces jointes&quot;.&#xA;3. Trouver les profils des décideurs dans les réseaux sociaux.&#xA;4. Trouvez des informations utiles sur l'historique de l'entreprise et attachez-les à l'onglet &quot;Pièces jointes&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Collecter l'information client de sources publiques" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Collecter l'information client de sources publiques" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Collecter l'information client de sources publiques" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Créer une liste des décideurs et des propriétaires d'entreprise.&#xA;2. Trouver des informations utiles sur les décideurs et les propriétaires d'entreprise, et les joindre à l'onglet &quot;Pièces jointes&quot;.&#xA;3. Trouver les profils des décideurs dans les réseaux sociaux.&#xA;4. Trouvez des informations utiles sur l'historique de l'entreprise et attachez-les à l'onglet &quot;Pièces jointes&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Collecter l'information client de sources publiques" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Collecter l'information client de sources publiques" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Voir les données de l'opportunité" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Analyse des besoins" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Analyse des besoins" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Responsable commercial" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunité actuelle" />
+			<Item Name="Parameters.MainContact.Caption" Value="Contact principal" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Etape modifiée" />
+		</Items>
+	</Group>
+</Resources>

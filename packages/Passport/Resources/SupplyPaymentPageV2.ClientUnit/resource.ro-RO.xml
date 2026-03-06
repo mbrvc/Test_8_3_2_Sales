@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ro-RO">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Pagina plan de rate" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Valoarea din &quot;Suma curenta&quot; nu poate fi negativa" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Suma nu poate fi negativa" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Valoarea din &quot;Suma estimata&quot; nu poate fi negativa" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Livrare sau suma plata estimata. Suma este calculata in baza ratei comenzii sau a produselor adaugate in pasul de plan de rate" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="O factura a fost generata pentru plata. Vreti sa modificati data facturii?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Sunteti siguri ca vreti sa anulati factura si sa deconectati de la planul de plati in rate?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Valuta" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Rata de schimb" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Data scadenta pentru livrare si plata. Data este calculata automat in baza pasului anterior si numarului de zile de suspendare. Este nevoie sa completati valoarea manual la selectarea tipului de suspendare &quot;Data fixata&quot;" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Tipul de suspendare pentru a calcula data platii sau livrarea planificate. Valoarea &quot;Data fixata&quot; este utilizata manual pentru data planificata si este intotdeauna specificata pentru prima inregistrare din detaliu. Tipurile de suspendare “Suspenda de la data scadenta” si “Suspenda de la data curenta” sunt utilizate pentru calculul automat de la livrarea sau data platii curente sau planificate. Campul [Intrarea anterioara] este solicitata atunci cand acele valori sunt selectate. Daca tipul de suspendare “Suspenda de la data curenta” nu contine o data curenta specificata in pasul anteriot, calculul este efectuat cu data planificata a pasului anterior" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Campul &quot;Procent, %&quot;  nu este editabil pentru plati care contin produse" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Campul &quot;Procent, %&quot; nu este editabil pentru livrare" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Procentul platii planificate sau a livrarii planificate pentru comanda intreaga. Campul se completeaza automat cu procentul care nu este distribuit intre livrare si plata pentru comanda curenta.Produsele adaugate in timpul pasului livrarii sau al platii sunt incluse in calcul" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Data plata sau livrare anterioara utilizate pentru calculul datei planificate pentru plata sau livrarea curenta. Acest camp este necesar daca valoarea “Suspenda de la data de” sau “Suspenda de la data curenta” este specificata in campul [Tip suspendare]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produse" />
+		</Items>
+	</Group>
+</Resources>

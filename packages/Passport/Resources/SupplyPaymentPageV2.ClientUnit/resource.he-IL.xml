@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="he-IL">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="דף תוכנית תשלומים" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="ערך &quot;הסכום בפועל&quot; לא יכול להיות שלילי" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="סכום לא יכול להיות שלילי" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="הערך בסכום הצפוי אינו יכול להיות שלילי" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="סכום מסירה או תשלום צפוי. הסכום מחושב בהתאם לשיעור ההזמנה או למוצרים שנוספו לשלב של תוכנית התשלומים" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="נוצרה חשבונית עבור התשלום. האם ברצונך לשנות את נתוני החשבונית?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="האם אתה בטוח שברצונך לבטל את החשבונית ולהתנתק ממערכת התשלומים?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="מטבע" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="שער המרה" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="תאריך אספקה ותשלום צפוי. התאריך מחושב באופן אוטומטי על פי השלב הקודם ומספר ימי הדחייה. עליך למלא את הערך באופן ידני בעת בחירת סוג הדחייה &quot;תאריך קבוע&quot;" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="סוג דחייה לחישוב המועד המתוכנן של התשלום או המסירה. הערך &quot;תאריך קבוע&quot; משמש באופן ידני לתאריך המתוכנן, והוא מצוין תמיד עבור הרשומה הראשונה בפירוט. סוגי הדחיית &quot;דחייה ממועד מתוכנן&quot; ו &quot;- נדחה מתאריך בפועל&quot; משמשים לחישוב תאריך אוטומטי מתאריך התשלום המתוכנן או בפועל. השדה [ערך קודם] נדרש כאשר נבחרים ערכים אלה. אם סוג הדחייה &quot;דחה מתאריך בפועל&quot; אינו מכיל תאריך בפועל המצוין בשלב הקודם, החישוב מתבצע עם התאריך המתוכנן של השלב הקודם" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="השדה &quot;אחוז,%&quot; אינו ניתן לעריכה עבור תשלומים המכילים מוצרים" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="השדה &quot;אחוז,%&quot; אינו ניתן לעריכה למסירה" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="אחוז התשלום המתוכנן או אחוז המסירה של ההזמנה הכוללת. השדה מתמלא אוטומטית עם האחוז שאינו מופץ בין המסירה לתשלום עבור ההזמנה הנוכחית. מוצרים שנוספים במהלך שלב המסירה או התשלום נכללים בחישוב" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="תשלום קודם או תאריך מסירה ששימש לחישוב המועד המתוכנן של התשלום או המסירה הנוכחיים. שדה זה נדרש אם הערך &quot;דחה מתאריך צפוי&quot; או &quot;דחה מתאריך בפועל&quot; מצוין בשדה [סוג דחייה]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="מוצרים" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Inserisci opportunità partner" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtri origine dati" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Modalità aggiunta record" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Imposta valori colonna" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Creato Id record" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Output creato opportunità Id" />
+			<Item Name="BaseElements.InsertOpportunity.Caption" Value="Inserisci opportunità" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.DataSourceFilters.Caption" Value="Filtri origine dati" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.EntitySchemaId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.FilterEntitySchemaId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordAddMode.Caption" Value="Modalità aggiunta record" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordDefValues.Caption" Value="Imposta valori colonna" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordId.Caption" Value="Creato Id record" />
+			<Item Name="BaseElements.IsPartnerSaleSequenceFlow.Caption" Value="Vendita via partner" />
+			<Item Name="BaseElements.OutputCreatedOpportunityId.Caption" Value="Output creato opportunità Id" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Leggi dati lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Nome della colonna funzione aggregata" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Leggi dati non committati" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Considera tempo nel filtro" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Origine dati dei filtri" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Colonne da leggere" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Tipo di funzione aggregata" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Non leggere i valori mostrati delle colonne di lookup" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Numero di record da leggere" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Ordine colonne" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Leggi per primo" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Raccolta di record" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Numero di record" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Primo elemento della raccolta risultante" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Raccolta risultante" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Tipo di risultato" />
+			<Item Name="Caption" Value="Inserimento di opportunità dal sottoprocesso dei lead (PRM)" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Corsia 1" />
+			<Item Name="NotificationCaption.Caption" Value="Nome istanza del processo" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Nome processo#]" />
+			<Item Name="Parameters.Account.Caption" Value="Azienda" />
+			<Item Name="Parameters.Budget.Caption" Value="Budget" />
+			<Item Name="Parameters.Contact.Caption" Value="Contatto" />
+			<Item Name="Parameters.CreatedOpportunityId.Caption" Value="Id opportunità creato" />
+			<Item Name="Parameters.Description.Caption" Value="Descrizione" />
+			<Item Name="Parameters.DueDate.Caption" Value="Chiuso il" />
+			<Item Name="Parameters.IsPrimary.Caption" Value="Nuovo cliente" />
+			<Item Name="Parameters.LeadType.Caption" Value="Fabbisogno cliente" />
+			<Item Name="Parameters.Name.Caption" Value="Nome" />
+			<Item Name="Parameters.Owner.Caption" Value="Responsabile" />
+			<Item Name="Parameters.ResponsibleDepartment.Caption" Value="Divisione" />
+			<Item Name="Parameters.SourceLeadId.Caption" Value="Sorgente Id Lead" />
+		</Items>
+	</Group>
+</Resources>

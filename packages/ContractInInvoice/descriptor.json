@@ -1,0 +1,27 @@
+﻿{
+  "Descriptor": {
+    "UId": "baeedcdf-86dd-4673-a594-8d5648d5aace",
+    "PackageVersion": "7.8.0",
+    "Name": "ContractInInvoice",
+    "ModifiedOnUtc": "\/Date(1732030531000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "29c7b5a2-1b24-4486-9276-6f30e0b427b5",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreContracts"
+      },
+      {
+        "UId": "c90f18e8-ebc1-b268-875b-7843db61b179",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtInvoiceContract",
+        "Type": 1
+      },
+      {
+        "UId": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+        "PackageVersion": "7.8.0",
+        "Name": "Invoice"
+      }
+    ]
+  }
+}

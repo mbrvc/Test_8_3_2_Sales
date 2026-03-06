@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ar-SA">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="صفحة خطة التقسيط" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="لا يمكن أن تكون القيمة في &quot;الكمية الفعلية&quot; سلبية" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="المبلغ لا يمكن ان يكون سلبيا" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="لا يمكن أن تكون القيمة في &quot;الكمية المتوقعة&quot; سلبية" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="التسليم المتوقع أو مبلغ الدفع. يتم حساب المبلغ على أساس معدل الطلب أو المنتجات المضافة إلى خطوة خطة القسط" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="فاتورة تولدت للدفع. هل تريد تعديل بيانات الفاتورة؟?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="هل أنت متأكد من أنك تريد إلغاء الفاتورة وفصلها عن خطة التقسيط؟?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="عملة" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="سعر الصرف" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="تاريخ الاستحقاق للتسليم والدفع . ويحسب تلقائياً استناداً إلى التاريخ في الخطوة السابقة وعدد أيام الإرجاء. عليك ملؤ القيمة يدوياً عند اختيار نوع التأجيل &quot;التاريح المحدد&quot;" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="نوع التأجيل لحساب التاريخ المحدد للدفع أو التسليم. قيمة &quot;الموعد المحدد&quot; مستخدمة يدوياً للموعد المقرر ودائماً محدد للسجل الأول في التفاصيل. انواع التاجيلات &quot;تأجيل من الواجب التاريخ&quot; و &quot;تأجيل من التاريخ الفعلي&quot; مستخدمة للحساب التلقائي للتاريخ من التاريخ الفعلي أو المقرر للدفع أو التسليم. الحقل [الإدخال السابق] مطلوب عندما يتم تحديد هذه القيم. إذا كان نوع التأجيل &quot;تأجيل من التاريخ الفعلي&quot; لا يحتوي على تاريخ فعلي محدد في الخطوة السابقة، يتم تنفيذ العملية الحسابية مع التاريخ المقرر للخطوة السابقة" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="الحقل &quot;النسبة المئوية، %&quot; غير قابل للتحرير من اجل المدفوعات التي تحتوي على منتجات" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="الحقل &quot;النسبة المئوية، %&quot; غير قابل للتحرير من اجل التسليم" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="النسبة المئوية المقررة للدفع أو نسبة التسليم من مجموع الطلبية. ويملأ الحقل تلقائيًا النسبة المئوية التي لا توزع بين التسليم والدفع للطلب الحالي. المنتجات المضافة أثناء التسليم أو خطوة الدفع متضمنة في الحساب" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="تاريخ الدفع أو التسليم السابق مستخدم لحساب التاريخ المقرر للدفع أو التسليم الحاليين. هذا الحقل مطلوب إذا تم تحديد قيمة &quot;تأجيل من تاريخ الاستحقاق&quot; أو قيمة &quot;تأجيل من التاريخ الفعلي&quot; في الحقل [نوع التأجيل]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="منتجات" />
+		</Items>
+	</Group>
+</Resources>

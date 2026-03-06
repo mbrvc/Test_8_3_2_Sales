@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="es-ES">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddCashflow.Caption" Value="Adicionar flujo de caja" />
+			<Item Name="BaseElements.AddCashflow.Parameters.DataSourceFilters.Caption" Value="Filtros de fuente de datos" />
+			<Item Name="BaseElements.AddCashflow.Parameters.EntitySchemaId.Caption" Value="Objeto" />
+			<Item Name="BaseElements.AddCashflow.Parameters.FilterEntitySchemaId.Caption" Value="Objeto" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordAddMode.Caption" Value="Modo de adición de registro" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordDefValues.Caption" Value="Establecer valores de columnas" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordId.Caption" Value="Id de registro creado" />
+			<Item Name="BaseElements.AddOperationReadFeature.Caption" Value="Función de lectura para agregar operación" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Nombre de columna de función de agregación" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Leer datos no comprometidos" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Considerar el tiempo en el filtro" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Fuente de datos de filtros" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Columnas a leer" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.FunctionType.Caption" Value="Tipo de función de agregación" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="No leer los valores mostrados de columnas de diccionario" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Número de registros para leer" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.OrderInfo.Caption" Value="Orden de columnas" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Leer primeros" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Colección de registros" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCount.Caption" Value="Número de registros" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntity.Caption" Value="Primer elemento de colección resultante" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Colección resultante" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Número de registros leídos" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultType.Caption" Value="Tipo de resultado" />
+			<Item Name="BaseElements.ConditionalSequenceFlow10.Caption" Value="Se debe agregar un nuevo flujo de caja" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Función de sincronización habilitada" />
+			<Item Name="BaseElements.ConditionalSequenceFlow6.Caption" Value="Función de sincronización habilitada" />
+			<Item Name="BaseElements.DeleteCashflow.Caption" Value="Borrar flujo de efectivo conectado" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Filtros de fuente de datos" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Objeto" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Objeto debe cumplir con siguientes condiciones" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Caption" Value="Función de lectura para borrar operación" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Nombre de columna de función de agregación" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Leer datos no comprometidos" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Considerar el tiempo en el filtro" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Fuente de datos de filtros" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Columnas a leer" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.FunctionType.Caption" Value="Tipo de función de agregación" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="No leer los valores mostrados de columnas de diccionario" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Número de registros para leer" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.OrderInfo.Caption" Value="Orden de columnas" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Leer primeros" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Colección de registros" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCount.Caption" Value="Número de registros" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntity.Caption" Value="Primer elemento de colección resultante" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Colección resultante" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Número de registros leídos" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultType.Caption" Value="Tipo de resultado" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Caption" Value="Borrar flujo de efectivo" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Filtros de fuente de datos" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Objeto" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Objeto debe cumplir con siguientes condiciones" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Establecer identificador de oportunidad" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Establecer identificador de oportunidad" />
+			<Item Name="BaseElements.OppAdded.Caption" Value="Oportunidad agregada" />
+			<Item Name="BaseElements.OppAdded.Parameters.RecordId.Caption" Value="Identificador único de registro" />
+			<Item Name="BaseElements.OppDeleted.Caption" Value="Oportunidad borrada" />
+			<Item Name="BaseElements.OppDeleted.Parameters.RecordId.Caption" Value="Identificador único de registro" />
+			<Item Name="BaseElements.OppEdited.Caption" Value="Oportunidad editada" />
+			<Item Name="BaseElements.OppEdited.Parameters.RecordId.Caption" Value="Identificador único de registro" />
+			<Item Name="BaseElements.ReadMarketingFund.Caption" Value="Leer datos de fondos de marketing" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.AggregationColumnName.Caption" Value="Nombre de columna de función de agregación" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.CanReadUncommitedData.Caption" Value="Leer datos no comprometidos" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ConsiderTimeInFilter.Caption" Value="Considerar el tiempo en el filtro" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.DataSourceFilters.Caption" Value="Fuente de datos de filtros" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.EntityColumnMetaPathes.Caption" Value="Columnas a leer" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.FunctionType.Caption" Value="Tipo de función de agregación" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.IgnoreDisplayValues.Caption" Value="No leer los valores mostrados de columnas de diccionario" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.NumberOfRecords.Caption" Value="Número de registros para leer" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.OrderInfo.Caption" Value="Orden de columnas" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ReadSomeTopRecords.Caption" Value="Leer primeros" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCompositeObjectList.Caption" Value="Colección de registros" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCount.Caption" Value="Número de registros" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultDateTimeFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntity.Caption" Value="Primer elemento de colección resultante" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntityCollection.Caption" Value="Colección resultante" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultFloatFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultIntegerFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultRowsCount.Caption" Value="Número de registros leídos" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultType.Caption" Value="Tipo de resultado" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="Leer oportunidad" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.AggregationColumnName.Caption" Value="Nombre de columna de función de agregación" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.CanReadUncommitedData.Caption" Value="Leer datos no comprometidos" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ConsiderTimeInFilter.Caption" Value="Considerar el tiempo en el filtro" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.DataSourceFilters.Caption" Value="Fuente de datos de filtros" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.EntityColumnMetaPathes.Caption" Value="Columnas a leer" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.FunctionType.Caption" Value="Tipo de función de agregación" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.IgnoreDisplayValues.Caption" Value="No leer los valores mostrados de columnas de diccionario" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.NumberOfRecords.Caption" Value="Número de registros para leer" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Caption" Value="Orden de columnas" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ReadSomeTopRecords.Caption" Value="Leer primeros" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCompositeObjectList.Caption" Value="Colección de registros" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCount.Caption" Value="Número de registros" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultDateTimeFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntity.Caption" Value="Primer elemento de colección resultante" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntityCollection.Caption" Value="Colección resultante" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultFloatFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultIntegerFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultRowsCount.Caption" Value="Número de registros leídos" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultType.Caption" Value="Tipo de resultado" />
+			<Item Name="BaseElements.ReadPartnership.Caption" Value="Leer asociación" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.AggregationColumnName.Caption" Value="Nombre de columna de función de agregación" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.CanReadUncommitedData.Caption" Value="Leer datos no comprometidos" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ConsiderTimeInFilter.Caption" Value="Considerar el tiempo en el filtro" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.DataSourceFilters.Caption" Value="Fuente de datos de filtros" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.EntityColumnMetaPathes.Caption" Value="Columnas a leer" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.FunctionType.Caption" Value="Tipo de función de agregación" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.IgnoreDisplayValues.Caption" Value="No leer los valores mostrados de columnas de diccionario" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.NumberOfRecords.Caption" Value="Número de registros para leer" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.OrderInfo.Caption" Value="Orden de columnas" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ReadSomeTopRecords.Caption" Value="Leer primeros" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCompositeObjectList.Caption" Value="Colección de registros" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCount.Caption" Value="Número de registros" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultDateTimeFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntity.Caption" Value="Primer elemento de colección resultante" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntityCollection.Caption" Value="Colección resultante" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultFloatFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultIntegerFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultRowsCount.Caption" Value="Número de registros leídos" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultType.Caption" Value="Tipo de resultado" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Caption" Value="Leer el parámetro de marketing de asociación" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.AggregationColumnName.Caption" Value="Nombre de columna de función de agregación" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.CanReadUncommitedData.Caption" Value="Leer datos no comprometidos" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ConsiderTimeInFilter.Caption" Value="Considerar el tiempo en el filtro" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.DataSourceFilters.Caption" Value="Fuente de datos de filtros" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.EntityColumnMetaPathes.Caption" Value="Columnas a leer" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.FunctionType.Caption" Value="Tipo de función de agregación" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.IgnoreDisplayValues.Caption" Value="No leer los valores mostrados de columnas de diccionario" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.NumberOfRecords.Caption" Value="Número de registros para leer" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.OrderInfo.Caption" Value="Orden de columnas" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ReadSomeTopRecords.Caption" Value="Leer primeros" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCompositeObjectList.Caption" Value="Colección de registros" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCount.Caption" Value="Número de registros" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultDateTimeFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntity.Caption" Value="Primer elemento de colección resultante" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntityCollection.Caption" Value="Colección resultante" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultFloatFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultIntegerFunction.Caption" Value="Resultado de función" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultRowsCount.Caption" Value="Número de registros leídos" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultType.Caption" Value="Tipo de resultado" />
+			<Item Name="Caption" Value="Cambiar el fondo de marketing después de completar la oportunidad" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Carril 1" />
+			<Item Name="NotificationCaption.Caption" Value="Subtítulo de instancia de proceso" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Parameters.DebitTransactionType.Caption" Value="Tipo de transacción de débito" />
+			<Item Name="Parameters.DebitTransactionType.DisplayValue" Value="new Guid(&quot;BC975A02-CFFE-4DC6-A136-DDD0219C711A&quot;)" />
+			<Item Name="Parameters.OpportunityId.Caption" Value="Identificador de oportunidad" />
+			<Item Name="Parameters.OpportunityUid.Caption" Value="UId de esquema de oportunidad" />
+			<Item Name="Parameters.OpportunityUid.DisplayValue" Value="new Guid(&quot;AE46FB87-C02C-4AE8-AD31-A923CDD994CF&quot;)" />
+		</Items>
+	</Group>
+</Resources>

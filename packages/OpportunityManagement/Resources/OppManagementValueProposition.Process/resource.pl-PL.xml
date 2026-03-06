@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pl-PL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Tak" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Anulowane" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Anulowane" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Czy prezentacja została już zaplanowana?" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Zmodyfikowano etap" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Zmieniono etap szansy sprzedaży" />
+			<Item Name="BaseElements.MakePresentation2.Caption" Value="Przeprowadź prezentację" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.DisplayValue" Value="Przeprowadź prezentację" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.Value" Value="Przeprowadź prezentację" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Zaktualizuj informacje o szansie sprzedaży przy użyciu wyników prezentacji" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Zaktualizuj listę kontaktów z danymi uczestnika.&#xA;2. Określ decydentów i dodaj ich do &quot;Kontaktów&quot;.&#xA;3. Wypełnij budżet klienta.&#xA;4. Wypełnij informacje o konkurentach.&#xA;5. Określ potrzeby klienta i taktykę szansy sprzedaży.&#xA;6. Wypełnij produkty w zakładce &quot;Produkty&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Zaktualizuj informacje o szansie sprzedaży przy użyciu wyników prezentacji" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Zaktualizuj informacje o szansie sprzedaży przy użyciu wyników prezentacji" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.PresentationStateChanged.Caption" Value="Zmieniono status prezentacji" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Odczyt danych szans sprzedaży" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Tytuł:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadPresentation.Caption" Value="Odczytaj prezentację" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.OrderInfo.Value" Value="Id:0:0" />
+			<Item Name="BaseElements.SequenceFlow7.Caption" Value="Nie" />
+			<Item Name="Caption" Value="Prezentacja" />
+			<Item Name="LaneSets.ValueProposition.Caption" Value="Prezentacja" />
+			<Item Name="LaneSets.ValueProposition.Lanes.SalesManager.Caption" Value="Przedstawiciel handlowy" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Bieżąca szansa sprzedaży" />
+			<Item Name="Parameters.MainContact.Caption" Value="Kontakt główny" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Zmodyfikowano etap" />
+			<Item Name="Parameters.Presentation.Caption" Value="Prezentacja" />
+		</Items>
+	</Group>
+</Resources>

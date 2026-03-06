@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "62136035-106a-ef30-2274-514b6b3a37e6",
+    "Name": "DisableDefValue_NumberDocument",
+    "ModifiedOnUtc": "\/Date(1694602980000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "a55705cc-0d47-481c-ba37-8688126461fd",
+      "Name": "DisableDefValue"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "a4b1a289-712a-2491-4884-46852e14523f",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "EntityName",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "ce3779cd-c5be-996b-a677-043cfc111ec9",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ColumnName",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      }
+    ]
+  }
+}

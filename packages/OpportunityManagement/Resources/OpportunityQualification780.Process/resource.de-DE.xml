@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Präsentation vorbereiten" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Präsentation vorbereiten" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Präsentation vorbereiten" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Kunden anrufen, um Feedback einzuholen und eine Präsentation abzustimmen" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Kunden anrufen: Interesse spezifizieren, Präsentation vereinbaren" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Kunden anrufen: Interesse spezifizieren, Präsentation vereinbaren" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Set stage to Presentation" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Abgeschlossen" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Meeting scheduled" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Später anrufen" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Show call customer page" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Opportunity stage was modified but not to Qualification" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Satz-ID" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Verkaufschancen-Detail-Erfassung" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Verkaufschancen-Detail-Erfassung" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Verkaufschancen-Detail-Erfassung" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Verkaufschancendaten lesen" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Opportunity stage modified to Qualification" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Satz-ID" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Beenden" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Start presentation process" />
+			<Item Name="Caption" Value="Qualification v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Open call customer page immediately" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="Falsch" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ja-JP">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="はい" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="キャンセル済み" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="キャンセル済み" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="プレゼンテーションは既に予定されていますか?" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="ステージが変更されました" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="変更された案件ステージ" />
+			<Item Name="BaseElements.MakePresentation2.Caption" Value="プレゼンテーションを実施" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.DisplayValue" Value="プレゼンテーションを実施" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.Value" Value="プレゼンテーションを実施" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="プレゼンテーションの結果で案件情報を更新する" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. 連絡先リストを参加者の詳細で更新する。&#xA;2. 意思決定者を指定し、&quot;連絡先&quot;に追加する。&#xA;3. 顧客の予算を入力する。&#xA;4. 競合に関する情報を入力する。&#xA;5. 顧客のニーズと商談の戦略を指定する。&#xA;6. &quot;製品&quot;タブで製品を入力する。" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="プレゼンテーションの結果で案件情報を更新する" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="プレゼンテーションの結果で案件情報を更新する" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.PresentationStateChanged.Caption" Value="プレゼンテーションのステータスが変更されました" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="案件データを読み込む" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Title:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadPresentation.Caption" Value="プレゼンテーションを読む" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.OrderInfo.Value" Value="Id:0:0" />
+			<Item Name="BaseElements.SequenceFlow7.Caption" Value="いいえ" />
+			<Item Name="Caption" Value="プレゼンテーション" />
+			<Item Name="LaneSets.ValueProposition.Caption" Value="プレゼンテーション" />
+			<Item Name="LaneSets.ValueProposition.Lanes.SalesManager.Caption" Value="営業担当者" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="現在の営業案件" />
+			<Item Name="Parameters.MainContact.Caption" Value="代表連絡先" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="ステージが変更されました" />
+			<Item Name="Parameters.Presentation.Caption" Value="プレゼンテーション" />
+		</Items>
+	</Group>
+</Resources>

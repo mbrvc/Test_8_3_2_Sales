@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAccountScriptTask.Caption" Value="Tạo hoặc cập nhật tài khoản theo kết quả thẩm định" />
+			<Item Name="BaseElements.ChangeContactAccount.Caption" Value="Liên kết liên hệ tới tổ chức" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.EntitySchemaUId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.IsMatchConditions.Caption" Value="Nếu đối tượng đạt các điều kiện sau" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.RecordColumnValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.ChangeContactScriptTask.Caption" Value="Tạo hoặc cập nhật liên hệ theo kết quả thẩm định" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Caption" Value="Quá trỉnh thẩm định đã thông qua chưa- đúng" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.EntitySchemaUId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.IsMatchConditions.Caption" Value="Nếu đối tượng đạt các điều kiện sau" />
+			<Item Name="BaseElements.ChangeLeadIsQualificationPassedTrue.Parameters.RecordColumnValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Caption" Value="Giai đoạn lead - bàn giao tới bộ phận bán hàng" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.EntitySchemaUId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.IsMatchConditions.Caption" Value="Nếu đối tượng đạt các điều kiện sau" />
+			<Item Name="BaseElements.ChangeLeadStageHandoffToSale.Parameters.RecordColumnValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Đồng ý" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="KHÔNG" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Đồng ý" />
+			<Item Name="BaseElements.ExclusiveGatewayAccountConnection.Caption" Value="Liên kết liên hệ tới tổ chức?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="Lead có được chỉ định chưa?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsQualificationPassed.Caption" Value="Thẩm định đã thông qua chưa?" />
+			<Item Name="BaseElements.ExclusiveGatewayQualifiedAccount.Caption" Value="Tổ chức có tồn tại không?" />
+			<Item Name="BaseElements.LinkAccountToLead.Caption" Value="Liên kết tổ chức tới Lead" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.EntitySchemaUId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.IsMatchConditions.Caption" Value="Nếu đối tượng đạt các điều kiện sau" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.RecordColumnValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.LinkContactToLead.Caption" Value="Liên kết liên hệ tới Lead" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.EntitySchemaUId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.IsMatchConditions.Caption" Value="Nếu đối tượng đạt các điều kiện sau" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.RecordColumnValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.QualifiedAccountExistsSequenceFlow.Caption" Value="Đồng ý" />
+			<Item Name="BaseElements.QualifiedContactExistsSequenceFlow.Caption" Value="Liên hệ tồn tại" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Đọc dữ liệu lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="BaseElements.ReadSystemSettings.Caption" Value="Đọc cài đặt hệ thống" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="BaseElements.TerminateQualified.Caption" Value="Lead đủ điều kiện" />
+			<Item Name="Caption" Value="Thẩm định lead 7.8.0" />
+			<Item Name="LaneSets.LeadQualificationProcess.Caption" Value="Quy trình thẩm định lead" />
+			<Item Name="LaneSets.LeadQualificationProcess.Lanes.LeadQualification.Caption" Value="Thẩm định lead" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.AccountId.Caption" Value="Được kiểm định như tài khoản" />
+			<Item Name="Parameters.ContactId.Caption" Value="Được kiểm định như tài khoản" />
+			<Item Name="Parameters.CreateAccountOnQualification.Caption" Value="Tạo tài khoản mới về thẩm định khách hàng tiềm năng" />
+			<Item Name="Parameters.CreateAccountOnQualification.DisplayValue" Value="[#Đọc các cài đặt hệ thống. Mục đầu tiên của bộ sưu tập kết quả.Giá trị Logic#]" />
+			<Item Name="Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="Parameters.LeadAccountCategory.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Loại#]" />
+			<Item Name="Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="Parameters.LeadAccountId.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Account #]" />
+			<Item Name="Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="Parameters.LeadAccountName.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Tên tài khoản #]" />
+			<Item Name="Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="Parameters.LeadAddress.DisplayValue" Value="[#Đọc dữ liệu dẫn. Mục đầu tiên của bộ sưu tập kết quả.Đường phố #]" />
+			<Item Name="Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="Parameters.LeadAddressType.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Kiểu địa chỉ #]" />
+			<Item Name="Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="Parameters.LeadAnnualRevenue.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Doanh thu hằng năm #]" />
+			<Item Name="Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="Parameters.LeadBusinessPhone.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Điện thoại doanh nghiệp #]" />
+			<Item Name="Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="Parameters.LeadCity.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Thành phố #]" />
+			<Item Name="Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="Parameters.LeadContactId.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Liên hệ #]" />
+			<Item Name="Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="Parameters.LeadContactName.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Tên liên hệ #]" />
+			<Item Name="Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="Parameters.LeadCountry.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Quốc gia#]" />
+			<Item Name="Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="Parameters.LeadDear.DisplayValue" Value="[#Đọc dữ liệu lead.Mục đầu tiên của tập kết quả.Tên người nhận#]" />
+			<Item Name="Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="Parameters.LeadDecisionRole.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Vai trò #]" />
+			<Item Name="Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="Parameters.LeadDepartment.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Phòng ban#]" />
+			<Item Name="Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="Parameters.LeadEmail.DisplayValue" Value="[#Đọc dữ liệu lead.Mục đầu tiên của tập kết quả.Email #]" />
+			<Item Name="Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="Parameters.LeadEmployeesNumber.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Số nhân viên #]" />
+			<Item Name="Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="Parameters.LeadFax.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Fax #]" />
+			<Item Name="Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="Parameters.LeadFullJobTitle.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Chức danh công việc đầy đủ #]" />
+			<Item Name="Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="Parameters.LeadGender.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Giới tính #]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="Parameters.LeadIndustry.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Ngành #]" />
+			<Item Name="Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="Parameters.LeadJob.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Chức danh công việc #]" />
+			<Item Name="Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="Parameters.LeadMobilePhone.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. SĐT di động #]" />
+			<Item Name="Parameters.LeadOwner.Caption" Value="LeadOwner" />
+			<Item Name="Parameters.LeadOwner.DisplayValue" Value="[#Đọc dữ liệu lead.Mục đầu tiên của tập kết quả.Người phụ trách#]" />
+			<Item Name="Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="Parameters.LeadOwnership.DisplayValue" Value="[# Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Thực thể kinh doanh #]" />
+			<Item Name="Parameters.LeadQualificationPassed.Caption" Value="LeadQualificationPassed" />
+			<Item Name="Parameters.LeadQualificationPassed.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Đã qua thẩm định #]" />
+			<Item Name="Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="Parameters.LeadRegion.DisplayValue" Value="[# Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Tình/thành #]" />
+			<Item Name="Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="Parameters.LeadSalutation.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Biến đổi #]" />
+			<Item Name="Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="Parameters.LeadWebsite.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả.Web#]" />
+			<Item Name="Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="Parameters.LeadZip.DisplayValue" Value="[#Đọc dữ liệu khách hàng tiềm năng. Mục đầu tiên của bộ sưu tập kết quả. Mã ZIP/ postal #]" />
+		</Items>
+	</Group>
+</Resources>

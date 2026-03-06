@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Страница редактирования счета" />
+			<Item Name="LocalizableStrings.ActionButtonCaption.Value" Value="Действия" />
+			<Item Name="LocalizableStrings.ActionInvoiceButtonCaption.Value" Value="Счет" />
+			<Item Name="LocalizableStrings.ActionPlatesButtonCaption.Value" Value="ПЕЧАТНЫЕ ФОРМЫ" />
+			<Item Name="LocalizableStrings.AmountTip.Value" Value="Суммарная стоимость продуктов, включенных в счет. Поле недоступно для редактирования и рассчитывается автоматически как суммарная стоимость продуктов в счете. Если на детали [Продукты] нет записей, поле будет доступно для редактирования" />
+			<Item Name="LocalizableStrings.CancelButtonCaption.Value" Value="Отмена" />
+			<Item Name="LocalizableStrings.Client.Value" Value="Клиент" />
+			<Item Name="LocalizableStrings.ClientDetails.Value" Value="Реквизиты клиента" />
+			<Item Name="LocalizableStrings.ClientTip.Value" Value="Компания или частное лицо, для которого выставлен счет. В поле доступны для выбора записи из разделов [Контрагенты] и [Контакты]. &lt;a href=&quot;#&quot; data-context-help-id=&quot;1571&quot; &gt;Подробнее…&lt;/a&gt; " />
+			<Item Name="LocalizableStrings.ColumnFilterInvalidFormatException.Value" Value="Некорректно настроена фильтрация по колонке {0}" />
+			<Item Name="LocalizableStrings.ContractTip.Value" Value="Договор, по которому выставлен счет. Значения в поле отфильтрованы по контакту и контрагенту, указанному в счете" />
+			<Item Name="LocalizableStrings.CopyProductsError.Value" Value="При копировании продуктов возникла ошибка : {0}" />
+			<Item Name="LocalizableStrings.CopyProductsQuestion.Value" Value="Cкопировать в новую запись продукты из родительского счета?" />
+			<Item Name="LocalizableStrings.CurrencyRateDateQuestion.Value" Value="Использовать курс валюты на указанную дату?" />
+			<Item Name="LocalizableStrings.CustomerBillingInfoTip.Value" Value="Платежные реквизиты клиента. Для добавления нового значения в поле перейдите к детали [Платежные реквизиты] страницы контрагента" />
+			<Item Name="LocalizableStrings.GeneralInfoTabCaption.Value" Value="Основная информация" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.InvoiceFileNotesTabCaption.Value" Value="Файлы и примечания" />
+			<Item Name="LocalizableStrings.InvoiceHistoryTabCaption.Value" Value="История" />
+			<Item Name="LocalizableStrings.InvoiceLineTabCaption.Value" Value="Лента" />
+			<Item Name="LocalizableStrings.InvoiceProductsTabCaption.Value" Value="Продукты" />
+			<Item Name="LocalizableStrings.InvoiceVisaTabCaption.Value" Value="Визы" />
+			<Item Name="LocalizableStrings.LinksGroupCaption.Value" Value="Связи" />
+			<Item Name="LocalizableStrings.NewRecordPageCaptionSuffix.Value" Value=": Новая запись" />
+			<Item Name="LocalizableStrings.NumberTip.Value" Value="Номер счета. Поле недоступно для редактирования и заполняется автоматически в соответствии с шаблоном" />
+			<Item Name="LocalizableStrings.OpportunityTip.Value" Value="Продажа, в рамках которой выставлен счет. Значения в поле отфильтрованы по контакту и контрагенту, указанным в счете" />
+			<Item Name="LocalizableStrings.OwnerTip.Value" Value="ФИО ответственного сотрудника. Выбор из списка контактов, по которым зарегистрирован пользователь системы" />
+			<Item Name="LocalizableStrings.PaymentGroupCaption.Value" Value="Оплата" />
+			<Item Name="LocalizableStrings.RemindCaption.Value" Value="Напомнить" />
+			<Item Name="LocalizableStrings.RemindControlGroupCaption.Caption" Value="RemindControlGroupCaption" />
+			<Item Name="LocalizableStrings.RemindControlGroupCaption.Value" Value="Напоминания" />
+			<Item Name="LocalizableStrings.RemindDateCaption.Caption" Value="RemindDateCaption" />
+			<Item Name="LocalizableStrings.RemindDateCaption.Value" Value="Дата напоминания" />
+			<Item Name="LocalizableStrings.RemindToOwnerCaption.Caption" Value="RemindToOwnerCaption" />
+			<Item Name="LocalizableStrings.RemindToOwnerCaption.Value" Value="Ответственному" />
+			<Item Name="LocalizableStrings.RequiredCurrencyRateMessage.Value" Value="Значение в поле &quot;Курс&quot; должно быть больше нуля" />
+			<Item Name="LocalizableStrings.RequiredFieldIsEmptyCaption.Value" Value="Для сохранения записи, необходимо заполнить обязательное поле {0}" />
+			<Item Name="LocalizableStrings.RequiredFieldsMessage.Value" Value="Заполнение одного из полей &quot;Контрагент&quot; или &quot;Контакт&quot; является обязательным" />
+			<Item Name="LocalizableStrings.SaveButtonCaption.Value" Value="Сохранить" />
+			<Item Name="LocalizableStrings.StartDateCaption.Caption" Value="StartDateCaption" />
+			<Item Name="LocalizableStrings.StartDateCaption.Value" Value="Дата выставления" />
+			<Item Name="LocalizableStrings.SumGroupCaption.Value" Value="Сумма" />
+			<Item Name="LocalizableStrings.SupplierBillingInfoTip.Value" Value="Платежные реквизиты компании, от имени которой выставлен счет. Список значений поля формируется на основе детали [Платежные реквизиты] страницы контрагента, указанного в поле [Поставщик]" />
+			<Item Name="LocalizableStrings.SupplierDetails.Value" Value="Реквизиты поставщика" />
+		</Items>
+	</Group>
+</Resources>

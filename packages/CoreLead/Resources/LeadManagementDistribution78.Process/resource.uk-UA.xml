@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddReminder.Caption" Value="Додати нагадування відповідальному" />
+			<Item Name="BaseElements.AddReminder.Parameters.DataSourceFilters.Caption" Value="Фільтри джерела даних" />
+			<Item Name="BaseElements.AddReminder.Parameters.EntitySchemaId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.AddReminder.Parameters.FilterEntitySchemaId.Caption" Value="Об'єкт вибірки" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordAddMode.Caption" Value="Режим додавання записів" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordDefValues.Caption" Value="Значення полів" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordId.Caption" Value="Id створеного запису" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Переведення у продаж" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Інтерес відсутній" />
+			<Item Name="BaseElements.ConditionalFlowCreateReminder.Caption" Value="Створити нагадування" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="Ні" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Умовний поток 1" />
+			<Item Name="BaseElements.DistributionLeadPage.Caption" Value="Сторінка розподілення" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.ClientUnitSchemaUId.Caption" Value="Модуль" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntityId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntitySchemaUId.Caption" Value="Схема об'єкта" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntryPointId.Caption" Value="Точка входу" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.InformationOnStep.Caption" Value="Інформація по кроку" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.IsRunning.Caption" Value="Виконується" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.LeadId.Caption" Value="Лід" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.LeadOwnerId.Caption" Value="Відповідальній за лід" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Module.Caption" Value="Модуль" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.OpportunityDepartment.Caption" Value="Напрямок продаж" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.OwnerId.Caption" Value="Відповідальний" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.PressedButtonCode.Caption" Value="Код натиснутої кнопки" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.Caption" Value="Рекомендація" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.DisplayValue" Value="Розподіліть лід, визначте стратегію зрощування ліда" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.Value" Value="Розподіліть лід, визначте стратегію зрощування ліда" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.RemindToOwner.Caption" Value="Нагадування відповідальному" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Result.Caption" Value="Результат розподілення" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.ShowExecutionPage.Caption" Value="Показувати сторінку виконання автоматично" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Template.Caption" Value="Шаблон" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Title.Caption" Value="Заголовок" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Title.Value" Value="Сторінка розподілення" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Url.Caption" Value="Посилання на захід" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.UseCardProcessModule.Caption" Value="Використовувати стандартний генератор сторінок" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="Лід вказано?" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Змінено стадію Ліда" />
+			<Item Name="BaseElements.LinkLeadToProcess.Caption" Value="Прив'язати процес до обьекту 1" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntityId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntitySchemaId.Caption" Value="Схема об'єкта" />
+			<Item Name="BaseElements.ReadLeadContact.Caption" Value="Читати контакт ліда" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Читати лід" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.ReadLeadType.Caption" Value="Читати тип потреби" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.SaveLeadByDefault.Caption" Value="Змінити данні за замовчуванням" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.DataSourceFilters.Caption" Value="Фільтри джерела даних" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.EntitySchemaUId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.IsMatchConditions.Caption" Value="Якщо об'єкт відповідає умовам" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.RecordColumnValues.Caption" Value="Значення полів" />
+			<Item Name="BaseElements.SaveLeadHandoff.Caption" Value="Встановити стадію &quot;Переведення у продаж&quot;" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.DataSourceFilters.Caption" Value="Фільтри джерела даних" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.EntitySchemaUId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.IsMatchConditions.Caption" Value="Якщо об'єкт відповідає умовам" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.RecordColumnValues.Caption" Value="Значення полів" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Caption" Value="Встановити стадію і зрілість &quot;Потреба відсутня&quot;" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.DataSourceFilters.Caption" Value="Фільтри джерела даних" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.EntitySchemaUId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.IsMatchConditions.Caption" Value="Якщо об'єкт відповідає умовам" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.RecordColumnValues.Caption" Value="Значення полів" />
+			<Item Name="BaseElements.SequenceFlow10.Caption" Value="Розподілити пізніше" />
+			<Item Name="BaseElements.TerminateHandoff.Caption" Value="Переведення у продаж" />
+			<Item Name="BaseElements.TerminateLeadIsNotSet.Caption" Value="Лід не вказано" />
+			<Item Name="Caption" Value="Розподілення ліда 7.8.0" />
+			<Item Name="LaneSets.LeadDistributionProcess.Caption" Value="Процес роздподілення ліда 7.8.0" />
+			<Item Name="LaneSets.LeadDistributionProcess.Lanes.LeadDistribution.Caption" Value="Розподілення ліда 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.CreateReminder.Caption" Value="Створювати нагадування відповідальному" />
+			<Item Name="Parameters.CreateReminder.DisplayValue" Value="[#Distribution page.Remind owner#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Лід" />
+			<Item Name="Parameters.NotificationTemplate.Caption" Value="Шаблон нагадування" />
+			<Item Name="Parameters.NotificationTemplate.DisplayValue" Value="Потреба {0} контакта {1} передана в продажі" />
+			<Item Name="Parameters.NotificationTemplate.Value" Value="Потреба {0} контакта {1} передана в продажі" />
+			<Item Name="Parameters.ResponsibleId.Caption" Value="Відповідальній за лід" />
+			<Item Name="Parameters.ResponsibleId.DisplayValue" Value="[#Distribution page.Lead owner#]" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="хибність" />
+		</Items>
+	</Group>
+</Resources>

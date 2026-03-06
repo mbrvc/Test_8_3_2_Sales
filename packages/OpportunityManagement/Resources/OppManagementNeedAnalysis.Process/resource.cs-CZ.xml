@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="cs-CZ">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Zavolat zákazníkovi: zjistit zájem, domluvit si schůzku" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Určete zákazníkovy potřeby a požadavky. 2. Určete termín. 3. Určete zákazníkův rozpočet. 4. Určete datum a čas prezentace. 5. Určete účastníky prezentace. 6. Určete zdroj příležitosti. 7. Určete konkurenci, pokud nějaká existuje." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Zavolat zákazníkovi: zjistit zájem, domluvit si schůzku" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Zavolat zákazníkovi: zjistit zájem, domluvit si schůzku" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Zavolat zákazníkovi: zjistit zájem, domluvit si schůzku" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Určete zákazníkovy potřeby a požadavky. 2. Určete termín. 3. Určete zákazníkův rozpočet. 4. Určete datum a čas prezentace. 5. Určete účastníky prezentace. 6. Určete zdroj příležitosti. 7. Určete konkurenci, pokud nějaká existuje." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Zavolat zákazníkovi: zjistit zájem, domluvit si schůzku" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Zavolat zákazníkovi: zjistit zájem, domluvit si schůzku" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Kontakt" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Zavolat později, nezvedá telefon" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Zavolat později, nezvedá telefon" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Firma" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Změnila se fáze" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Změnila se fáze příležitosti" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Shromáždit informace o klientovi z otevřených zdrojů" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Vytvořte seznam rozhodujících osob a majitelů společnosti.&#xA;2. Najděte užitečné informace o rozhodujících osobách a majitelech společnosti a přidejte je do záložky &quot;Přílohy&quot;.&#xA;3. Najděte profily rozhodujících osob na sociálních sítích.&#xA;4. Najděte užitečné informace o historii společnosti a přidejte je do záložky &quot;Přílohy&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Shromáždit informace o klientovi z otevřených zdrojů" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Shromáždit informace o klientovi z otevřených zdrojů" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Shromáždit informace o klientovi z otevřených zdrojů" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Vytvořte seznam rozhodujících osob a majitelů společnosti.&#xA;2. Najděte užitečné informace o rozhodujících osobách a majitelech společnosti a přidejte je do záložky &quot;Přílohy&quot;.&#xA;3. Najděte profily rozhodujících osob na sociálních sítích.&#xA;4. Najděte užitečné informace o historii společnosti a přidejte je do záložky &quot;Přílohy&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Shromáždit informace o klientovi z otevřených zdrojů" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Shromáždit informace o klientovi z otevřených zdrojů" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Číst data příležitosti" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Název:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Analýza požadavků" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Analýza požadavků" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Zástupce" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Aktuální příležitost" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primární kontakt" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Změnila se fáze" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,120 @@
+= MetaData.Schema.UId "69fe7c6b-e6cf-4f60-af51-5dede58906cb"
+= MetaData.Schema.A2 "VwSupplyPaymentProduct"
+= MetaData.Schema.A5 "a0538e5b-8885-491e-bb6b-658d0c2fee8a"
+= MetaData.Schema.B6 "b2efab6b-0c3b-4089-ac40-7b9f9fa87e59"
+= MetaData.Schema.B8 "7.6.0.0"
+= MetaData.Schema.EG1.UId "4ea7e9d4-ea1c-4a70-a367-ecb6e21886de"
+= MetaData.Schema.EG1.A2 "VwSupplyPaymentProductEventsProcess"
+= MetaData.Schema.EG1.A5 "a0538e5b-8885-491e-bb6b-658d0c2fee8a"
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D10 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D2 {
+  "UId": "485aad79-d61d-41d3-b43a-702c4d517eb8",
+  "A2": "SupplyPaymentElement",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "a0538e5b-8885-491e-bb6b-658d0c2fee8a",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "28cc5afa-2b40-49e9-b516-ed35cbc4203e",
+  "E6": true,
+  "E17": "SupplyPaymentElementId",
+  "E18": "SupplyPaymentElementName"
+}
++ MetaData.Schema.D2 {
+  "UId": "35d1dcfa-9043-4353-af77-eb122f227453",
+  "A2": "SupplyPaymentProduct",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "a0538e5b-8885-491e-bb6b-658d0c2fee8a",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "5e50c5fa-41cc-4c91-a04f-9d7888236c1c",
+  "E6": true,
+  "E17": "SupplyPaymentProductId"
+}
++ MetaData.Schema.D2 {
+  "UId": "2a863b50-214c-41f0-8d20-bb9042a7571b",
+  "A2": "OrderProduct",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "a0538e5b-8885-491e-bb6b-658d0c2fee8a",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "a31247aa-b718-40ed-982e-5b569d7d7b0e",
+  "E6": true,
+  "E17": "OrderProductId",
+  "E18": "OrderProductName"
+}
++ MetaData.Schema.D2 {
+  "UId": "b1141a69-1c47-4263-af95-ba3ca3e54d8b",
+  "A2": "UsedQuantity",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "a0538e5b-8885-491e-bb6b-658d0c2fee8a",
+  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+}
++ MetaData.Schema.D2 {
+  "UId": "1333adb9-3cef-450c-8d98-7bca3090571b",
+  "A2": "UsedAmount",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "a0538e5b-8885-491e-bb6b-658d0c2fee8a",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "98b768be-0360-481e-b3e6-9ca26ddf6769",
+  "A2": "MaxQuantity",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "a0538e5b-8885-491e-bb6b-658d0c2fee8a",
+  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+}
++ MetaData.Schema.D2 {
+  "UId": "3444fc14-c107-4926-a893-90913f9028f1",
+  "A2": "IsDistributed",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "ea2e3ae4-7b44-4850-bdfa-8147ce4d763d",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a5fcdcaa-1f34-4030-aa1e-08f2cf5b5237",
+  "A2": "Price",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "6f755330-bde3-4969-8b89-b0bc46685fbc",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "92d9c377-2a35-494f-b44c-c7406cb6c795",
+  "A2": "DiscountPercent",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "6f755330-bde3-4969-8b89-b0bc46685fbc",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
++ MetaData.Schema.D2 {
+  "UId": "a669eb1d-8278-4d7d-dbf4-a5ed549122f8",
+  "A2": "DiscountAmount",
+  "A3": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A4": "69fe7c6b-e6cf-4f60-af51-5dede58906cb",
+  "A5": "0e488ac0-fe51-4dc3-8d9a-11caac414976",
+  "S2": "969093e2-2b4e-463b-883a-3d3b8c61f0cd"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","485aad79-d61d-41d3-b43a-702c4d517eb8","35d1dcfa-9043-4353-af77-eb122f227453","2a863b50-214c-41f0-8d20-bb9042a7571b","b1141a69-1c47-4263-af95-ba3ca3e54d8b","1333adb9-3cef-450c-8d98-7bca3090571b","98b768be-0360-481e-b3e6-9ca26ddf6769","3444fc14-c107-4926-a893-90913f9028f1","a5fcdcaa-1f34-4030-aa1e-08f2cf5b5237","92d9c377-2a35-494f-b44c-c7406cb6c795","a669eb1d-8278-4d7d-dbf4-a5ed549122f8"]
+= MetaData.Schema.D20.A2 "VwSupplyPaymentProductEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

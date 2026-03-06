@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="승인 거부됨" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="완료" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="승인됨" />
+			<Item Name="BaseElements.EmailBodyVisaApproved.Caption" Value="이메일 본문 생성" />
+			<Item Name="BaseElements.EmailBodyVisaRejected.Caption" Value="이메일 본문 생성" />
+			<Item Name="BaseElements.EmailSubjectVisaApproved.Caption" Value="이메일 제목 생성" />
+			<Item Name="BaseElements.EmailSubjectVisaRejected.Caption" Value="이메일 제목 생성" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Caption" Value="전자 메일 메시지 보내기" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Account.Caption" Value="계좌" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityCategory.Caption" Value="범주" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityId.Caption" Value="작업 ID" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityResult.Caption" Value="활기 결과" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Body.Caption" Value="본문" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyConfig.Caption" Value="콘텐츠 작성기의 본문 구성" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyTemplateType.Caption" Value="어떤 종류의 이메일을 보내야 하나요?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Case.Caption" Value="실정" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Change.Caption" Value="바꾸기" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contact.Caption" Value="연락처" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contract.Caption" Value="계약" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.CyclicTask.Caption" Value="주기적 과제" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Document.Caption" Value="문서" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Duration.Caption" Value="지속" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.DurationPeriod.Caption" Value="기간(기간)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateEntityId.Caption" Value="매크로에 대한 레코드" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateId.Caption" Value="템플릿 메시지" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ExecutionContext.Caption" Value="실행 컨텍스트" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IgnoreErrors.Caption" Value="이메일 오류 무시" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Importance.Caption" Value="중요성" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Incident.Caption" Value="사건" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.InformationOnStep.Caption" Value="단계별 정보" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Invoice.Caption" Value="청구서" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IsActivityCompleted.Caption" Value="활동 완료" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Lead.Caption" Value="리드" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Listing.Caption" Value="리스트" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Opportunity.Caption" Value="기회" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Order.Caption" Value="주문" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.OwnerId.Caption" Value="주인" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Problem.Caption" Value="문제" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Project.Caption" Value="프로젝트" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Property.Caption" Value="재산" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.QueueItem.Caption" Value="큐 항목" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recipient1.Caption" Value="에게 1" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Caption" Value="권고" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.DisplayValue" Value="이메일 보내기" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Value" Value="이메일 보내기" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Release.Caption" Value="발표" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBefore.Caption" Value="소유자에게 미리 알림" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBeforePeriod.Caption" Value="소유자에게 미리 알림(기간)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Requests.Caption" Value="요구" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.SendEmailType.Caption" Value="메시지는 어떻게 보내지는가?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Sender.Caption" Value="에서" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowExecutionPage.Caption" Value="실행 페이지 자동 표시" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowInScheduler.Caption" Value="일정관리에 표시" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartIn.Caption" Value="실행 시작 위치" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartInPeriod.Caption" Value="실행 시작 기간(기간)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Subject.Caption" Value="화제" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Caption" Value="송장 편집 금지" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.AddRights.Caption" Value="추가할 권한 목록" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.DataSourceFilters.Caption" Value="객체가 조건을 충족함" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.DeleteRights.Caption" Value="삭제할 권한 목록" />
+			<Item Name="BaseElements.ForbitInvoiceChange.Parameters.EntitySchemaUId.Caption" Value="개체" />
+			<Item Name="BaseElements.GiveRightsToOwner.Caption" Value="소유자의 편집 허용" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.AddRights.Caption" Value="추가할 권한 목록" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DataSourceFilters.Caption" Value="객체가 조건을 충족함" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DeleteRights.Caption" Value="삭제할 권한 목록" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.EntitySchemaUId.Caption" Value="개체" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.Role1.Caption" Value="역할 1" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Caption" Value="승인자의 읽기 허용" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.AddRights.Caption" Value="추가할 권한 목록" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DataSourceFilters.Caption" Value="객체가 조건을 충족함" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DeleteRights.Caption" Value="삭제할 권한 목록" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.EntitySchemaUId.Caption" Value="개체" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.Role1.Caption" Value="역할 1" />
+			<Item Name="BaseElements.InputVisaParameters.Caption" Value="승인 매개 변수 지정" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Caption" Value="버튼" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;f3e3b4f4-4c3e-4efd-b334-bd6521c4fef7&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;ButtonOk&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Caption" Value="항목" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e0dd21fb-3d51-44e8-b854-0e07c860de49&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Approver&quot;,&quot;name&quot;:&quot;VisaOwner&quot;,&quot;isRequired&quot;:true,&quot;dataSource&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;4e06d591-5e64-4ada-8d8c-ecc485ed6411&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Approval objective&quot;,&quot;name&quot;:&quot;Objective&quot;,&quot;isMultiline&quot;:true,&quot;isRequired&quot;:false,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e4157d41-c7c0-423c-90ea-9b31a9527bea&quot;,&quot;controlEditType&quot;:&quot;12&quot;,&quot;caption&quot;:&quot;Delegation permitted&quot;,&quot;name&quot;:&quot;IsAllowedToDelegate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntityId.Caption" Value="개체" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntitySchemaUId.Caption" Value="개체 스키마" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntryPointId.Caption" Value="진입점" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ExtendedClientModule.Caption" Value="사용자 지정 모듈 확장" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.InformationOnStep.Caption" Value="단계별 정보" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsAllowedToDelegate.Caption" Value="위임 허용됨" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsRunning.Caption" Value="실행 중" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Objective.Caption" Value="승인목표" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.OwnerId.Caption" Value="주인" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.PressedButtonCode.Caption" Value="사용자가 누른 단추의 코드" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Recommendation.Caption" Value="권고" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ShowExecutionPage.Caption" Value="실행 페이지 자동 표시" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Caption" Value="제목" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Value" Value="신규승인" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.VisaOwner.Caption" Value="승인자" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Caption" Value="송장 승인 받는 중" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.Invoice.Caption" Value="청구서" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.IsAllowedToDelegate.Caption" Value="위임 허용됨" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.IsPreviousVisaCounts.Caption" Value="이전 승인 고려" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.VisaObjective.Caption" Value="승인목적" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.VisaOwner.Caption" Value="승인자" />
+			<Item Name="BaseElements.InvoiceVisaSubProcess.Parameters.VisaResult.Caption" Value="결과" />
+			<Item Name="BaseElements.ReadInvoice.Caption" Value="송장 읽기" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.AggregationColumnName.Caption" Value="집계함수열의 이름" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.CanReadUncommitedData.Caption" Value="커밋되지 않은 데이터 읽기" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ConsiderTimeInFilter.Caption" Value="필터의 시간을 고려" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.DataSourceFilters.Caption" Value="필터의 데이터 원본" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.EntityColumnMetaPathes.Caption" Value="읽을 열" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.FunctionType.Caption" Value="집계함수종류" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.IgnoreDisplayValues.Caption" Value="조회 열의 표시된 값을 읽지 않음" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.NumberOfRecords.Caption" Value="읽을 레코드 수" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.OrderInfo.Caption" Value="열 순서" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ReadSomeTopRecords.Caption" Value="먼저 읽기" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultCompositeObjectList.Caption" Value="기록 수집" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultCount.Caption" Value="레코드 수" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultDateTimeFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultEntity.Caption" Value="결과수집 첫 번째 항목" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultEntityCollection.Caption" Value="결과수집" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultFloatFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultIntegerFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultRowsCount.Caption" Value="읽은 레코드 수" />
+			<Item Name="BaseElements.ReadInvoice.Parameters.ResultType.Caption" Value="결과 유형" />
+			<Item Name="BaseElements.ReadOwner.Caption" Value="소유자 읽기" />
+			<Item Name="BaseElements.ReadOwner.Parameters.AggregationColumnName.Caption" Value="집계함수열의 이름" />
+			<Item Name="BaseElements.ReadOwner.Parameters.CanReadUncommitedData.Caption" Value="커밋되지 않은 데이터 읽기" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ConsiderTimeInFilter.Caption" Value="필터의 시간을 고려" />
+			<Item Name="BaseElements.ReadOwner.Parameters.DataSourceFilters.Caption" Value="필터의 데이터 원본" />
+			<Item Name="BaseElements.ReadOwner.Parameters.EntityColumnMetaPathes.Caption" Value="읽을 열" />
+			<Item Name="BaseElements.ReadOwner.Parameters.FunctionType.Caption" Value="집계함수종류" />
+			<Item Name="BaseElements.ReadOwner.Parameters.IgnoreDisplayValues.Caption" Value="조회 열의 표시된 값을 읽지 않음" />
+			<Item Name="BaseElements.ReadOwner.Parameters.NumberOfRecords.Caption" Value="읽을 레코드 수" />
+			<Item Name="BaseElements.ReadOwner.Parameters.OrderInfo.Caption" Value="열 순서" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ReadSomeTopRecords.Caption" Value="먼저 읽기" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCompositeObjectList.Caption" Value="기록 수집" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCount.Caption" Value="레코드 수" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultDateTimeFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntity.Caption" Value="결과수집 첫 번째 항목" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntityCollection.Caption" Value="결과수집" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultFloatFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultIntegerFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultRowsCount.Caption" Value="읽은 레코드 수" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultType.Caption" Value="결과 유형" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="승인이 취소되었거나 오류가 발생했습니다." />
+			<Item Name="BaseElements.Start.Caption" Value="프로세스 시작" />
+			<Item Name="BaseElements.Terminate1.Caption" Value="프로세스 끝" />
+			<Item Name="Caption" Value="송장승인" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="송장승인" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.InvoiceAuthor.Caption" Value="청구서 작성자" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.BodyApproved.Caption" Value="본문 승인됨" />
+			<Item Name="Parameters.BodyApproved.DisplayValue" Value="송장 번호 {0}이(가) 승인되었습니다." />
+			<Item Name="Parameters.BodyApproved.Value" Value="송장 번호 {0}이(가) 승인되었습니다." />
+			<Item Name="Parameters.BodyRejected.Caption" Value="거부된 본문" />
+			<Item Name="Parameters.BodyRejected.DisplayValue" Value="송장 번호 {0}에 대한 승인이 거부되었습니다." />
+			<Item Name="Parameters.BodyRejected.Value" Value="송장 번호 {0}에 대한 승인이 거부되었습니다." />
+			<Item Name="Parameters.EmailBody.Caption" Value="이메일 본문" />
+			<Item Name="Parameters.EmailSubject.Caption" Value="이메일 주제" />
+			<Item Name="Parameters.RecordId.Caption" Value="레코드 ID" />
+			<Item Name="Parameters.SubjectApproved.Caption" Value="화제 승인됨" />
+			<Item Name="Parameters.SubjectApproved.DisplayValue" Value="송장이 승인되었습니다" />
+			<Item Name="Parameters.SubjectApproved.Value" Value="송장이 승인되었습니다" />
+			<Item Name="Parameters.SubjectRejected.Caption" Value="화제 거부됨" />
+			<Item Name="Parameters.SubjectRejected.DisplayValue" Value="승인 거부됨" />
+			<Item Name="Parameters.SubjectRejected.Value" Value="승인 거부됨" />
+		</Items>
+	</Group>
+</Resources>

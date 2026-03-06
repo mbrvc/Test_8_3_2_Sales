@@ -1,0 +1,216 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTaskBANT.Caption" Value="Задача уточнить BANT" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Account.Caption" Value="Контрагент" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ActivityCategory.Caption" Value="Категория" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ActivityResult.Caption" Value="Результат активности" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Application.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Case.Caption" Value="Обращение" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Change.Caption" Value="Изменение" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ConfItem.Caption" Value="Конфигурационная единица" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Contact.Caption" Value="Контакт" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Contract.Caption" Value="Договор" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.CurrentActivityId.Caption" Value="Id задачи" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Document.Caption" Value="Документ" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Duration.Caption" Value="Длительность" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.DurationPeriod.Caption" Value="Длительность (период)" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ExecutionContext.Caption" Value="Контекст выполнения" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.FinApplication.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Incident.Caption" Value="Инцидент" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.InformationOnStep.Caption" Value="Информация по шагу" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.InformationOnStep.Value" Value="Необходимо связаться с клиентом, найти нужных контактных лиц, уточнить интерес клиента, выяснить наличие BANT. В результате, необходимо стартовать продажу или заказ, или передать лида для продолжения взращивания." />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Invoice.Caption" Value="Счет" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.IsActivityCompleted.Caption" Value="Активность завершена" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Lead.Caption" Value="Лид" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Listing.Caption" Value="Листинги" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Opportunity.Caption" Value="Продажа" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Order.Caption" Value="Заказ" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.OwnerId.Caption" Value="Ответственный" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Problem.Caption" Value="Проблема" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Project.Caption" Value="Проект" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Property.Caption" Value="Объекты недвижимости" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.QueueItem.Caption" Value="Элемент очереди" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Recommendation.Caption" Value="Рекомендация" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Recommendation.DisplayValue" Value="Связаться с клиентом, уточнить наличие и актуальность потребности, бюджет, роль в принятии решения." />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Recommendation.Value" Value="Связаться с клиентом, уточнить наличие и актуальность потребности, бюджет, роль в принятии решения." />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Release.Caption" Value="Релиз" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.RemindBefore.Caption" Value="За сколько напоминать ответственному" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.RemindBeforePeriod.Caption" Value="За сколько напоминать ответственному (период)" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Requests.Caption" Value="Заявка" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ShowExecutionPage.Caption" Value="Показывать страницу выполнения автоматически" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ShowInScheduler.Caption" Value="Отображать в расписании" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.StartIn.Caption" Value="Через сколько начать выполнение" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.StartInPeriod.Caption" Value="Через сколько начать выполнение (период)" />
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Добавить сообщение в ленту лида по обработке результата перевода в продажу" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Фильтры источника данных" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Объект" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Объект выборки" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Режим добавления записей" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Значения полей" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Id созданной записи" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Caption" Value="Обработка результата перевода в продажу" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Budget.Caption" Value="Бюджет, б.в." />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Buttons.Caption" Value="Кнопки" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;853857d6-cc8a-4f66-a1ca-f7261718597c&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;SaveButton&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Comment.Caption" Value="Комментарий" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.DecisionDate.Caption" Value="Дата принятия решения" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Elements.Caption" Value="Элементы" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;3a8ae276-d1a6-4833-8edd-18a3802457a6&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Need type&quot;,&quot;name&quot;:&quot;LeadType&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;396b79de-3b3c-45d3-aea7-bdab8f0a023e&quot;,&quot;controlEditType&quot;:&quot;4&quot;,&quot;caption&quot;:&quot;Budget, base currency&quot;,&quot;name&quot;:&quot;Budget&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;55254183-6074-4e56-9aab-59ca46e386f2&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Sales owner&quot;,&quot;name&quot;:&quot;OpportunityResponsible&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;476a3574-3ae8-49f9-a144-15e4daebec38&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Sales division&quot;,&quot;name&quot;:&quot;OpportunityDepartment&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;968839fa-bdc5-40db-84fc-b1c7ba66460b&quot;,&quot;controlEditType&quot;:&quot;DateTimeField&quot;,&quot;caption&quot;:&quot;Meeting date and time&quot;,&quot;name&quot;:&quot;MeetingTime&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;1cda6777-d842-406e-9075-3c837bf46d26&quot;,&quot;controlEditType&quot;:&quot;DateTimeField&quot;,&quot;caption&quot;:&quot;Decision timeline&quot;,&quot;name&quot;:&quot;DecisionDate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;8&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;765a88b1-8502-4f19-801f-b1be417dd065&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Notes&quot;,&quot;name&quot;:&quot;Comment&quot;,&quot;isMultiline&quot;:true,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.EntityId.Caption" Value="Объект" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.EntitySchemaUId.Caption" Value="Схема объекта" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.EntryPointId.Caption" Value="Точка входа" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.ExtendedClientModule.Caption" Value="Расширяющий клиентский модуль" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.InformationOnStep.Caption" Value="Информация по шагу" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.InformationOnStep.Value" Value="На странице указывается информация о бюджете клиента, дата принятия решения, тип потребности (критерии BANT), а также сведения, необходимые для создания продажи (ответственный и направление в продаже)." />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.IsRunning.Caption" Value="Выполняется" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.LeadType.Caption" Value="Тип потребности" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.MeetingTime.Caption" Value="Дата и время встречи" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OpportunityDepartment.Caption" Value="Направление в продаже" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OpportunityResponsible.Caption" Value="Ответственный за продажу" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OwnerId.Caption" Value="Ответственный" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.PressedButtonCode.Caption" Value="Код нажатой кнопки" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Recommendation.Caption" Value="Рекомендация" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Recommendation.DisplayValue" Value="Укажите информацию, необходимую для перевода лида в продажу" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Recommendation.Value" Value="Укажите информацию, необходимую для перевода лида в продажу" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.ShowExecutionPage.Caption" Value="Показывать страницу выполнения автоматически" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Title.Caption" Value="Заголовок" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Title.Value" Value="Информация о переводе в продажу" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Установить зрелость и стадию на &quot;Ожидание продажи&quot;, сохранить данные перевода в лиде" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Фильтры источника данных" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Объект" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Если объект соответствует условиям" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Значения полей" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="Установить зрелость и стадию на &quot;Ожидание продажи&quot;, тип продажи в &quot;Заказ&quot;" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.DataSourceFilters.Caption" Value="Фильтры источника данных" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.EntitySchemaUId.Caption" Value="Объект" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.IsMatchConditions.Caption" Value="Если объект соответствует условиям" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.RecordColumnValues.Caption" Value="Значения полей" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Caption" Value="Установить зрелость и стадию на &quot;Распределение&quot; " />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.DataSourceFilters.Caption" Value="Фильтры источника данных" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.EntitySchemaUId.Caption" Value="Объект" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.IsMatchConditions.Caption" Value="Если объект соответствует условиям" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.RecordColumnValues.Caption" Value="Значения полей" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Caption" Value="Изменить зрелость на &quot;Потребность отсутствует&quot;" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.DataSourceFilters.Caption" Value="Фильтры источника данных" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.EntitySchemaUId.Caption" Value="Объект" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.IsMatchConditions.Caption" Value="Если объект соответствует условиям" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.RecordColumnValues.Caption" Value="Значения полей" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Перенесена" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Перевести в продажу" />
+			<Item Name="BaseElements.ConditionalFlow7.Caption" Value="Вернуть на распределение" />
+			<Item Name="BaseElements.ConditionalFlow9.Caption" Value="Интерес отсутствует" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="Нет" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Перевод в заказ" />
+			<Item Name="BaseElements.ExclusiveGatewayLeadDefined.Caption" Value="Лид задан?" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Стадия лида изменена" />
+			<Item Name="BaseElements.LinkLeadToProcess.Caption" Value="Привязать процесс к объекту 1" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntityId.Caption" Value="Объект" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntitySchemaId.Caption" Value="Схема объекта" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Caption" Value="Обработка результата перевода в продажу" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Budget.Caption" Value="Бюджет, б.в." />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Buttons.Caption" Value="Кнопки" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Buttons.Value.c4841740-ff8c-406f-8626-1c78f78608bf.Caption" Value="Закрыть" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Buttons.Value.f073e66a-36ec-47d7-9c6a-e5952dbf05a3.Caption" Value="Сохранить" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.ClientUnitSchemaUId.Caption" Value="Модуль" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Comment.Caption" Value="Заметки" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.DecisionDate.Caption" Value="Дата принятия решения" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.EntityId.Caption" Value="Объект" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.EntitySchemaUId.Caption" Value="Схема объекта" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.EntryPointId.Caption" Value="Точка входа" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.InformationOnStep.Caption" Value="Информация по шагу" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.InformationOnStep.Value" Value="На странице указывается информация о бюджете клиента, дата принятия решения, тип потребности (критерии BANT), а также сведения, необходимые для создания продажи (ответственный и направление в продаже)." />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.IsRunning.Caption" Value="Выполняется" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.LeadType.Caption" Value="Тип потребности" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.MeetingTime.Caption" Value="Дата и время встречи" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Module.Caption" Value="Модуль" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OpportunityDepartment.Caption" Value="Направление продажи" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OpportunityResponsible.Caption" Value="Ответственный за продажу" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OwnerId.Caption" Value="Ответственный" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.PressedButtonCode.Caption" Value="Код нажатой кнопки" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Recommendation.Caption" Value="Рекомендация" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Recommendation.DisplayValue" Value="Укажите информацию, необходимую для перевода лида в продажу" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Recommendation.Value" Value="Укажите информацию, необходимую для перевода лида в продажу" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.ShowExecutionPage.Caption" Value="Показывать страницу выполнения автоматически" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Template.Caption" Value="Шаблон" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Title.Caption" Value="Заголовок" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Title.Value" Value="Информация о переводе в продажу" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Url.Caption" Value="Url" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.UseCardProcessModule.Caption" Value="Использовать стандартный генератор страниц" />
+			<Item Name="BaseElements.ReadActivityData.Caption" Value="Читать подробный результат задачи" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.AggregationColumnName.Caption" Value="Имя колонки для агрегирующей функции" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.CanReadUncommitedData.Caption" Value="Выполнять &quot;грязное чтение&quot;" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ConsiderTimeInFilter.Caption" Value="Учитывать время в фильтре" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.DataSourceFilters.Caption" Value="Источник данных фильтров" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.EntityColumnMetaPathes.Caption" Value="Перечень колонок для чтения" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.FunctionType.Caption" Value="Тип агрегирующей функции" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.IgnoreDisplayValues.Caption" Value="Не читать отображаемые значения колонок Справочников" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.NumberOfRecords.Caption" Value="Количество записей для чтения" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.OrderInfo.Caption" Value="Порядок сортировки колонок" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ReadSomeTopRecords.Caption" Value="Читать первые" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultCompositeObjectList.Caption" Value="Коллекция записей" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultCount.Caption" Value="Количество записей" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultDateTimeFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultEntity.Caption" Value="Первый элемент результирующей коллекции" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultEntityCollection.Caption" Value="Результирующая коллекция" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultFloatFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultIntegerFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultRowsCount.Caption" Value="Количество прочитанных записей" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultType.Caption" Value="Тип результата" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Читать лид" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Имя колонки для агрегирующей функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Выполнять &quot;грязное чтение&quot;" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Учитывать время в фильтре" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Источник данных фильтров" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Перечень колонок для чтения" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Тип агрегирующей функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Не читать отображаемые значения колонок Справочников" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Количество записей для чтения" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Порядок сортировки колонок" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Читать первые" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Коллекция записей" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Количество записей" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Первый элемент результирующей коллекции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Результирующая коллекция" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Количество прочитанных записей" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Тип результата" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Caption" Value="Читать лид для обработки результата перевода в продажу" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.AggregationColumnName.Caption" Value="Имя колонки для агрегирующей функции" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.CanReadUncommitedData.Caption" Value="Выполнять &quot;грязное чтение&quot;" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ConsiderTimeInFilter.Caption" Value="Учитывать время в фильтре" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.DataSourceFilters.Caption" Value="Источник данных фильтров" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.EntityColumnMetaPathes.Caption" Value="Перечень колонок для чтения" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.FunctionType.Caption" Value="Тип агрегирующей функции" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.IgnoreDisplayValues.Caption" Value="Не читать отображаемые значения колонок Справочников" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.NumberOfRecords.Caption" Value="Количество записей для чтения" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.OrderInfo.Caption" Value="Порядок сортировки колонок" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ReadSomeTopRecords.Caption" Value="Читать первые" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultCompositeObjectList.Caption" Value="Коллекция записей" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultCount.Caption" Value="Количество записей" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultDateTimeFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultEntity.Caption" Value="Первый элемент результирующей коллекции" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultEntityCollection.Caption" Value="Результирующая коллекция" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultFloatFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultIntegerFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultRowsCount.Caption" Value="Количество прочитанных записей" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultType.Caption" Value="Тип результата" />
+			<Item Name="BaseElements.TerminateOpportunity.Caption" Value="Ожидание продажи" />
+			<Item Name="BaseElements.UsePreconfiguredPageSequenceFlow.Caption" Value="Использовать преднастроенную страницу" />
+			<Item Name="Caption" Value="Перевод в продажу 7.8.0" />
+			<Item Name="LaneSets.LeadHandoffProcess.Caption" Value="Процесс перевода лида в продажу 7.8.0" />
+			<Item Name="LaneSets.LeadHandoffProcess.Lanes.LeadHandoff.Caption" Value="Перевод в продажу 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.FeedMessage.Caption" Value="Заголовок сообщения в Ленте" />
+			<Item Name="Parameters.FeedMessage.DisplayValue" Value="Информация о переводе в продажу:" />
+			<Item Name="Parameters.FeedMessage.Value" Value="Информация о переводе в продажу:" />
+			<Item Name="Parameters.LeadId.Caption" Value="Лид" />
+			<Item Name="Parameters.OpenTaskPage.Caption" Value="Открыть страницу" />
+			<Item Name="Parameters.UsePreconfiguredPage.Caption" Value="Use preconfigured page" />
+			<Item Name="Parameters.UsePreconfiguredPage.DisplayValue" Value="[#Логическое значение.Да#]" />
+		</Items>
+	</Group>
+</Resources>

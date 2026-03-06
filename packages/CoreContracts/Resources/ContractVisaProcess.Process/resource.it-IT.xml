@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Approvazione respinta" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Salva" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Approvazione concessa" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Caption" Value="In attesa approvazione contratto" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaObjective.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{836ca04a-78fa-4cf4-a449-453ee4c8b6cd}].[Parameter:{4e06d591-5e64-4ada-8d8c-ecc485ed6411}]#]" />
+			<Item Name="BaseElements.EmailBodyVisaApproved.Caption" Value="Genera corpo della email" />
+			<Item Name="BaseElements.EmailBodyVisaRejected.Caption" Value="Genera corpo della email" />
+			<Item Name="BaseElements.EmailSubjectVisaApproved.Caption" Value="Genera oggetto della email" />
+			<Item Name="BaseElements.EmailSubjectVisaRejected.Caption" Value="Genera oggetto della email" />
+			<Item Name="BaseElements.ForbitContractChange.Caption" Value="Impedisci la modifica di contratti" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.AddRights.Value" Value="[]" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.DeleteRights.Value" Value="[{Id:&quot;6e2fc91c-01aa-4c79-a2b9-7b0e1896b2f5&quot;,CanRead:false,CanEdit:true,CanDelete:true,Source:&quot;1&quot;,Grantee:&quot;AllRolesAndUsers&quot;,Name:&quot;All roles and users&quot;}]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Caption" Value="Consenti al responsabile di modificare" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.AddRights.Value" Value="[{Id:&quot;13c7b81c-15c4-41e0-872d-b3f630e982e7&quot;,CanRead:true,CanEdit:true,CanDelete:true,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Name:&quot;[#Read contract.First item of resulting collection.Owner#]&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{a870c1ce-bfa0-4d8b-8b91-f65750ebcaa7}].[Parameter:{7357770f-8b54-46b0-8ac6-9419f1e3851d}].[EntityColumn:{11951c89-228f-4178-a5df-6104b727af13}]#]&quot;,OperationRightLevel:&quot;2&quot;}]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DeleteRights.Value" Value="[]" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.Employee1.Caption" Value="Dipendente1" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Caption" Value="Consenti all'approvatore di leggere" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.AddRights.Value" Value="[{Id:&quot;c6d0a247-634d-4113-8471-9fce9fb79995&quot;,CanRead:true,CanEdit:false,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Role&quot;,Name:&quot;[#Specify approval parameters. Approver#]&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{836ca04a-78fa-4cf4-a449-453ee4c8b6cd}].[Parameter:{e0dd21fb-3d51-44e8-b854-0e07c860de49}]#]&quot;,OperationRightLevel:&quot;2&quot;}]" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DeleteRights.Value" Value="[]" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.Role1.Caption" Value="Ruolo1" />
+			<Item Name="BaseElements.InputVisaParameters.Caption" Value="Specificare i parametri di approvazione" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;f3e3b4f4-4c3e-4efd-b334-bd6521c4fef7&quot;,&quot;name&quot;:&quot;ButtonOk&quot;,&quot;caption&quot;:&quot;Save&quot;,&quot;style&quot;:&quot;green&quot;,&quot;performValidation&quot;:true,&quot;isEnabled&quot;:true,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e0dd21fb-3d51-44e8-b854-0e07c860de49&quot;,&quot;name&quot;:&quot;VisaOwner&quot;,&quot;caption&quot;:&quot;Approver&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;isRequired&quot;:true,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dataSource&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;4e06d591-5e64-4ada-8d8c-ecc485ed6411&quot;,&quot;name&quot;:&quot;Objective&quot;,&quot;caption&quot;:&quot;Approval objective&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;isMultiline&quot;:true,&quot;isRequired&quot;:false},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e4157d41-c7c0-423c-90ea-9b31a9527bea&quot;,&quot;name&quot;:&quot;IsAllowedToDelegate&quot;,&quot;caption&quot;:&quot;Delegation permitted&quot;,&quot;controlEditType&quot;:&quot;12&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsAllowedToDelegate.Caption" Value="Delega consentita" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Objective.Caption" Value="Obiettivo dell'approvazione" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Value" Value="Nuova approvazione" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.VisaOwner.Caption" Value="Approvatore" />
+			<Item Name="BaseElements.ReadContract.Caption" Value="Leggi contratto" />
+			<Item Name="BaseElements.ReadContract.Parameters.OrderInfo.Value" Value="Numero:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadOwner.Caption" Value="Leggi responsabile" />
+			<Item Name="BaseElements.ReadOwner.Parameters.OrderInfo.Value" Value="Id:0:0,Nome:1:1" />
+			<Item Name="BaseElements.SendEmailToOwner.Caption" Value="Invia email al responsabile" />
+			<Item Name="BaseElements.SendEmailToOwner.Parameters.Body.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{74993b60-74e2-40cb-9814-23ff874d9202}]#]" />
+			<Item Name="BaseElements.SendEmailToOwner.Parameters.Recepient.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{bff63975-7641-445b-a526-7e12cd421a7e}].[Parameter:{31f0b17f-eb70-4992-b1b1-bca006ff0170}].[EntityColumn:{dbf202ec-c444-479b-bcf4-d8e5b1863201}]#]" />
+			<Item Name="BaseElements.SendEmailToOwner.Parameters.Subject.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{3cb8a4b7-f45b-44ff-b96d-91b115085a87}]#]" />
+			<Item Name="BaseElements.Start.Caption" Value="Inizio processo" />
+			<Item Name="BaseElements.Terminate1.Caption" Value="Fine processo" />
+			<Item Name="Caption" Value="Approvazione contratto" />
+			<Item Name="LaneSets.ContractVisa.Caption" Value="Approvazione contratto" />
+			<Item Name="LaneSets.ContractVisa.Lanes.ContractAuthor.Caption" Value="Autore contratto" />
+			<Item Name="LocalizableStrings.BodyApproved.Value" Value="Il contratto n. {0} è stato approvato." />
+			<Item Name="LocalizableStrings.BodyReject.Value" Value="L'approvazione per il contratto n. {0} è stata respinta." />
+			<Item Name="LocalizableStrings.SubjectApproved.Value" Value="Contratto approvato" />
+			<Item Name="LocalizableStrings.SubjectReject.Value" Value="Approvazione respinta" />
+			<Item Name="Parameters.EmailBody.Caption" Value="Corpo della mail" />
+			<Item Name="Parameters.EmailSubject.Caption" Value="Oggetto della mail" />
+			<Item Name="Parameters.RecordId.Caption" Value="RecordId" />
+		</Items>
+	</Group>
+</Resources>

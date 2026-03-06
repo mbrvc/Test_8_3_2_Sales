@@ -1,0 +1,27 @@
+﻿{
+  "Descriptor": {
+    "UId": "d711d77f-6366-44c6-aff5-492d2f8021ba",
+    "PackageVersion": "7.8.0",
+    "Name": "DocumentInContract",
+    "ModifiedOnUtc": "\/Date(1732030535000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "29c7b5a2-1b24-4486-9276-6f30e0b427b5",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreContracts"
+      },
+      {
+        "UId": "da450b94-a3f0-b175-6f17-69158c961e84",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtContractDocument",
+        "Type": 1
+      },
+      {
+        "UId": "f0a4df72-c82f-425f-8080-82c120139634",
+        "PackageVersion": "7.8.0",
+        "Name": "Document"
+      }
+    ]
+  }
+}

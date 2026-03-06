@@ -1,0 +1,1 @@
+UPDATE SysSettingsValue SET TextValue = TextValue +';MobileApplicationManifestLead' where SysSettingsId in (select Id from SysSettings where Code = 'MobileApplicationManifest') and TextValue not like '%MobileApplicationManifestLead%'

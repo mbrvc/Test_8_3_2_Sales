@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="Промени данни на нуждата - необходимостта е задоволена" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Caption" Value="Промени данни на нуждата - дистрибуция" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Приключено с положителен резултат" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Не" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Да" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Приключено с отрицателен резултат" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Прочети данните за възможностите" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Прочети данните за етапа" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Възможността е затворена" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Задоволена ли е необходимостта на нуждата?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.0899f09b-c748-4fa2-bec9-78da0aa4f481.Caption" Value="Да" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.fb70b35b-100e-48e7-8ed3-5c24cb373651.Caption" Value="Не" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="&quot;Задоволена ли е необходимостта на нуждата от възможност&quot; + [#[IsOwnerSchema:false].[IsSchema:false].[Element:{b83c62d8-6c83-4638-8270-2aa30715adc3}].[Parameter:{d3d56bf1-777a-4bc7-aa00-24988a0b714f}].[EntityColumn:{790563cf-fd14-4d5d-a5fd-b6eddb10d6d3}]#] +&quot;?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Задоволена ли е необходимостта на нуждата?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Задоволена ли е необходимостта на нуждата?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Страница за избор на отговор за елемент &amp;quot;Задоволена ли е необходимостта на нуждата?&amp;quot;" />
+			<Item Name="Caption" Value="Затваряне на възможността" />
+		</Items>
+	</Group>
+</Resources>

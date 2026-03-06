@@ -1,0 +1,32 @@
+﻿{
+  "Descriptor": {
+    "UId": "3e884542-e958-4f64-b6de-a1b587b3b7e5",
+    "PackageVersion": "7.8.0",
+    "Name": "Opportunity",
+    "ModifiedOnUtc": "\/Date(1732030536000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "2fabaf6c-0f92-4530-aef8-40345c021da2",
+        "PackageVersion": "7.8.0",
+        "Name": "ProductCore"
+      },
+      {
+        "UId": "34a08715-d94b-478c-887e-dbb951baceeb",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreLead"
+      },
+      {
+        "UId": "5c011712-49c2-b1cc-c9da-8751f2879b1d",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOpportunity",
+        "Type": 1
+      },
+      {
+        "UId": "7ecd2886-795a-4933-9ffb-5358f353a555",
+        "PackageVersion": "7.8.0",
+        "Name": "Mobile"
+      }
+    ]
+  }
+}

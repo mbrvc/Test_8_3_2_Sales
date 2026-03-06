@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddCashflow.Caption" Value="Thêm dòng tiền" />
+			<Item Name="BaseElements.AddCashflow.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.AddCashflow.Parameters.EntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.AddCashflow.Parameters.FilterEntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordAddMode.Caption" Value="Chế độ thêm bản ghi" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordDefValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordId.Caption" Value="Id bản ghi đã được tạo" />
+			<Item Name="BaseElements.AddOperationReadFeature.Caption" Value="Đọc tính năng để thêm hoạt động" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="BaseElements.ConditionalSequenceFlow10.Caption" Value="Dòng tiền mới nên được thêm vào" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Tính năng đồng bộ hóa được bật" />
+			<Item Name="BaseElements.ConditionalSequenceFlow6.Caption" Value="Tính năng đồng bộ hóa được bật" />
+			<Item Name="BaseElements.DeleteCashflow.Caption" Value="Xóa dòng tiền được kết nối" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Đối tượng phải đạt các điều kiện sau" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Caption" Value="Đọc tính năng để xóa hoạt động" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Caption" Value="Xóa dòng tiền" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Đối tượng phải đạt các điều kiện sau" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Đặt định danh cơ hội" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Đặt định danh cơ hội" />
+			<Item Name="BaseElements.OppAdded.Caption" Value="Cơ hội được thêm vào" />
+			<Item Name="BaseElements.OppAdded.Parameters.RecordId.Caption" Value="Bản ghi nhận dạng duy nhất" />
+			<Item Name="BaseElements.OppDeleted.Caption" Value="Cơ hội bị xóa" />
+			<Item Name="BaseElements.OppDeleted.Parameters.RecordId.Caption" Value="Bản ghi nhận dạng duy nhất" />
+			<Item Name="BaseElements.OppEdited.Caption" Value="Cơ hội được chỉnh sửa" />
+			<Item Name="BaseElements.OppEdited.Parameters.RecordId.Caption" Value="Bản ghi nhận dạng duy nhất" />
+			<Item Name="BaseElements.ReadMarketingFund.Caption" Value="Đọc dữ liệu quỹ tiếp thị" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="Đọc cơ hội" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="BaseElements.ReadPartnership.Caption" Value="Đọc quan hệ đối tác" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Caption" Value="Đọc tham số tiếp thị hợp tác" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="Caption" Value="Thay đổi quỹ tiếp thị sau khi hoàn thành cơ hội" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Xử lí chú thích trường hợp" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Tên quy trình#]" />
+			<Item Name="Parameters.DebitTransactionType.Caption" Value="Loại giao dịch ghi nợ" />
+			<Item Name="Parameters.DebitTransactionType.DisplayValue" Value="new Guid(&quot;BC975A02-CFFE-4DC6-A136-DDD0219C711A&quot;)" />
+			<Item Name="Parameters.OpportunityId.Caption" Value="Định danh cơ hội" />
+			<Item Name="Parameters.OpportunityUid.Caption" Value="UId schema cơ hội" />
+			<Item Name="Parameters.OpportunityUid.DisplayValue" Value="new Guid(&quot;AE46FB87-C02C-4AE8-AD31-A923CDD994CF&quot;)" />
+		</Items>
+	</Group>
+</Resources>

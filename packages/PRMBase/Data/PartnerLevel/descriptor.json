@@ -1,0 +1,56 @@
+﻿{
+  "Descriptor": {
+    "UId": "eef372af-dea2-4a71-b9d9-5bbbfdc44a7e",
+    "Name": "PartnerLevel",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "0e098241-437e-4443-b864-0c5cc0cd1a80",
+      "Name": "PartnerLevel"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "9f09646d-0d60-4dd4-8619-27bc3b4f9ff4",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "PartnerType",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "aa8ff8ae-3ed1-4743-8958-d1fc12040be6",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "TargetScore",
+        "DataTypeValueUId": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "f1dbe85e-4eb5-4236-877c-1f66f6797267",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Number",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      }
+    ]
+  }
+}

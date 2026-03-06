@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "53984bd5-b4ca-4bcb-bceb-9bb48c355da5",
+    "Name": "QualifyStatusDecoupling",
+    "ModifiedOnUtc": "\/Date(1455204203000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "496464c1-5536-4ad6-8f76-3fbfd5afcf14",
+      "Name": "QualifyStatusDecoupling"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "2ab8861e-dd23-476c-ba05-a46b1c174bcb",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "AvailableStatus",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "5c371f91-9b0b-40d8-a00c-19f97f5e1907",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "CurrentStatus",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "ebfd6fcb-7e83-4ad2-a143-3a6a744514f6",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

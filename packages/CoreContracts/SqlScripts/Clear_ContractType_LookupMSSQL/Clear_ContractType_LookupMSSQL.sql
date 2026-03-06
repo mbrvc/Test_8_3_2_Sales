@@ -1,0 +1,7 @@
+BEGIN
+	DECLARE @lookupId UNIQUEIDENTIFIER = 'AA732A7D-ADE1-4AF8-A715-0076BC16F0E0'; -- Contract type
+	DECLARE @lookupInFolderId UNIQUEIDENTIFIER = '7FA66221-5555-4667-8FF4-5D39ECF2A3C2'; -- Contract type in Contracts
+
+	DELETE FROM LookupInFolder WHERE Id = @lookupInFolderId;
+	DELETE FROM Lookup WHERE Id = @lookupId;
+END;

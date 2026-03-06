@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="cs-CZ">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Lead byl kvalifikován jako kontakt" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Vyloučit lead z procesu zpracování leadů" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Fáze leadu se změnila" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Read contact" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Číst zájemce" />
+			<Item Name="Caption" Value="Diskvalifikace leadu" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Diskvalifikace leadu" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Identifikátor procesu kvalifikace" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

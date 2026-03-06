@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="準備並上傳提案計算" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="準備並上傳提案計算" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="準備並上傳提案計算" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="準備提案" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="準備提案" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="準備提案" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="沒有" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="已取消，已完成" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="已取消，已完成" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="階段修改" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="機會階段已修改" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="從「銷售部」查詢讀取資料" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Name:1:1" />
+			<Item Name="BaseElements.ReadOpportunityData.Caption" Value="讀取機會資料" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow5.Caption" Value="是" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="提案需要計算嗎？" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;2f2b2cb9-f22b-4966-8f9b-47b437803b07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;ba47c6c2-59c7-48a7-9cb3-82748390f533&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="提案需要計算嗎？" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="提案需要計算嗎？" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="提案需要計算嗎？" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="選擇「是否需要提案計算」項目答案的頁面" />
+			<Item Name="Caption" Value="提案開發" />
+			<Item Name="LaneSets.PerceptionAnalysis.Caption" Value="提案開發" />
+			<Item Name="LaneSets.PerceptionAnalysis.Lanes.SalesManager.Caption" Value="銷售代表" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="當前機會" />
+			<Item Name="Parameters.MainContact.Caption" Value="主要聯絡人" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="階段修改" />
+		</Items>
+	</Group>
+</Resources>

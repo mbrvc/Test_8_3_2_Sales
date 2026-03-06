@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Caption" Value="Concedi permesso di modifica dell'azienda al responsabile" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.Caption" Value="Elenco diritti da aggiungere" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DataSourceFilters.Caption" Value="L'oggetto soddisfa la condizione" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.Caption" Value="Elenco diritti da eliminare" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.Caption" Value="Dipendente1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.EntitySchemaUId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Caption" Value="Concedi permesso di visualizzare tutte le opportunità dell'azienda al responsabile" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.AddRights.Caption" Value="Elenco diritti da aggiungere" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DataSourceFilters.Caption" Value="L'oggetto soddisfa la condizione" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DeleteRights.Caption" Value="Elenco diritti da eliminare" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.Employee1.Caption" Value="Dipendente1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.EntitySchemaUId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Caption" Value="Concedi permesso di modifica del contatto al responsabile" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.AddRights.Caption" Value="Elenco diritti da aggiungere" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DataSourceFilters.Caption" Value="L'oggetto soddisfa la condizione" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DeleteRights.Caption" Value="Elenco diritti da eliminare" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.Employee1.Caption" Value="Dipendente1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.EntitySchemaUId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Caption" Value="Concedi permesso di modifica del contatto al responsabile" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.AddRights.Caption" Value="Elenco diritti da aggiungere" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DataSourceFilters.Caption" Value="L'oggetto soddisfa la condizione" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DeleteRights.Caption" Value="Elenco diritti da eliminare" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.Employee1.Caption" Value="Dipendente1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.EntitySchemaUId.Caption" Value="Oggetto" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="No" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Sì" />
+			<Item Name="BaseElements.DefaultSequenceFlow4.Caption" Value="No" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Account installato" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Leggi responsabile opportunità" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Nome della colonna funzione aggregata" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Leggi dati non committati" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Considera tempo nel filtro" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Origine dati dei filtri" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Colonne da leggere" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Tipo di funzione aggregata" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Non leggere i valori mostrati delle colonne di lookup" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Numero di record da leggere" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Ordine colonne" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Leggi per primo" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Raccolta di record" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Numero di record" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Primo elemento della raccolta risultante" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Raccolta risultante" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Risultato della funzione" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Numero di record letti" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Tipo di risultato" />
+			<Item Name="BaseElements.ScriptTask4.Caption" Value="Le vendite sono amministrate da record?" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Modifica responsabile opportunità" />
+			<Item Name="Caption" Value="Imposta diritti d'accesso quando il responsabile dell'opportunità cambia" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Gruppo 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Corsia 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.Caption" Value="IsOpportunityRightsUsed" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.DisplayValue" Value="falso" />
+		</Items>
+	</Group>
+</Resources>

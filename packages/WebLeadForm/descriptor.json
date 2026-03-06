@@ -1,0 +1,26 @@
+﻿{
+  "Descriptor": {
+    "UId": "68ee82f8-280b-40ce-951d-6e93d2945a8f",
+    "PackageVersion": "7.8.0",
+    "Name": "WebLeadForm",
+    "ModifiedOnUtc": "\/Date(1732030537000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "34a08715-d94b-478c-887e-dbb951baceeb",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreLead"
+      },
+      {
+        "UId": "6651f29c-3f6e-4519-a8f4-127deb7515e2",
+        "PackageVersion": "7.8.0",
+        "Name": "WebForm"
+      },
+      {
+        "UId": "d7dfeac2-4a4b-c464-f0ef-7c3016fdab32",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtLeadWebForm"
+      }
+    ]
+  }
+}

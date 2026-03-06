@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Page de l'échéancier" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="La valeur dans le champ &quot;Montant réel&quot; ne peut être négative" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Un montant ne peut être négatif" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="La valeur du champ &quot;Montant estimé&quot; ne peut être négative" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Montant de livraison ou de paiement prévu. Le montant est calculé en fonction du niveau de commande ou des produits ajoutés à l'étape de l'échéancier" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Une facture a été générée pour le paiement. Voulez-vous modifier les données de cette facture?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Êtes-vous sûr de vouloir annuler la facture et de la déconnecter de l'échéancier?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Devise" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Taux de change" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Date de livraison et d'échéance du paiement. La date est calculée automatiquement en fonction de l'étape précédente et le nombre de jours de décalage. Vous devez saisir manuellement la valeur lors de la sélection de la «date prévue»" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Type d'ajournement pour calculer la date prévue de paiement ou de livraison. La valeur &quot;date fixe&quot; est utilisé manuellement pour la date prévue et est toujours spécifiée pour le premier enregistrement dans le détail. Les types d'ajournement &quot;Différer la date d'échéance» et «Différer la date réelle&quot; sont utilisés pour le calcul automatique de la date à partir de la date prévue ou réelle de paiement ou de livraison. Le champ [entrée précédente] est obligatoire lorsque ces valeurs sont sélectionnées. Si le type d'ajournement &quot;Différer la date réelle&quot; ne contient pas de date actuelle définie lors de l'étape précédente, le calcul est effectué à la date prévue de l'étape précédente" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Le champ &quot;Pourcentage,%&quot; n'est pas modifiable pour les paiements contenant des produits" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Le champ &quot;Pourcentage,%&quot; relatif à la livraison, n'est pas modifiable" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Le pourcentage de paiement prévu ou le p+B15637:B15656ourcentage de livraison de la commande globale. Le champ se remplit automatiquement avec le pourcentage qui n'est pas réparti entre la livraison et le paiement de la commande en cours. Les produits ajoutés pendant l'étape de livraison ou de paiement sont inclus dans le calcul" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Date de paiement ou de livraison précédente utilisée pour calculer la date prévue du paiement ou de la livraison en cours. Ce champ est obligatoire si la valeur &quot;Report de la date d'échéance&quot; ou &quot;Report de la date réelle&quot; est spécifiée dans le champ [Type de report]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produits" />
+		</Items>
+	</Group>
+</Resources>

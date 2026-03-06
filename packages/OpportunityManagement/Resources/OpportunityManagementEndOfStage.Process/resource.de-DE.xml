@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Phase durch Prozess geändert" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Endseite nicht anzeigen" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="&gt; 0" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Phase manuell geändert" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Caption" Value="Anzahl nicht abgeschlossene Aktivitäten lesen" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Parameters.AggregationColumnName.Value" Value="Id" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.ReadCurrentStage.Caption" Value="Daten von Auswahl &quot;Opportunity-Phasen&quot; lesen" />
+			<Item Name="BaseElements.ReadCurrentStage.Parameters.OrderInfo.Value" Value="Id:0:0,Name:1:1" />
+			<Item Name="BaseElements.ReadNextStage.Caption" Value="Auswahldaten der nächsten Opportunityphase lesen" />
+			<Item Name="BaseElements.ReadNextStage.Parameters.OrderInfo.Value" Value="Id:0:0,Name:1:1" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="Opportunity-Daten lesen" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Value" Value="Titel:1:1,ID:0:0" />
+			<Item Name="BaseElements.SetNextStageByProcess.Caption" Value="Nächste Phase merken" />
+			<Item Name="BaseElements.SetNextStageByUser.Caption" Value="Nächste Phase merken" />
+			<Item Name="BaseElements.SetNextStageNumber.Caption" Value="Werte der nächsten Phase berechnen" />
+			<Item Name="BaseElements.SetShowEndOfStagePage.Caption" Value="Seite Abschnittsende nicht anzeigen" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Caption" Value="Phasenende" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.CurrentStageId.Caption" Value="Aktuelle Phase" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.IsStageChangedByUser.Caption" Value="Phase von Nutzer geändert" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.NextStageId.Caption" Value="Nächste Phase" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.NextStageResult.Caption" Value="Ergebnis" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.OpportunityId.Caption" Value="Verkaufschance" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.Title.Value" Value="Phasenende" />
+			<Item Name="BaseElements.UpdateOpportunityStage.Caption" Value="Opportunityphase ändern" />
+			<Item Name="BaseElements.UpdateOpportunityStage.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,&quot;ColumnMetaPath&quot;:&quot;797ac352-4979-4d28-906f-82feb6dbc9dc&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{d26c5f94-b96a-4031-8d1a-d32b0b0bd489}].[Parameter:{f3923742-d7d7-43e1-8429-ef222561e1eb}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Stage end.Next stage#]&quot;,&quot;MetaPath&quot;:null,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;ccf7d813-fc83-47ad-be61-8f3b3b98a54f&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="Caption" Value="Phasenende" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Pool 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Aktuelle Opportunity" />
+			<Item Name="Parameters.CurrentStage.Caption" Value="Aktuelle Phase" />
+			<Item Name="Parameters.CurrentStage.DisplayValue" Value="[#Read data from Opportunity stages lookup.First item of the resulting collection.Id#]" />
+			<Item Name="Parameters.DontShowPageEndOfStage.Caption" Value="Seite Abschnittsende nicht anzeigen" />
+			<Item Name="Parameters.IsStageChangedByUser.Caption" Value="Phase von Nutzer geändert" />
+			<Item Name="Parameters.NextOpportunityStageNumber.Caption" Value="Nächste Phasenummer" />
+			<Item Name="Parameters.NextStage.Caption" Value="Nächste Phase" />
+			<Item Name="Parameters.Recommendation.Caption" Value="Empfehlung" />
+			<Item Name="Parameters.Recommendation.DisplayValue" Value="&quot;&quot;Sie haben alle Schritte des \&quot;&quot; + [#Daten aus dem Lookup der Opportunity-Phasen lesen. Erstes Element der resultierenden Sammlung.Name#] + &quot;\&quot;. Wählen Sie die nächste Aktion aus:&quot;" />
+			<Item Name="Parameters.Recommendation.Value" Value="&quot;Sie haben alle Schritte von \&quot;&quot; + [#[IsOwnerSchema:false].[IsSchema:false].[Element:{456fe102-f895-4fd8-8351-a77859dd709e}].[Parameter:{e11d0fd9-aca0-4ee9-b9cf-f8d97c1fc2ba}].[EntityColumn:{736c30a7-c0ec-4fa9-b034-2552b319b633}]#] + &quot;\&quot; abgeschlossen. Wählen Sie die nächste Aktion:&quot;" />
+		</Items>
+	</Group>
+</Resources>

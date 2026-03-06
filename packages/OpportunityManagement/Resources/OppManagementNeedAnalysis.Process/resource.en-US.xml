@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Call customer: specify interest, arrange presentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Account.DisplayValue" Value="[#Collect customer information from public sources.Account#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Contact.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Contact#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.DisplayValue" Value="1. Specify customer's needs and requirements.&#xA;2. Specify timeframe.&#xA;3. Specify customer's budget.&#xA;4. Specify date and time of presentation.&#xA;5. Specify presentation participants.&#xA;6. Specify opportunity source.&#xA;7. Specify competitors if any." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Specify customer's needs and requirements.&#xA;2. Specify timeframe.&#xA;3. Specify customer's budget.&#xA;4. Specify date and time of presentation.&#xA;5. Specify presentation participants.&#xA;6. Specify opportunity source.&#xA;7. Specify competitors if any." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.OwnerId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Call customer: specify interest, arrange presentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Call customer: specify interest, arrange presentation" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Call customer: specify interest, arrange presentation" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Duration.DisplayValue" Value="60" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.DisplayValue" Value="1. Specify customer's needs and requirements.&#xA;2. Specify timeframe.&#xA;3. Specify customer's budget.&#xA;4. Specify date and time of presentation.&#xA;5. Specify presentation participants.&#xA;6. Specify opportunity source.&#xA;7. Specify competitors if any." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Specify customer's needs and requirements.&#xA;2. Specify timeframe.&#xA;3. Specify customer's budget.&#xA;4. Specify date and time of presentation.&#xA;5. Specify presentation participants.&#xA;6. Specify opportunity source.&#xA;7. Specify competitors if any." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.OwnerId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Call customer: specify interest, arrange presentation" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Call customer: specify interest, arrange presentation" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.RemindBefore.DisplayValue" Value="5" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Contact" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Call later, No answer" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Call later, No answer" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Account" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stage modified" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Opportunity stage modified" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;dfc59dd7-de9a-4f76-9060-3c41fc4607ee&quot;,name:&quot;FilterEdit&quot;,items:[]}" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Parameters.RecordId.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Collect customer information from public sources" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Duration.DisplayValue" Value="60" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.DisplayValue" Value="1. Create list of decision makers and company owners.&#xA;2. Find useful information about decision makers and company owners, and attach them to the &quot;Attachments&quot; tab.&#xA;3. Find decision makers' profiles in social networks.&#xA;4. Find useful information about company history, and attach it to the &quot;Attachments&quot; tab." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Create list of decision makers and company owners.&#xA;2. Find useful information about decision makers and company owners, and attach them to the &quot;Attachments&quot; tab.&#xA;3. Find decision makers' profiles in social networks.&#xA;4. Find useful information about company history, and attach it to the &quot;Attachments&quot; tab." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.OwnerId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.PageSchemaId.DisplayValue" Value="F5EDC79D-8D39-4E51-A255-57CCF3F1349E" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Collect customer information from public sources" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Collect customer information from public sources" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordId.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Collect customer information from public sources" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Account#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.DisplayValue" Value="1. Create list of decision makers and company owners.&#xA;2. Find useful information about decision makers and company owners, and attach them to the &quot;Attachments&quot; tab.&#xA;3. Find decision makers' profiles in social networks.&#xA;4. Find useful information about company history, and attach it to the &quot;Attachments&quot; tab." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Create list of decision makers and company owners.&#xA;2. Find useful information about decision makers and company owners, and attach them to the &quot;Attachments&quot; tab.&#xA;3. Find decision makers' profiles in social networks.&#xA;4. Find useful information about company history, and attach it to the &quot;Attachments&quot; tab." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.OwnerId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Collect customer information from public sources" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Collect customer information from public sources" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Contact#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read opportunity data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Value" Value="{_isFilter:false,uId:&quot;9e83df58-f064-47a1-860e-0268e94a9668&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,uId:&quot;3b92a85f-053c-48cb-8ceb-5993e90d2ecd&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;ae0e45ca-c495-4fe7-a39d-3ab7278e1617&quot;,caption:&quot;Id&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Custom&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false},parameterValues:[{displayValue:&quot;&amp;quot;Current opportunity&amp;quot;&quot;,parameterValue:&quot;\&quot;d9e2fec9-6b99-4af2-9512-164ef60f6435\&quot;&quot;},{displayValue:&quot;&amp;quot;Current opportunity&amp;quot;&quot;,parameterValue:&quot;\&quot;[IsOwnerSchema:false].[IsSchema:false].[Parameter:{d9e2fec9-6b99-4af2-9512-164ef60f6435}]\&quot;&quot;}]}}]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Needs analysis" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Needs analysis" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Sales representative" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Current opportunity" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primary contact" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stage modified" />
+		</Items>
+	</Group>
+</Resources>

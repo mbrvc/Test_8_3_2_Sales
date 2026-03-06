@@ -1,0 +1,22 @@
+﻿{
+  "Descriptor": {
+    "UId": "55713117-1fcf-61da-18ae-24b15a24844b",
+    "PackageVersion": "7.8.0",
+    "Name": "RecommendedProduct",
+    "ModifiedOnUtc": "\/Date(1732030537000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "4a37386b-d976-41f8-a469-63bd93d24027",
+        "PackageVersion": "7.8.0",
+        "Name": "ProductBase"
+      },
+      {
+        "UId": "5da6331b-85eb-139e-4cc8-37cf67b03b0f",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtRecommendedProduct",
+        "Type": 1
+      }
+    ]
+  }
+}

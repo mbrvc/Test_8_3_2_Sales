@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pl-PL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Przygotuj materiały do złożenia wniosku" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Value" Value="Sprawdź, czy wszystkie materiały są gotowe: 1. Prezentacje. 2. Materiały informacyjne. 3. Wizytówki. 4. Druki." />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Przygotuj materiały do złożenia wniosku" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Przygotuj materiały do złożenia wniosku" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="Prześlij propozycję" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="Prześlij propozycję" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="Prześlij propozycję" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Anulowane, zakończone" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Zakończone, Anulowane" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Zmieniono harmonogram" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Zmodyfikowano etap" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Zmieniono etap szansy sprzedaży" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Omów taktyki sprzedaży z menedżerem" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Omów taktyki sprzedaży z menedżerem" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Omów taktyki sprzedaży z menedżerem" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Odczyt danych szans sprzedaży" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="Składanie wniosku" />
+			<Item Name="LaneSets.Proposal.Caption" Value="Składanie wniosku" />
+			<Item Name="LaneSets.Proposal.Lanes.SalesManager.Caption" Value="Przedstawiciel handlowy" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Bieżąca szansa sprzedaży" />
+			<Item Name="Parameters.MainContact.Caption" Value="Kontakt główny" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Zmodyfikowano etap" />
+		</Items>
+	</Group>
+</Resources>

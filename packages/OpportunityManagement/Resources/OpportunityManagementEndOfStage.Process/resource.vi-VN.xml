@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Giai đoạn được thay đổi theo quá trình" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Không hiển thị trang cuối" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="&gt; 0" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Giai đoạn được thay đổi thủ công" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Caption" Value="Đọc số của các hoạt động chưa hoàn thành" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Parameters.AggregationColumnName.Value" Value="Id" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.ReadCurrentStage.Caption" Value="Đọc dữ liệu từ lookup của các giai đoạn cơ hội" />
+			<Item Name="BaseElements.ReadCurrentStage.Parameters.OrderInfo.Value" Value="Id: 0: 0, Tên: 1: 1" />
+			<Item Name="BaseElements.ReadNextStage.Caption" Value="Đọc dữ liệu lookup của giai đoạn cơ hội tiếp theo" />
+			<Item Name="BaseElements.ReadNextStage.Parameters.OrderInfo.Value" Value="Id: 0: 0, Tên: 1: 1" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="Đọc dữ liệu cơ hội" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Value" Value="Title:1:1,Id:0:0" />
+			<Item Name="BaseElements.SetNextStageByProcess.Caption" Value="Ghi nhớ giai đoạn kế tiếp" />
+			<Item Name="BaseElements.SetNextStageByUser.Caption" Value="Ghi nhớ giai đoạn kế tiếp" />
+			<Item Name="BaseElements.SetNextStageNumber.Caption" Value="Tính toán các giá trị giai đoạn kế tiếp" />
+			<Item Name="BaseElements.SetShowEndOfStagePage.Caption" Value="Không hiển thị trang cuối giai đoạn" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Caption" Value="Giai đoạn kết thúc" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.CurrentStageId.Caption" Value="Giai đoạn hiện tại" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.IsStageChangedByUser.Caption" Value="Giai đoạn được thay đổi bởi người dùng" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.NextStageId.Caption" Value="Giai đoạn tiếp theo" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.NextStageResult.Caption" Value="Kết quả" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.OpportunityId.Caption" Value="Cơ hội" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.Title.Value" Value="Giai đoạn kết thúc" />
+			<Item Name="BaseElements.UpdateOpportunityStage.Caption" Value="Thay đổi giai đoạn cơ hội" />
+			<Item Name="BaseElements.UpdateOpportunityStage.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,&quot;ColumnMetaPath&quot;:&quot;797ac352-4979-4d28-906f-82feb6dbc9dc&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{d26c5f94-b96a-4031-8d1a-d32b0b0bd489}].[Parameter:{f3923742-d7d7-43e1-8429-ef222561e1eb}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Stage end.Next stage#]&quot;,&quot;MetaPath&quot;:null,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;ccf7d813-fc83-47ad-be61-8f3b3b98a54f&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="Caption" Value="Giai đoạn kết thúc" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Pool 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Cơ hội hiện tại" />
+			<Item Name="Parameters.CurrentStage.Caption" Value="Giai đoạn hiện tại" />
+			<Item Name="Parameters.CurrentStage.DisplayValue" Value="[#Đọc dữ liêu trong tra cứu giai đoạn Cơ hội.Mục đầu tiên trong tập kết quả.Id#]" />
+			<Item Name="Parameters.DontShowPageEndOfStage.Caption" Value="Không hiển thị trang cuối giai đoạn" />
+			<Item Name="Parameters.IsStageChangedByUser.Caption" Value="Giai đoạn được thay đổi bởi người dùng" />
+			<Item Name="Parameters.NextOpportunityStageNumber.Caption" Value="Số giai đoạn tiếp theo" />
+			<Item Name="Parameters.NextStage.Caption" Value="Giai đoạn tiếp theo" />
+			<Item Name="Parameters.Recommendation.Caption" Value="Đề xuất" />
+			<Item Name="Parameters.Recommendation.DisplayValue" Value="&quot;Bạn đã hoàn thành tất cả các bước \&quot;&quot; + [#Read data from opportunity stages lookup.First item of the resulting collection.Name#] + &quot;\&quot;. Chọn hành động tiếp theo:&quot;" />
+			<Item Name="Parameters.Recommendation.Value" Value="&quot;Bạn đã hoàn thành tất cả các bước \&quot;&quot; + [#[IsOwnerSchema:false].[IsSchema:false].[Element:{456fe102-f895-4fd8-8351-a77859dd709e}].[Parameter:{e11d0fd9-aca0-4ee9-b9cf-f8d97c1fc2ba}].[EntityColumn:{736c30a7-c0ec-4fa9-b034-2552b319b633}]#] + &quot;\&quot;. Chọn hành động tiếp theo:&quot;" />
+		</Items>
+	</Group>
+</Resources>

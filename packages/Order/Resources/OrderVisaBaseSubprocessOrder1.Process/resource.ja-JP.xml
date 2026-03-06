@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ja-JP">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="新規承認申請" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="データソースフィルター" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="オブジェクト" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="オブジェクト" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="レコード追加モード" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="列の値を設定" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="作成されたレコードID" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="承認済み" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="以前のすべての承認を取り消す" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="データソースフィルター" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="オブジェクト" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="オブジェクトが以下の条件を満たす場合" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="列の値を設定" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="パラメータは渡されていません" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="前回の承認を検討" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="承認済みが見つかりました" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="エラー" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="結果を指定" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="結果を指定" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="結果を指定" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="結果を指定" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="結果を指定" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="承認済み" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="承認が却下されました" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="承認が取り消されました" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="肯定的な承認を探す" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="集計関数列の名前" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="コミットしていないデータを読み込む" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="フィルターの時間を考慮" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="フィルターのデータソース" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="読み込む列" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="集計関数タイプ" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="ルックアップ列の表示値を読み込まない" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="読み込むレコード数" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="列の順序" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="最初に読み込む" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="レコードコレクション" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="レコード数" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="関数の結果" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="結果コレクションの最初のアイテム" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="結果コレクション" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="関数の結果" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="関数の結果" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="読み込んだレコード数" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="結果タイプ" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="プロセス開始" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="承認済み" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="承認が取り消されました" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="承認が却下されました" />
+			<Item Name="Caption" Value="注文の承認を取得中" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="請求書の承認を取得中" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="レーン1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="承認権限の委譲を許可" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="前回の承認を検討" />
+			<Item Name="Parameters.Order.Caption" Value="受注" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="承認の目的" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="承認者" />
+			<Item Name="Parameters.VisaResult.Caption" Value="結果" />
+		</Items>
+	</Group>
+</Resources>

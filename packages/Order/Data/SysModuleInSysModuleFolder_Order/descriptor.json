@@ -1,0 +1,49 @@
+﻿{
+  "Descriptor": {
+    "UId": "1923ec10-be2e-43c8-99f6-71c284ca69cf",
+    "Name": "SysModuleInSysModuleFolder_Order",
+    "ModifiedOnUtc": "\/Date(1424100660000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "23960511-3f42-47e5-9f69-1550f0f637e9",
+      "Name": "SysModuleInSysModuleFolder"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "04fe38fc-1cef-455a-924f-9274a5091aab",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SubSysModuleFolder",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "08b75e4a-c487-41e7-8c43-0d6f4026d9a1",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SysModuleFolder",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "398c17c3-5f0d-4bfd-bace-e54e45b93b1d",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SysModule",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "8b924055-9d6a-4149-9519-ce5f5735a88e",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Position",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

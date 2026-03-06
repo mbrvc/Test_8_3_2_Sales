@@ -1,0 +1,4 @@
+DECLARE @LeadManagementIdentificationPostProcessHandlerId UNIQUEIDENTIFIER = N'E4B6F95F-1502-45BB-9529-6A55446FD324'
+
+DELETE FROM dbo.WebFormProcessHandlers
+WHERE Id=@LeadManagementIdentificationPostProcessHandlerId

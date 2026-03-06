@@ -1,0 +1,47 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "cba0a32f-e0c8-4bc0-bf2f-223181e67bbf",
+      "A2": "LeadSection",
+      "A5": "b85710ff-ea7b-435e-8c26-df40c9e1a6fd",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "cbc3ee9f-6c4b-4db3-b1c9-abea6187f305",
+          "A2": "ShowOnMap",
+          "A3": "cba0a32f-e0c8-4bc0-bf2f-223181e67bbf",
+          "A4": "cba0a32f-e0c8-4bc0-bf2f-223181e67bbf",
+          "A5": "415173f0-29e6-4cb6-a083-db8ca35f3507"
+        }
+      ],
+      "B3": [],
+      "B6": "689fd58d-357b-4882-a93c-b72f0e56738d",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 3,
+      "HD6": "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.MODULE_VIEW_MODEL_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});",
+      "HD5": [
+        {
+          "UId": "34e25475-ae1f-492e-a792-803ff9f9f089",
+          "A2": "Lead",
+          "A3": "cba0a32f-e0c8-4bc0-bf2f-223181e67bbf",
+          "A4": "cba0a32f-e0c8-4bc0-bf2f-223181e67bbf",
+          "HW1": "41af89e9-750b-4ebb-8cac-ff39b64841ec",
+          "HW2": "EntitySchemaManager"
+        },
+        {
+          "UId": "8339caf3-29fc-459b-823b-4642e1a43772",
+          "A2": "MaskHelpler",
+          "A3": "cba0a32f-e0c8-4bc0-bf2f-223181e67bbf",
+          "A4": "cba0a32f-e0c8-4bc0-bf2f-223181e67bbf",
+          "HW1": "31d9c29b-a4f8-45de-b0eb-19cb8f2ae7c7",
+          "HW2": "ClientUnitSchemaManager"
+        }
+      ],
+      "HD7": [],
+      "HD8": [],
+      "HD11": [],
+      "HD9": "null"
+    }
+  }
+}

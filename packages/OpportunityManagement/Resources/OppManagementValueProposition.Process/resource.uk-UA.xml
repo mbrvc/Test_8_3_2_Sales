@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Так" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Скасовано" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Скасовано" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Презентація призначена заздалегідь?" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Змінено стадію" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Змінено стадія продажу" />
+			<Item Name="BaseElements.MakePresentation2.Caption" Value="Провести презентацію" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.DisplayValue" Value="Провести презентацію" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.Value" Value="Провести презентацію" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Внести інформацію про продаж за підсумками презентації" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Внести контакти клієнта, які були присутні на презентації. 2. Визначити ОПР і додати їх на деталь &quot;Контакти&quot;. 3. Заповнити бюджет клієнта. 4. Заповнити інформацію про конкурентів. 5. Внести завдання клієнта і тактику. 6. Заповнити продукти на вкладці &quot;Продукти&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Внести інформацію про продаж за підсумками презентації" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Внести інформацію про продаж за підсумками презентації" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.PresentationStateChanged.Caption" Value="Змінено стан презентації" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Читати дані продажу" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Title:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadPresentation.Caption" Value="Читати презентацію" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.OrderInfo.Value" Value="Id:0:0" />
+			<Item Name="BaseElements.SequenceFlow7.Caption" Value="Ні" />
+			<Item Name="Caption" Value="Презентація" />
+			<Item Name="LaneSets.ValueProposition.Caption" Value="Презентація" />
+			<Item Name="LaneSets.ValueProposition.Lanes.SalesManager.Caption" Value="Менеджер з продажу" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Поточний продаж" />
+			<Item Name="Parameters.MainContact.Caption" Value="Основний контакт" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Змінено стадію" />
+			<Item Name="Parameters.Presentation.Caption" Value="Презентація" />
+		</Items>
+	</Group>
+</Resources>

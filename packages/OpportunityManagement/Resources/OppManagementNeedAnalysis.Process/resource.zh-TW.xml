@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="致電客戶：明確興趣，安排示範" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1.指定客戶的需求和要求。 3. 指定客戶的預算。 4. 指定簡報的日期和時間。指定簡報參與者。指定機會來源。指定競爭對手（如有）。" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="致電客戶：明確興趣，安排示範" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="致電客戶：明確興趣，安排示範" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="致電客戶：明確興趣，安排示範" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1.指定客戶的需求和要求。 3. 指定客戶的預算。 4. 指定簡報的日期和時間。指定簡報參與者。指定機會來源。指定競爭對手（如有）。" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="致電客戶：明確興趣，安排示範" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="致電客戶：明確興趣，安排示範" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="聯絡人" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="稍後再打電話，無人接聽" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="稍後再打電話，無人接聽" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="帳戶" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="階段修改" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="機會階段已修改" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="從公共來源收集客戶資訊" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1.2. 尋找決策者和公司所有者的有用資訊，並將其附加到「附件」標籤。 3. 在社交網路中尋找決策者的個人資料。 4. 尋找公司歷史的有用資訊，並將其附加到「附件」標籤。" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="從公共來源收集客戶資訊" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="從公共來源收集客戶資訊" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="從公共來源收集客戶資訊" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1.2. 尋找決策者和公司所有者的有用資訊，並將其附加到「附件」標籤。 3. 在社交網路中尋找決策者的個人資料。 4. 尋找公司歷史的有用資訊，並將其附加到「附件」標籤。" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="從公共來源收集客戶資訊" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="從公共來源收集客戶資訊" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="讀取機會資料" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="需求分析" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="需求分析" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="銷售代表" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="當前機會" />
+			<Item Name="Parameters.MainContact.Caption" Value="主要聯絡人" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="階段修改" />
+		</Items>
+	</Group>
+</Resources>

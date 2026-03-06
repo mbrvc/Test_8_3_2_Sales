@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="th-TH">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AttachLeadToProcessScriptTask.Caption" Value="เชื่อมโยง lead กับกระบวนการ" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Caption" Value="รอขาย" />
+			<Item Name="BaseElements.ConditionalFlowAwaitingSales.Caption" Value="การขายที่รอ" />
+			<Item Name="BaseElements.ConditionalFlowDistribution.Caption" Value="การกระจาย" />
+			<Item Name="BaseElements.ConditionalFlowHandoff.Caption" Value="ส่งต่อให้ฝ่ายขาย" />
+			<Item Name="BaseElements.ConditionalFlowQualification.Caption" Value="คุณสมบัติ" />
+			<Item Name="BaseElements.DistributionSubProcess.Caption" Value="กระจาย" />
+			<Item Name="BaseElements.ExclusiveGatewayStage.Caption" Value="ตอนนี้ lead อยู่ช่วงขั้นตอนไหน?" />
+			<Item Name="BaseElements.HandoffSubProcess.Caption" Value="ดำเนินการส่งต่อ" />
+			<Item Name="BaseElements.QualificationSubProcess.Caption" Value="มีคุณสมบัติ" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{85e56029-bf1f-46b8-9293-a6395e7f00f9}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddress.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{76b846c6-6af5-40c2-9576-5c5dbc0d6200}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadBusinessPhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{94a3a853-08cb-485f-89f4-182878a5aaeb}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{865eb25f-3941-423f-a4c0-c7834368a7af}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDear.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{ee7282d6-232b-449f-bf7b-1bd2e1f36a58}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmail.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{fee32d81-7e24-4a34-91c7-3083e4d4938f}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFax.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{75485248-dedd-4fa5-ace4-787e2d097627}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFullJobTitle.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{4d0cc359-3e5f-481c-b8aa-117ca6b24c06}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadMobilePhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{40fef1d9-f9d9-4246-a90f-389e256aacd4}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadWebsite.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e753916c-14d1-4213-bb77-9334d5e6bf7f}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadZip.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e1f35c38-67f2-4da3-a3f6-d4294aada246}]#]" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="อ่านข้อมูล lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Value" Value="Id:0:0,LeadName:1:1" />
+			<Item Name="Caption" Value="การบริหารจัดการ lead" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Caption" Value="กระบวนการบริหารจัดการ lead" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Lanes.LeadManagementLane.Caption" Value="การบริหารจัดการ lead" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+		</Items>
+	</Group>
+</Resources>

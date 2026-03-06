@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pt-BR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Página do plano de parcelamento" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Valor no &quot;Valor efetivo&quot; não pode ser negativo" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="O valor não pode ser negativo" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Valor em &quot;Valor previsto&quot; não pode ser negativo" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Entrega ou valor do pagamento previsto. Este valor é calculado com base na taxa do pedido ou dos produtos adicionados à parcela do passo do plano de parcelamento" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Uma fatura foi gerada para o pagamento. Deseja modificar os dados da fatura?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Tem certeza que deseja cancelar a fatura e desconectá-la do plano de parcelamento?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Moeda" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Taxa de câmbio" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Data de vencimento de entrega e pagamento. A data é calculada automaticamente com base no passo anterior e no número de dias de adiamento. Deve-se preencher o valor manualmente ao selecionar tipo de adiamento &quot;Data fixa&quot;" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Tipo de adiamento para calcular a data planejada do pagamento ou da entrega. O valor “Data fixa” é usado manualmente para a data planejada e sempre é especificado para o primeiro registro no detalhe. Os tipos de adiantamento “Adiar a partir da data de vencimento” e “Adiar a partir da data atual” são usados para cálculos automáticos da data a partir da data planejada ou atual do pagamento ou da entrega. O campo [Previous entry] é requerido quando estes valores são selecionados. Se o tipo de adiamento “Adiar a partir da data atual” não contiver a data atual especificada no passo anterior, o cálculo será realizado com a data planejada do passo anterior" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="O campo &quot;Percentual, %&quot; não é editável para pagamentos contendo produtos" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="O campo &quot;Percentual, %&quot; não é editável para entrega" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="O percentual de pagamento planejado ou percentual entrega do total do pedido. O campo preenche automaticamente com o percentual que não é distribuído entre a entrega e pagamento para o pedido atual. Produtos adicionados durante o passo de entrega ou de pagamento são incluídos no cálculo" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Pagamento anterior ou data de entrega anterior usados para calcular a data planejada para o pagamento ou a entrega atual. Este campo é requerido caso o valor de &quot;Adiar a partir da data de vencimento&quot; ou &quot;Adiar a partir da data atual&quot; for especificado no campo [Tipo de adiamento]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produtos" />
+		</Items>
+	</Group>
+</Resources>

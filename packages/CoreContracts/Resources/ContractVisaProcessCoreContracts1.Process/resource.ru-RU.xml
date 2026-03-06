@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Виза отклонена" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Сохранить" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Виза получена" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Caption" Value="Получение визы по договору" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.Contract.Caption" Value="Договор" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.IsAllowedToDelegate.Caption" Value="Разрешено делегирование" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.IsPreviousVisaCounts.Caption" Value="Учитывать предыдущую визу" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaObjective.Caption" Value="Цель визы" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaOwner.Caption" Value="Визирующий" />
+			<Item Name="BaseElements.ContractVisaSubProcess.Parameters.VisaResult.Caption" Value="Результат" />
+			<Item Name="BaseElements.EmailBodyVisaApproved.Caption" Value="Сформировать тело письма" />
+			<Item Name="BaseElements.EmailBodyVisaRejected.Caption" Value="Сформировать тело письма" />
+			<Item Name="BaseElements.EmailSubjectVisaApproved.Caption" Value="Сформировать тему письма" />
+			<Item Name="BaseElements.EmailSubjectVisaRejected.Caption" Value="Сформировать тему письма" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Caption" Value="Отправить e-mail ответственному" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Account.Caption" Value="Контрагент" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityCategory.Caption" Value="Категория" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityId.Caption" Value="Id задачи" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ActivityResult.Caption" Value="Результат активности" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Body.Caption" Value="Тело письма" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyConfig.Caption" Value="Конфигурация тела письма для контент билдера" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.BodyTemplateType.Caption" Value="Какое сообщение отправить?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Case.Caption" Value="Обращение" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Change.Caption" Value="Изменение" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contact.Caption" Value="Контакт" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Contract.Caption" Value="Договор" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.CyclicTask.Caption" Value="Цикловое задание" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Document.Caption" Value="Документ" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Duration.Caption" Value="Длительность" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.DurationPeriod.Caption" Value="Длительность (период)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateEntityId.Caption" Value="Запись для формирования макросов" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.EmailTemplateId.Caption" Value="Письмо по шаблону" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ExecutionContext.Caption" Value="Контекст выполнения" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IgnoreErrors.Caption" Value="Игнорировать ошибки отправки" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Importance.Caption" Value="Важность" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Incident.Caption" Value="Инцидент" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.InformationOnStep.Caption" Value="Информация по шагу" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Invoice.Caption" Value="Счет" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.IsActivityCompleted.Caption" Value="Активность завершена" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Lead.Caption" Value="Лид" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Listing.Caption" Value="Листинг" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Opportunity.Caption" Value="Продажа" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Order.Caption" Value="Заказ" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.OwnerId.Caption" Value="Ответственный" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Problem.Caption" Value="Проблема" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Project.Caption" Value="Проект" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Property.Caption" Value="Объект недвижимости" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.QueueItem.Caption" Value="Элемент очереди" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recipient1.Caption" Value="К 1" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Caption" Value="Рекомендация" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.DisplayValue" Value="Отправить e-mail ответственному" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Recommendation.Value" Value="Отправить e-mail ответственному" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Release.Caption" Value="Релиз" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBefore.Caption" Value="За сколько напоминать ответственному" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.RemindBeforePeriod.Caption" Value="За сколько напоминать ответственному (период)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Requests.Caption" Value="Заявка" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.SendEmailType.Caption" Value="Как выполняется отправка?" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Sender.Caption" Value="От кого" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowExecutionPage.Caption" Value="Показывать страницу выполнения автоматически" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.ShowInScheduler.Caption" Value="Отображать в расписании" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartIn.Caption" Value="Через сколько начать выполнение" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.StartInPeriod.Caption" Value="Через сколько начать выполнение (период)" />
+			<Item Name="BaseElements.EmailTemplateUserTask1.Parameters.Subject.Caption" Value="Тема" />
+			<Item Name="BaseElements.ForbitContractChange.Caption" Value="Запретить изменение договора" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.AddRights.Caption" Value="Список прав на добавление" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.DataSourceFilters.Caption" Value="Объект соответствует условиям" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.DeleteRights.Caption" Value="Список прав на удаление" />
+			<Item Name="BaseElements.ForbitContractChange.Parameters.EntitySchemaUId.Caption" Value="Объект" />
+			<Item Name="BaseElements.GiveRightsToOwner.Caption" Value="Дать ответственному право на редактирование" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.AddRights.Caption" Value="Список прав на добавление" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DataSourceFilters.Caption" Value="Объект соответствует условиям" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.DeleteRights.Caption" Value="Список прав на удаление" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.GiveRightsToOwner.Parameters.EntitySchemaUId.Caption" Value="Объект" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Caption" Value="Дать визирующему право на чтение" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.AddRights.Caption" Value="Список прав на добавление" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DataSourceFilters.Caption" Value="Объект соответствует условиям" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.DeleteRights.Caption" Value="Список прав на удаление" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.EntitySchemaUId.Caption" Value="Объект" />
+			<Item Name="BaseElements.GiveRightsToVisaOwner.Parameters.Role1.Caption" Value="Role1" />
+			<Item Name="BaseElements.InputVisaParameters.Caption" Value="Указать параметры визы" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Caption" Value="Кнопки" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;f3e3b4f4-4c3e-4efd-b334-bd6521c4fef7&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;ButtonOk&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Caption" Value="Элементы" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e0dd21fb-3d51-44e8-b854-0e07c860de49&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Approver&quot;,&quot;name&quot;:&quot;VisaOwner&quot;,&quot;isRequired&quot;:true,&quot;dataSource&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;4e06d591-5e64-4ada-8d8c-ecc485ed6411&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Approval objective&quot;,&quot;name&quot;:&quot;Objective&quot;,&quot;isMultiline&quot;:true,&quot;isRequired&quot;:false,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;e4157d41-c7c0-423c-90ea-9b31a9527bea&quot;,&quot;controlEditType&quot;:&quot;12&quot;,&quot;caption&quot;:&quot;Delegation permitted&quot;,&quot;name&quot;:&quot;IsAllowedToDelegate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntityId.Caption" Value="Объект" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntitySchemaUId.Caption" Value="Схема объекта" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.EntryPointId.Caption" Value="Точка входа" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ExtendedClientModule.Caption" Value="Расширяющий клиентский модуль" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.InformationOnStep.Caption" Value="Информация по шагу" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsAllowedToDelegate.Caption" Value="Разрешено делегирование" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.IsRunning.Caption" Value="Выполняется" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Objective.Caption" Value="Цель визы" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.OwnerId.Caption" Value="Ответственный" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.PressedButtonCode.Caption" Value="Код нажатой кнопки" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Recommendation.Caption" Value="Рекомендация" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.ShowExecutionPage.Caption" Value="Показывать страницу выполнения автоматически" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Caption" Value="Заголовок" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.Title.Value" Value="Добавить визу" />
+			<Item Name="BaseElements.InputVisaParameters.Parameters.VisaOwner.Caption" Value="Визирующий" />
+			<Item Name="BaseElements.ReadContract.Caption" Value="Читать договор" />
+			<Item Name="BaseElements.ReadContract.Parameters.AggregationColumnName.Caption" Value="Имя колонки для агрегирующей функции" />
+			<Item Name="BaseElements.ReadContract.Parameters.CanReadUncommitedData.Caption" Value="Выполнять &quot;грязное чтение&quot;" />
+			<Item Name="BaseElements.ReadContract.Parameters.ConsiderTimeInFilter.Caption" Value="Учитывать время в фильтре" />
+			<Item Name="BaseElements.ReadContract.Parameters.DataSourceFilters.Caption" Value="Источник данных фильтров" />
+			<Item Name="BaseElements.ReadContract.Parameters.EntityColumnMetaPathes.Caption" Value="Перечень колонок для чтения" />
+			<Item Name="BaseElements.ReadContract.Parameters.FunctionType.Caption" Value="Тип агрегирующей функции" />
+			<Item Name="BaseElements.ReadContract.Parameters.IgnoreDisplayValues.Caption" Value="Не читать отображаемые значения колонок Справочников" />
+			<Item Name="BaseElements.ReadContract.Parameters.NumberOfRecords.Caption" Value="Количество записей для чтения" />
+			<Item Name="BaseElements.ReadContract.Parameters.OrderInfo.Caption" Value="Порядок сортировки колонок" />
+			<Item Name="BaseElements.ReadContract.Parameters.ReadSomeTopRecords.Caption" Value="Читать первые" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultCompositeObjectList.Caption" Value="Коллекция записей" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultCount.Caption" Value="Количество записей" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultDateTimeFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultEntity.Caption" Value="Первый элемент результирующей коллекции" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultEntityCollection.Caption" Value="Результирующая коллекция" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultFloatFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultIntegerFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultRowsCount.Caption" Value="Количество прочитанных записей" />
+			<Item Name="BaseElements.ReadContract.Parameters.ResultType.Caption" Value="Тип результата" />
+			<Item Name="BaseElements.ReadOwner.Caption" Value="Читать ответственного" />
+			<Item Name="BaseElements.ReadOwner.Parameters.AggregationColumnName.Caption" Value="Имя колонки для агрегирующей функции" />
+			<Item Name="BaseElements.ReadOwner.Parameters.CanReadUncommitedData.Caption" Value="Выполнять &quot;грязное чтение&quot;" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ConsiderTimeInFilter.Caption" Value="Учитывать время в фильтре" />
+			<Item Name="BaseElements.ReadOwner.Parameters.DataSourceFilters.Caption" Value="Источник данных фильтров" />
+			<Item Name="BaseElements.ReadOwner.Parameters.EntityColumnMetaPathes.Caption" Value="Перечень колонок для чтения" />
+			<Item Name="BaseElements.ReadOwner.Parameters.FunctionType.Caption" Value="Тип агрегирующей функции" />
+			<Item Name="BaseElements.ReadOwner.Parameters.IgnoreDisplayValues.Caption" Value="Не читать отображаемые значения колонок Справочников" />
+			<Item Name="BaseElements.ReadOwner.Parameters.NumberOfRecords.Caption" Value="Количество записей для чтения" />
+			<Item Name="BaseElements.ReadOwner.Parameters.OrderInfo.Caption" Value="Порядок сортировки колонок" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ReadSomeTopRecords.Caption" Value="Читать первые" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCompositeObjectList.Caption" Value="Коллекция записей" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultCount.Caption" Value="Количество записей" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultDateTimeFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntity.Caption" Value="Первый элемент результирующей коллекции" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultEntityCollection.Caption" Value="Результирующая коллекция" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultFloatFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultIntegerFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultRowsCount.Caption" Value="Количество прочитанных записей" />
+			<Item Name="BaseElements.ReadOwner.Parameters.ResultType.Caption" Value="Тип результата" />
+			<Item Name="BaseElements.Start.Caption" Value="Запуск процесса" />
+			<Item Name="BaseElements.Terminate1.Caption" Value="Завершение процесса" />
+			<Item Name="Caption" Value="Визирование договора" />
+			<Item Name="LaneSets.ContractVisa.Caption" Value="Визирование договора" />
+			<Item Name="LaneSets.ContractVisa.Lanes.ContractAuthor.Caption" Value="Автор договора" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.BodyApproved.Caption" Value="BodyApproved" />
+			<Item Name="Parameters.BodyApproved.DisplayValue" Value="Договор № {0} завизирован." />
+			<Item Name="Parameters.BodyApproved.Value" Value="Договор № {0} завизирован." />
+			<Item Name="Parameters.BodyReject.Caption" Value="BodyReject" />
+			<Item Name="Parameters.BodyReject.DisplayValue" Value="Виза по договору № {0} отклонена." />
+			<Item Name="Parameters.BodyReject.Value" Value="Виза по договору № {0} отклонена." />
+			<Item Name="Parameters.EmailBody.Caption" Value="Тело письма" />
+			<Item Name="Parameters.EmailSubject.Caption" Value="Тема письма" />
+			<Item Name="Parameters.RecordId.Caption" Value="RecordId" />
+			<Item Name="Parameters.SubjectApproved.Caption" Value="SubjectApproved" />
+			<Item Name="Parameters.SubjectApproved.DisplayValue" Value="Договор завизирован" />
+			<Item Name="Parameters.SubjectApproved.Value" Value="Договор завизирован" />
+			<Item Name="Parameters.SubjectReject.Caption" Value="SubjectReject" />
+			<Item Name="Parameters.SubjectReject.DisplayValue" Value="Виза отклонена" />
+			<Item Name="Parameters.SubjectReject.Value" Value="Виза отклонена" />
+		</Items>
+	</Group>
+</Resources>

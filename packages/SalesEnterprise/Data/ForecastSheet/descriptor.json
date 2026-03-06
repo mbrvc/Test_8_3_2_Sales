@@ -1,0 +1,56 @@
+﻿{
+  "Descriptor": {
+    "UId": "bfd7d85c-6be1-4594-9483-dd5383a99e50",
+    "Name": "ForecastSheet",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "f97c7d7a-e614-4850-8ec4-98d8af22b3d0",
+      "Name": "ForecastSheet"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "0393df71-4fb9-4678-9514-fffafa34225c",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ForecastEntityInCellUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "0e84188f-0eb2-49e1-879c-582f2db767f3",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Setting",
+        "DataTypeValueUId": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+      },
+      {
+        "ColumnUId": "495329fc-5ca5-46b5-9dc1-68587bf681c1",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ForecastEntity",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "b1851766-fc4e-478a-a7fc-b25a5c9c25b7",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "PeriodType",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "f502f4f8-f2e1-49ee-8768-8b93f970867c",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      }
+    ]
+  }
+}

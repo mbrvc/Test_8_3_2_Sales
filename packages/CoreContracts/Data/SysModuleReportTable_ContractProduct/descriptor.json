@@ -1,0 +1,105 @@
+﻿{
+  "Descriptor": {
+    "UId": "eff26131-c459-d9c9-cbef-a5d6ae5a559b",
+    "Name": "SysModuleReportTable_ContractProduct",
+    "ModifiedOnUtc": "\/Date(1687981007000)\/",
+    "InstallType": 1,
+    "Schema": {
+      "UId": "fa05df4e-0361-4496-8198-5aa5b2dbe677",
+      "Name": "SysModuleReportTable"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "154371d2-7624-4a1b-8019-e5c202c2260d",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "MacrosList",
+        "DataTypeValueUId": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+      },
+      {
+        "ColumnUId": "1a6de7b4-2b63-4983-989c-e5f5ad91c559",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ReferenceColumnCaption",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      },
+      {
+        "ColumnUId": "1ec0aaa5-139f-e8c5-7269-e96044b51ae1",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "FilterSettings",
+        "DataTypeValueUId": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+      },
+      {
+        "ColumnUId": "2f560358-9c67-4ddb-8ae8-e9507c0faab9",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Caption",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "2f929142-c949-4965-822b-718d744291fa",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ObjectId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "6e37e4a0-1c37-4475-83aa-dd218ff47173",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ObjectColumnPath",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      },
+      {
+        "ColumnUId": "79a3fa68-aef2-4ed5-86d2-5fb4dc4a7ae3",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ReferenceColumn",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      },
+      {
+        "ColumnUId": "7ac8fc3b-9f5f-40d3-8918-3c18bc54cc23",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ObjectColumnCaption",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      },
+      {
+        "ColumnUId": "8501dbf4-1603-4e8b-b875-e1d9c8de5e8c",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "SysModuleReport",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "b368f76c-1279-4700-8914-e821390edfdd",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "IsEmptyTableHide",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "b54b15ab-474f-117c-f6ae-616896984747",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "MacrosSettings",
+        "DataTypeValueUId": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+      },
+      {
+        "ColumnUId": "dcbcf570-397b-4c65-bc5c-ffc91e6cc60a",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      }
+    ]
+  }
+}

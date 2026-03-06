@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="he-IL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAccountScriptTask.Caption" Value="צור או עדכן חברה בהתאם לתוצאת ההכשרה" />
+			<Item Name="BaseElements.ChangeContactAccount.Caption" Value="קשר איש קשר לחברה" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;16be3651-8fe2-4159-8dd0-a803d4683dd3&quot;,&quot;ColumnMetaPath&quot;:&quot;5c6ca10e-1180-4c1e-8a50-55a72ff9bdd4&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{adff468f-5785-4238-a962-2d46a6df9207}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as account#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;25d7c1ab-1de0-4501-b402-02e0e5a72d6e&quot;,&quot;ResourceItemName&quot;:null,&quot;MetaDataCollectionValue&quot;:null}}]}" />
+			<Item Name="BaseElements.ChangeContactScriptTask.Caption" Value="צור או עדכן איש קשר בהתאם לתוצאת ההכשרה" />
+			<Item Name="BaseElements.ChangeLeadStageDistribution.Caption" Value="שלב הפניה - הפצה" />
+			<Item Name="BaseElements.ChangeLeadStageDistribution.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;bc0c2d60-5a3d-4840-aa4e-c60ea776e206&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;DisplayValue&quot;:&quot;[#Lookup.Stage.Distribution#]&quot;,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#Lookup.22341cd1-5b33-4c40-9011-6f7693ef6e44.14cfc644-e3ed-497e-8279-ed4319bb8093#]&quot;,&quot;MetaPath&quot;:null,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;22341cd1-5b33-4c40-9011-6f7693ef6e44&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="כן" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="לא" />
+			<Item Name="BaseElements.ExclusiveGatewayAccountConnection.Caption" Value="קשר איש קשר לחברה?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="האם צויינה הפניה?" />
+			<Item Name="BaseElements.ExclusiveGatewayQualifiedAccount.Caption" Value="חברה קיימת?" />
+			<Item Name="BaseElements.LinkAccountToLead.Caption" Value="קשר חברה להפניה" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;32949ae4-ff13-48f5-9f5d-45a74558ea55&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{adff468f-5785-4238-a962-2d46a6df9207}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as account#]&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;25d7c1ab-1de0-4501-b402-02e0e5a72d6e&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.LinkContactToLead.Caption" Value="קשר איש קשר להפניה" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;ad490d58-054a-4d85-9246-dd8466eb3983&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{21f03e5d-1b78-48dc-9e30-1c86f9161488}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as contact#]&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;16be3651-8fe2-4159-8dd0-a803d4683dd3&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.QualifiedAccountExistsSequenceFlow.Caption" Value="כן" />
+			<Item Name="BaseElements.QualifiedContactExistsSequenceFlow.Caption" Value="איש קשר קיים" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="קרא נתוני הפניה" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Value" Value="Id:0:0,LeadName:1:1" />
+			<Item Name="BaseElements.ReadSystemSettings.Caption" Value="קרא הגדרות מערכת" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.OrderInfo.Value" Value="SysSettings:1:1,Id:0:0" />
+			<Item Name="BaseElements.TerminateQualified.Caption" Value="הפניה הוכשרה" />
+			<Item Name="Caption" Value="הכשרת הפניה" />
+			<Item Name="LaneSets.LeadQualificationProcess.Caption" Value="תהליך הכשרת הפניה" />
+			<Item Name="LaneSets.LeadQualificationProcess.Lanes.LeadQualification.Caption" Value="הכשרת הפניה" />
+			<Item Name="Parameters.AccountId.Caption" Value="הוכשרה כחברה" />
+			<Item Name="Parameters.ContactId.Caption" Value="הוכשר כאיש קשר" />
+			<Item Name="Parameters.CreateAccountOnQualification.Caption" Value="צור חברה חדשה בעת הכשרת הפניה" />
+			<Item Name="Parameters.CreateAccountOnQualification.DisplayValue" Value="[#Read system settings.First item of resulting collection.Logic value#]" />
+			<Item Name="Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="Parameters.LeadAccountCategory.DisplayValue" Value="[#Read lead data.First item of resulting collection.Category#]" />
+			<Item Name="Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="Parameters.LeadAccountId.DisplayValue" Value="[#Read lead data.First item of resulting collection.Account#]" />
+			<Item Name="Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="Parameters.LeadAccountName.DisplayValue" Value="[#Read lead data.First item of resulting collection.Account name#]" />
+			<Item Name="Parameters.LeadAccountName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{85e56029-bf1f-46b8-9293-a6395e7f00f9}]#]" />
+			<Item Name="Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="Parameters.LeadAddress.DisplayValue" Value="[#Read lead data.First item of resulting collection.Street#]" />
+			<Item Name="Parameters.LeadAddress.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{76b846c6-6af5-40c2-9576-5c5dbc0d6200}]#]" />
+			<Item Name="Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="Parameters.LeadAddressType.DisplayValue" Value="[#Read lead data.First item of resulting collection.Address type#]" />
+			<Item Name="Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="Parameters.LeadAnnualRevenue.DisplayValue" Value="[#Read lead data.First item of resulting collection.Annual revenue#]" />
+			<Item Name="Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="Parameters.LeadBusinessPhone.DisplayValue" Value="[#Read lead data.First item of resulting collection.Business phone#]" />
+			<Item Name="Parameters.LeadBusinessPhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{94a3a853-08cb-485f-89f4-182878a5aaeb}]#]" />
+			<Item Name="Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="Parameters.LeadCity.DisplayValue" Value="[#Read lead data.First item of resulting collection.City#]" />
+			<Item Name="Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="Parameters.LeadContactId.DisplayValue" Value="[#Read lead data.First item of resulting collection.Contact#]" />
+			<Item Name="Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="Parameters.LeadContactName.DisplayValue" Value="[#Read lead data.First item of resulting collection.Contact name#]" />
+			<Item Name="Parameters.LeadContactName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{865eb25f-3941-423f-a4c0-c7834368a7af}]#]" />
+			<Item Name="Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="Parameters.LeadCountry.DisplayValue" Value="[#Read lead data.First item of resulting collection.Country#]" />
+			<Item Name="Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="Parameters.LeadDear.DisplayValue" Value="[#Read lead data.First item of resulting collection.Salutation#]" />
+			<Item Name="Parameters.LeadDear.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{ee7282d6-232b-449f-bf7b-1bd2e1f36a58}]#]" />
+			<Item Name="Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="Parameters.LeadDecisionRole.DisplayValue" Value="[#Read lead data.First item of resulting collection.Role#]" />
+			<Item Name="Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="Parameters.LeadDepartment.DisplayValue" Value="[#Read lead data.First item of resulting collection.Department#]" />
+			<Item Name="Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="Parameters.LeadEmail.DisplayValue" Value="[#Read lead data.First item of resulting collection.email#]" />
+			<Item Name="Parameters.LeadEmail.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{fee32d81-7e24-4a34-91c7-3083e4d4938f}]#]" />
+			<Item Name="Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="Parameters.LeadEmployeesNumber.DisplayValue" Value="[#Read lead data.First item of resulting collection.No. of employees#]" />
+			<Item Name="Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="Parameters.LeadFax.DisplayValue" Value="[#Read lead data.First item of resulting collection.Fax#]" />
+			<Item Name="Parameters.LeadFax.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{75485248-dedd-4fa5-ace4-787e2d097627}]#]" />
+			<Item Name="Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="Parameters.LeadFullJobTitle.DisplayValue" Value="[#Read lead data.First item of resulting collection.Full job title#]" />
+			<Item Name="Parameters.LeadFullJobTitle.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{4d0cc359-3e5f-481c-b8aa-117ca6b24c06}]#]" />
+			<Item Name="Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="Parameters.LeadGender.DisplayValue" Value="[#Read lead data.First item of resulting collection.Gender#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="הפניה" />
+			<Item Name="Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="Parameters.LeadIndustry.DisplayValue" Value="[#Read lead data.First item of resulting collection.Industry#]" />
+			<Item Name="Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="Parameters.LeadJob.DisplayValue" Value="[#Read lead data.First item of resulting collection.Job title#]" />
+			<Item Name="Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="Parameters.LeadMobilePhone.DisplayValue" Value="[#Read lead data.First item of resulting collection.Mobile phone#]" />
+			<Item Name="Parameters.LeadMobilePhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{40fef1d9-f9d9-4246-a90f-389e256aacd4}]#]" />
+			<Item Name="Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="Parameters.LeadOwnership.DisplayValue" Value="[#Read lead data.First item of resulting collection.Business entity#]" />
+			<Item Name="Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="Parameters.LeadRegion.DisplayValue" Value="[#Read lead data.First item of resulting collection.State/province#]" />
+			<Item Name="Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="Parameters.LeadSalutation.DisplayValue" Value="[#Read lead data.First item of resulting collection.Salutation#]" />
+			<Item Name="Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="Parameters.LeadWebsite.DisplayValue" Value="[#Read lead data.First item of resulting collection.Web#]" />
+			<Item Name="Parameters.LeadWebsite.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e753916c-14d1-4213-bb77-9334d5e6bf7f}]#]" />
+			<Item Name="Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="Parameters.LeadZip.DisplayValue" Value="[#Read lead data.First item of resulting collection.ZIP/postal code#]" />
+			<Item Name="Parameters.LeadZip.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e1f35c38-67f2-4da3-a3f6-d4294aada246}]#]" />
+		</Items>
+	</Group>
+</Resources>

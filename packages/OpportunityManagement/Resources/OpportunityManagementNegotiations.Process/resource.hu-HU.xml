@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hu-HU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Tárgyaljon egy alkut" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Tárgyaljon egy alkut" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Tárgyaljon egy alkut" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Igen" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Törölve, befejezve" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="A színpad módosult" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Lehetőség szakasz módosítva" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Adja meg az értékesítési taktikát és a további műveleteket" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Adja meg az értékesítési taktikát és a további műveleteket" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Adja meg az értékesítési taktikát és a további műveleteket" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Beszélje meg az értékesítési taktikát a menedzserrel" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Beszélje meg az értékesítési taktikát a menedzserrel" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Beszélje meg az értékesítési taktikát a menedzserrel" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Olvassa el a lehetőségek adatait" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow6.Caption" Value="Nem" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Szükséges-e megbeszélés a menedzserrel a tárgyalási taktikáról?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;795844af-ba17-41de-b58b-4d80c120bc07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;48033e06-83a0-4656-b6ca-d75243a6907c&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Szükséges-e megbeszélés a menedzserrel a tárgyalási taktikáról?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Szükséges-e megbeszélés a menedzserrel a tárgyalási taktikáról?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Szükséges-e megbeszélés a menedzserrel a tárgyalási taktikáról?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Válaszválasztó oldal a &quot;Megbeszéljük a tárgyalási taktikát a menedzserrel?&quot; tétel" />
+			<Item Name="Caption" Value="Tárgyalások" />
+			<Item Name="LaneSets.Negotiations.Caption" Value="Tárgyalások" />
+			<Item Name="LaneSets.Negotiations.Lanes.SalesManager.Caption" Value="Üzletkötő" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Aktuális lehetőség" />
+			<Item Name="Parameters.MainContact.Caption" Value="Elsődleges kapcsolat" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Az állapot megváltozott" />
+		</Items>
+	</Group>
+</Resources>

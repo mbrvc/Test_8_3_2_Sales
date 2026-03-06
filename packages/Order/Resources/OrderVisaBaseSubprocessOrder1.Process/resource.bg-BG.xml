@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Ново одобрение" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Обект" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Режим на добавяне на запис" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Идентификатор на създаден запис" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Дадено одобрение" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Анулирай всички предишни одобрения" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Обект" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Ако обектът отговаря на следните условия" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Задай стойности на колоните" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Параметрите не са преминали" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Помисли за предишното одобрение" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Намерено одобрение" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Грешка" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Посочи резултата" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Дадено одобрение" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="Одобрението е отхвърлено" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="Одобрението е анулирано" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Намери положително одобрение" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Име на колоната с агрегатна функция" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Прочети некачените данни" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Помисли за времето във филтъра" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Филтри за източници на данни" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Колони за четене" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Тип агрегатна функция" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Не чети показаните стойности на търсещите колони" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Брой записи за четене" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Ред на колоните" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Прочети първо" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Колекция от записи" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Брой записи" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Първи елемент от получената колекция" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Получена колекция" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Резултат от функцията" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Брой прочетени записи" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Тип резултат" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Начало на процеса" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Дадено одобрение" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Одобрението е анулирано" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Одобрението е отхвърлено" />
+			<Item Name="Caption" Value="Получаване на одобрение на поръчката" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="Получаване на одобрение на фактура" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="Пътека 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Делегирането е разрешено" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Помисли за предишното одобрение" />
+			<Item Name="Parameters.Order.Caption" Value="Поръчка" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Цел на одобрението" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Одобрител" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Резултат" />
+		</Items>
+	</Group>
+</Resources>

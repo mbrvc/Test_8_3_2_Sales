@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Chèn cơ hội đối tác" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Chế độ thêm bản ghi" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Id bản ghi đã được tạo" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Đầu ra đã tạo Id cơ hội" />
+			<Item Name="BaseElements.InsertOpportunity.Caption" Value="Chèn cơ hội" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.EntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.FilterEntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordAddMode.Caption" Value="Chế độ thêm bản ghi" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordDefValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordId.Caption" Value="Id bản ghi đã được tạo" />
+			<Item Name="BaseElements.IsPartnerSaleSequenceFlow.Caption" Value="Đối tác bán hàng" />
+			<Item Name="BaseElements.OutputCreatedOpportunityId.Caption" Value="Đầu ra đã tạo Id cơ hội" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Đọc dữ liệu lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="Caption" Value="Chèn cơ hội từ quy trình con lead (PRM)" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Xử lí chú thích trường hợp" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Tên quy trình#]" />
+			<Item Name="Parameters.Account.Caption" Value="Tổ chức" />
+			<Item Name="Parameters.Budget.Caption" Value="Ngân sách" />
+			<Item Name="Parameters.Contact.Caption" Value="Liên hệ" />
+			<Item Name="Parameters.CreatedOpportunityId.Caption" Value="Tạo Id cơ hội" />
+			<Item Name="Parameters.Description.Caption" Value="Mô tả" />
+			<Item Name="Parameters.DueDate.Caption" Value="Đã đóng khi" />
+			<Item Name="Parameters.IsPrimary.Caption" Value="Khách hàng mới" />
+			<Item Name="Parameters.LeadType.Caption" Value="Nhu cầu khách hàng" />
+			<Item Name="Parameters.Name.Caption" Value="Tên" />
+			<Item Name="Parameters.Owner.Caption" Value="Người phụ trách" />
+			<Item Name="Parameters.ResponsibleDepartment.Caption" Value="Phân chia" />
+			<Item Name="Parameters.SourceLeadId.Caption" Value="Id nguồn lead" />
+		</Items>
+	</Group>
+</Resources>

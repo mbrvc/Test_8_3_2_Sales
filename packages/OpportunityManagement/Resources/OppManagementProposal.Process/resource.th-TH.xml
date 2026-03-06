@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="th-TH">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="จัดเตรียมวัสดุอุปกรณ์สำหรับส่งข้อเสนอ" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Value" Value="ตรวจดูว่ามีวัสดุอุปกรณ์ต่อไปนี้พร้อมใช้: 1. เอกสารนำเสนอ 2. เอกสารแจก 3. นามบัตรธุรกิจ 4. สิ่งที่ต้องพิมพื." />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="จัดเตรียมวัสดุอุปกรณ์สำหรับส่งข้อเสนอ" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="จัดเตรียมวัสดุอุปกรณ์สำหรับส่งข้อเสนอ" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="ส่งมอบข้อเสนอ" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="ส่งมอบข้อเสนอ" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="ส่งมอบข้อเสนอ" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="ยกเลิกแล้ว, แล้วเสร็จ" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Completed, Canceled" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="กำหนดอีกครั้ง" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="ช่วงขั้นตอนที่ปรับเปลี่ยน" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="ช่วงขั้นตอนของ opportunity ถูกแก้ไขแล้ว" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="ปรึกษาหารือเทคนิคการขายกับผู้จัดการ" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="ปรึกษาหารือเทคนิคการขายกับผู้จัดการ" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="ปรึกษาหารือเทคนิคการขายกับผู้จัดการ" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="อ่านข้อมูล opportunity" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="การส่งมอบข้อเสนอ" />
+			<Item Name="LaneSets.Proposal.Caption" Value="การส่งมอบข้อเสนอ" />
+			<Item Name="LaneSets.Proposal.Lanes.SalesManager.Caption" Value="ตัวแทนขาย" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="opportunity รายปัจจุบัน" />
+			<Item Name="Parameters.MainContact.Caption" Value="ผู้ติดต่อหลัก" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="ช่วงขั้นตอนที่ปรับเปลี่ยน" />
+		</Items>
+	</Group>
+</Resources>

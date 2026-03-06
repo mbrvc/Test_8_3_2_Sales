@@ -1,0 +1,20 @@
+﻿{
+  "SqlScript": {
+    "UId": "0cfc199b-b831-408a-a4ab-f189274beaca",
+    "Name": "VwAccountCommunicationCleanDataValuesMSSQL",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1525688386000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "1a0329d1-74c1-40a7-bddf-6a4292cd10fc",
+        "Name": "fn_NormalizeString"
+      },
+      {
+        "UId": "5ddbaf24-aa4f-4007-bdc9-378840b44013",
+        "Name": "fn_ExtractDomainFromUrl"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+﻿{
+  "Descriptor": {
+    "UId": "ea86d7c2-a1c2-475a-af53-28f8d7e1e7a8",
+    "PackageVersion": "7.8.0",
+    "Name": "ContractInOrder",
+    "ModifiedOnUtc": "\/Date(1732030531000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "7caa41bd-a942-40b1-99dc-7a30f60895e4",
+        "PackageVersion": "7.8.0",
+        "Name": "SalesContracts"
+      },
+      {
+        "UId": "ef11e995-ba92-40e9-9077-1a6fee8d4c35",
+        "PackageVersion": "7.8.0",
+        "Name": "Order"
+      },
+      {
+        "UId": "f3194857-ef20-ae9f-538f-56c6ecfd2a46",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOrderContract",
+        "Type": 1
+      }
+    ]
+  }
+}

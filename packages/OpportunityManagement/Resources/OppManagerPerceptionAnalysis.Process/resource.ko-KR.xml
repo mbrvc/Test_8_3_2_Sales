@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="제안서 계산서 작성 및 업로드" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="제안서 계산서 작성 및 업로드" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="제안서 계산서 작성 및 업로드" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="제안서 작성" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="제안서 작성" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="제안서 작성" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="아니요" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="취소, 완료" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="취소, 완료" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="단계 수정" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="영업 기회 단계 수정" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="&quot;영업 부서&quot; 조회로부터 데이터 읽기" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="ID:0:0, 이름:1:1" />
+			<Item Name="BaseElements.ReadOpportunityData.Caption" Value="기회 데이터 읽기" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.OrderInfo.Value" Value="ID:0:0, 제목:1:1" />
+			<Item Name="BaseElements.SequenceFlow5.Caption" Value="예" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="제안서 계산이 필요합니까?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;2f2b2cb9-f22b-4966-8f9b-47b437803b07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;ba47c6c2-59c7-48a7-9cb3-82748390f533&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="제안서 계산이 필요합니까?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="제안서 계산이 필요합니까?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="제안서 계산이 필요합니까?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="제안 계산이 필요합니까? 항목에 대한 답변 선택 페이지" />
+			<Item Name="Caption" Value="제안서 개발" />
+			<Item Name="LaneSets.PerceptionAnalysis.Caption" Value="제안서 개발" />
+			<Item Name="LaneSets.PerceptionAnalysis.Lanes.SalesManager.Caption" Value="판매 대리인" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="현재 기회" />
+			<Item Name="Parameters.MainContact.Caption" Value="기본 연락처" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="단계 수정" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,42 @@
+﻿{
+  "Descriptor": {
+    "UId": "cb82eb7f-8c70-41d9-b33d-0a4167555273",
+    "Name": "NotificationsSettings_InvoiceVisa",
+    "ModifiedOnUtc": "\/Date(1518762897000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "0c7a653b-33bc-471e-abca-aa4e330cc323",
+      "Name": "NotificationsSettings"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "3baa7dcf-3db9-4542-acfe-9a50a538032a",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "SysImage",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "5ea1329f-117e-4f0c-87c0-5125f293f117",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "NotificationType",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "d44b61a5-0338-45f8-a890-0f1ea2190d90",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "SysEntitySchemaUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

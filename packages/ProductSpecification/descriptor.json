@@ -1,0 +1,27 @@
+﻿{
+  "Descriptor": {
+    "UId": "4204dd64-db74-42cc-896b-6f690204c4e6",
+    "PackageVersion": "7.8.0",
+    "Name": "ProductSpecification",
+    "ModifiedOnUtc": "\/Date(1732030537000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "1f6d3128-d0ab-d281-9eca-55466ac60db5",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtProductSpecification",
+        "Type": 1
+      },
+      {
+        "UId": "4a37386b-d976-41f8-a469-63bd93d24027",
+        "PackageVersion": "7.8.0",
+        "Name": "ProductBase"
+      },
+      {
+        "UId": "9d3e9a5a-4f41-4914-9d13-234a68da2aae",
+        "PackageVersion": "7.8.0",
+        "Name": "Specification"
+      }
+    ]
+  }
+}

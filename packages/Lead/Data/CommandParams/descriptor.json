@@ -1,0 +1,42 @@
+﻿{
+  "Descriptor": {
+    "UId": "e0053bd2-8a6b-4e64-82fb-48fe3c6d8959",
+    "Name": "CommandParams",
+    "ModifiedOnUtc": "\/Date(1448373847000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "e2f77269-f819-46fd-8799-9d5ecef00f8e",
+      "Name": "CommandParams"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "1da56012-f89d-437f-ab67-8e7e41aa114f",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "AdditionalParam",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "b796b8eb-9c18-41d7-a7d3-67248cc78185",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "MainParam",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "d75d1e5f-0414-4dff-a8d7-e415c6f43067",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Command",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

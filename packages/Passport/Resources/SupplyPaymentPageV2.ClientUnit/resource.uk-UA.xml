@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Сторінка графіка поставок та оплат" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Значення поля&quot;Сума, факт&quot; не може бути негативним" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Значення суми не може бути негативним" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Значення поля &quot;Сума, план&quot; не може бути негативним" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Планована сума оплати або поставки. Розраховується від частки замовлення або на підставі продуктів, доданих в крок графіка поставок і оплат" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="З оплати виставлено рахунок. Ви хочете змінити дані рахунку?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Ви дійсно хочете скасувати рахунок і відв'язати його від графіку поставок і оплат?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Валюта" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Курс" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Планована дата виконання поставки або оплати. Розраховується автоматично в залежності від дати попереднього кроку і кількості днів відстрочки. При виборі типу відстрочки &quot;Фіксована дата&quot; заповніть значення вручну" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Тип відстрочки для розрахунку планованої дати зобов'язання. Значення &quot;Фіксована дата&quot; використовується для вказівки планової дати вручну, завжди вказується для першого запису на деталі. Значення &quot;Відстрочка від плану&quot; і &quot;Відстрочка від факту&quot; використовуються для автоматичного розрахунку дати від планованої або фактичної дати виконання попереднього зобов'язання. При виборі цих значень стає обов'язковим для заповнення поле [Попередній крок]. Якщо тип відстрочки - &quot;Відстрочка від факту&quot;, але на попередньому кроці фактична дата не заповнена, то розрахунок буде проводитися від планової дати попереднього кроку" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Поле &quot;-Частка,%&quot; недоступне для редагування в оплатах, що містять продукти" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Поле&quot;Частка,%&quot; недоступно для редагування в поставці" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Планований відсоток оплати або поставки від загальної вартості замовлення. При виборі типу кроку в полі буде автоматично вказаний відсоток, не розподілений по поставках та оплатах даного замовлення. Продукти, які додаються в крок поставки або оплати, враховуються при розрахунку значення" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Попередня оплата або поставка, від дати якої буде розраховуватися планована дата поточної оплати або поставки. Поле стає обов'язковим для заповнення, якщо в полі [Тип відстрочки] вказано значення &quot;Відстрочка від плану&quot; або &quot;Відстрочка від факту&quot;" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Продукти" />
+		</Items>
+	</Group>
+</Resources>

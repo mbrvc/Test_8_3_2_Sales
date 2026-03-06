@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Trang kế hoạch trả góp" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Giá trị trong &quot;Lượng thực tế&quot; không được âm" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Lượng không được âm" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Giá trị trong &quot;Lượng được kỳ vọng&quot; không được âm" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Giao nhận được kỳ vọng hoặc lượng thanh toán. Lượng được tính toán dựa trên tỷ lệ đơn hàng hoặc sản phẩm được thêm vào bước kế hoạch trả góp" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Một hóa đơn đã được tạo để thanh toán. Bạn có muốn sửa đổi dữ liệu hóa đơn?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Bạn có chắc muốn hủy hóa đơn và ngắt kết nối khỏi kế hoạch trả góp?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Tiền tệ" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Tỷ giá" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Ngày đáo hạn giao nhận và thanh toán. Ngày này được tính tự động dựa trên bước trước đó và số ngày trì hoãn. Bạn phải điền tay vào giá trị khi chọn loại trì hoãn “Ngày cố định”" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Loại trì hoãn để tính toán ngày dự kiến của thanh toán hoặc giao nhận. Giá trị &quot;Ngày cố định” được dùng thủ công cho ngày dự kiến và luôn được xác định cho bản ghi đầu tiên trong thông tin chi tiết. Loại trì hoãn &quot;Trì hoãn từ ngày đáo hạn” và “Trì hoãn từ ngày thực tế&quot; được dùng cho tính toán ngày tự động từ ngày dự kiến hoặc ngày thực tế của việc thanh toán hoặc giao nhận. Khoản [Previous entry] được yêu cầu khi các giá trị đó được chọn. Nếu loại trì hoãn “Trì hoãn từ ngày thực tế” không chứa ngày thực tế nào được xác định trong bước trước đó, tính toán sẽ được thực hiện với ngày dự kiến của bước trước đó" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Trường &quot;Phần trăm, %&quot; không thể được chỉnh sửa đối với các thanh toán có chứa sản phẩm" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Trường &quot;Phần trăm, %&quot; không thể được chỉnh sửa đối với giao nhận" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Phần trăm thanh toán dự kiến hoặc phần trăm giao nhận của tổng đơn hàng. Khoản này được tự động điền với phần trăm mà không được phân bổ giữa giao nhận và thanh toán cho đơn hàng hiện tại. Các sản phẩm được thêm trong suốt bước giao nhận hoặc thanh toán được bao gồm trong tính toán" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Thanh toán trước đó hoặc ngày giao nhận được dùng để tính toán ngày dự kiến của thanh toán hiện tại hoặc giao nhận. Khoản này được yêu cầu nếu giá trị “Trì hoãn từ ngày đáo hạn” hoặc “Trì hoãn từ ngày thực tế” được xác định trong khoản [Deferment type]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Sản phẩm trong sự kiện" />
+		</Items>
+	</Group>
+</Resources>

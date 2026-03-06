@@ -1,0 +1,275 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTaskBANT.Caption" Value="Task: Define BANT" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Account.DisplayValue" Value="[#Read lead.First item of resulting collection.Account#]" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Application.Caption" Value="Application" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Contact.DisplayValue" Value="[#Read lead.First item of resulting collection.Contact#]" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Duration.DisplayValue" Value="60" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.FinApplication.Caption" Value="Application" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.InformationOnStep.DisplayValue" Value="Contact customer, get in touch with contact persons, define interest and BANT. As a result, either proceed to handoff, order or continue lead nurturing." />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.InformationOnStep.Value" Value="Contact customer, get in touch with contact persons, define interest and BANT. As a result, either proceed to handoff, order or continue lead nurturing." />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Lead.DisplayValue" Value="[#Lead#]" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Listing.Caption" Value="Listings" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.OwnerId.DisplayValue" Value="[#Read lead.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Property.Caption" Value="Properties" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Recommendation.DisplayValue" Value="Contact customer, specify need, budget, decision-making role." />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Recommendation.Value" Value="Contact customer, specify need, budget, decision-making role." />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.ActivityUserTaskBANT.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Add feed post about processing the result of proceeding to handoff" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Record adding mode" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Created record Id" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Caption" Value="Proceed to handoff: Processing result" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Budget.Caption" Value="Budget, base currency" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Budget.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Budget#]" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Buttons.Caption" Value="Buttons" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Buttons.DisplayValue" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;853857d6-cc8a-4f66-a1ca-f7261718597c&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;SaveButton&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Buttons.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;853857d6-cc8a-4f66-a1ca-f7261718597c&quot;,&quot;isEnabled&quot;:true,&quot;performValidation&quot;:true,&quot;caption&quot;:&quot;Save&quot;,&quot;name&quot;:&quot;SaveButton&quot;,&quot;style&quot;:&quot;green&quot;,&quot;generateSignal&quot;:&quot;&quot;}]}" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Comment.Caption" Value="Notes" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Comment.DisplayValue" Value="[#Read detailed activity result.First item of resulting collection.Result details#]" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.DecisionDate.Caption" Value="Decision timeline" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.DecisionDate.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Decision date#]" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Elements.Caption" Value="Items" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Elements.DisplayValue" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;3a8ae276-d1a6-4833-8edd-18a3802457a6&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Need type&quot;,&quot;name&quot;:&quot;LeadType&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;396b79de-3b3c-45d3-aea7-bdab8f0a023e&quot;,&quot;controlEditType&quot;:&quot;4&quot;,&quot;caption&quot;:&quot;Budget, base currency&quot;,&quot;name&quot;:&quot;Budget&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;55254183-6074-4e56-9aab-59ca46e386f2&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Sales owner&quot;,&quot;name&quot;:&quot;OpportunityResponsible&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;476a3574-3ae8-49f9-a144-15e4daebec38&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Sales division&quot;,&quot;name&quot;:&quot;OpportunityDepartment&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;968839fa-bdc5-40db-84fc-b1c7ba66460b&quot;,&quot;controlEditType&quot;:&quot;DateTimeField&quot;,&quot;caption&quot;:&quot;Meeting date and time&quot;,&quot;name&quot;:&quot;MeetingTime&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;1cda6777-d842-406e-9075-3c837bf46d26&quot;,&quot;controlEditType&quot;:&quot;DateTimeField&quot;,&quot;caption&quot;:&quot;Decision timeline&quot;,&quot;name&quot;:&quot;DecisionDate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;8&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;765a88b1-8502-4f19-801f-b1be417dd065&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Notes&quot;,&quot;name&quot;:&quot;Comment&quot;,&quot;isMultiline&quot;:true,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Elements.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;3a8ae276-d1a6-4833-8edd-18a3802457a6&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Need type&quot;,&quot;name&quot;:&quot;LeadType&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;396b79de-3b3c-45d3-aea7-bdab8f0a023e&quot;,&quot;controlEditType&quot;:&quot;4&quot;,&quot;caption&quot;:&quot;Budget, base currency&quot;,&quot;name&quot;:&quot;Budget&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;55254183-6074-4e56-9aab-59ca46e386f2&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Sales owner&quot;,&quot;name&quot;:&quot;OpportunityResponsible&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;476a3574-3ae8-49f9-a144-15e4daebec38&quot;,&quot;controlEditType&quot;:&quot;SelectionField&quot;,&quot;caption&quot;:&quot;Sales division&quot;,&quot;name&quot;:&quot;OpportunityDepartment&quot;,&quot;dataSource&quot;:null,&quot;dataFilter&quot;:&quot;&quot;,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;968839fa-bdc5-40db-84fc-b1c7ba66460b&quot;,&quot;controlEditType&quot;:&quot;DateTimeField&quot;,&quot;caption&quot;:&quot;Meeting date and time&quot;,&quot;name&quot;:&quot;MeetingTime&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;1cda6777-d842-406e-9075-3c837bf46d26&quot;,&quot;controlEditType&quot;:&quot;DateTimeField&quot;,&quot;caption&quot;:&quot;Decision timeline&quot;,&quot;name&quot;:&quot;DecisionDate&quot;,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;8&quot;},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;765a88b1-8502-4f19-801f-b1be417dd065&quot;,&quot;controlEditType&quot;:&quot;1&quot;,&quot;caption&quot;:&quot;Notes&quot;,&quot;name&quot;:&quot;Comment&quot;,&quot;isMultiline&quot;:true,&quot;dataSource&quot;:null,&quot;controlDataValueType&quot;:&quot;10&quot;,&quot;dateTimeFormat&quot;:&quot;7&quot;}]}" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.EntityId.Caption" Value="Object" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.EntitySchemaUId.Caption" Value="Object schema" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.EntryPointId.Caption" Value="Entry point" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.ExtendedClientModule.Caption" Value="Extending custom module" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.InformationOnStep.DisplayValue" Value="Use the page to specify information about customer's budget, decision date, need type (the BANT criteria) and the information required to create an opportunity (owner and sales division)." />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.InformationOnStep.Value" Value="Use the page to specify information about customer's budget, decision date, need type (the BANT criteria) and the information required to create an opportunity (owner and sales division)." />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.IsRunning.Caption" Value="Running" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.LeadType.Caption" Value="Need type" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.LeadType.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Customer need#]" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.MeetingTime.Caption" Value="Meeting date and time" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.MeetingTime.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Meeting date and time#]" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OpportunityDepartment.Caption" Value="Sales division" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OpportunityDepartment.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Sales division#]" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OpportunityResponsible.Caption" Value="Sales owner" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OpportunityResponsible.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.PressedButtonCode.Caption" Value="Code of the button that the user clicked" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Recommendation.DisplayValue" Value="Specify information that is required for proceeding to handoff" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Recommendation.Value" Value="Specify information that is required for proceeding to handoff" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.ShowExecutionPage.DisplayValue" Value="false" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Title.Caption" Value="Title" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Title.DisplayValue" Value="Proceed to handoff: Information" />
+			<Item Name="BaseElements.AutoGeneratedPageHandoff.Parameters.Title.Value" Value="Proceed to handoff: Information" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Set maturity and &quot;Awaiting sale&quot; stage, save proceeding data in lead" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="Set maturity and &quot;Awaiting sale&quot; stage, type of sale in &quot;Order&quot;" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Caption" Value="Set maturity and &quot;Distribution&quot; stage " />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeLeadNurturing.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Caption" Value="Change maturity to &quot;Not interested&quot;" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeLeadStateToNoInterest.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Rescheduled" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Proceed to handoff" />
+			<Item Name="BaseElements.ConditionalFlow7.Caption" Value="Back to distribution" />
+			<Item Name="BaseElements.ConditionalFlow9.Caption" Value="Not interested" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="No" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Proceed to order" />
+			<Item Name="BaseElements.ExclusiveGatewayLeadDefined.Caption" Value="Is lead defined?" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Lead stage changed" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;ff91b700-bf5f-4cda-aef7-97d68bbfe418&quot;,name:&quot;FilterEdit&quot;,items:[]}" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.DisplayValue" Value="[#Lead#]" />
+			<Item Name="BaseElements.LinkLeadToProcess.Caption" Value="Link process to lead" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntityId.Caption" Value="Object" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntityId.DisplayValue" Value="[#Lead#]" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntitySchemaId.Caption" Value="Object schema" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Caption" Value="Proceed to handoff (Processing result)" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Budget.Caption" Value="Budget, base currency" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Budget.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Budget#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Buttons.Caption" Value="Buttons" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Buttons.DisplayValue" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.LocalizableParameterValuesList, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;ItemUId&quot;:&quot;f073e66a-36ec-47d7-9c6a-e5952dbf05a3&quot;,&quot;Id&quot;:{&quot;value&quot;:&quot;f073e66a-36ec-47d7-9c6a-e5952dbf05a3&quot;},&quot;Name&quot;:{&quot;value&quot;:&quot;Button-be6148b819154a0791eaee8f1635d859&quot;},&quot;Tag&quot;:{&quot;value&quot;:&quot;SaveData&quot;},&quot;Caption&quot;:{&quot;isLczValue&quot;:true,&quot;value&quot;:&quot;Save&quot;},&quot;PerformClosePage&quot;:{&quot;value&quot;:&quot;True&quot;},&quot;PerformSaveData&quot;:{&quot;value&quot;:&quot;True&quot;},&quot;GenerateSignal&quot;:{&quot;value&quot;:&quot;&quot;}},{&quot;ItemUId&quot;:&quot;c4841740-ff8c-406f-8626-1c78f78608bf&quot;,&quot;Id&quot;:{&quot;value&quot;:&quot;c4841740-ff8c-406f-8626-1c78f78608bf&quot;},&quot;Name&quot;:{&quot;value&quot;:&quot;Button-3a8ac667899d4aa68021a07eb1c7c49c&quot;},&quot;Tag&quot;:{&quot;value&quot;:&quot;ClosePage&quot;},&quot;Caption&quot;:{&quot;isLczValue&quot;:true,&quot;value&quot;:&quot;Close&quot;},&quot;PerformClosePage&quot;:{&quot;value&quot;:&quot;False&quot;},&quot;PerformSaveData&quot;:{&quot;value&quot;:&quot;False&quot;},&quot;GenerateSignal&quot;:{&quot;value&quot;:&quot;&quot;}}]}" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Buttons.Value.c4841740-ff8c-406f-8626-1c78f78608bf.Caption" Value="Close" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Buttons.Value.f073e66a-36ec-47d7-9c6a-e5952dbf05a3.Caption" Value="Save" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.ClientUnitSchemaUId.Caption" Value="Module" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.ClientUnitSchemaUId.DisplayValue" Value="Proceed to handoff: Information | ProceedToHandOffInformationPage" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Comment.Caption" Value="Notes" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Comment.DisplayValue" Value="[#Read detailed activity result.First item of resulting collection.Result details#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.DecisionDate.Caption" Value="Decision timeline" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.DecisionDate.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Decision date#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.EntityId.Caption" Value="Object" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.EntitySchemaUId.Caption" Value="Object schema" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.EntryPointId.Caption" Value="Entry point" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.InformationOnStep.DisplayValue" Value="Use the page to specify information about customer's budget, decision date, need type (the BANT criteria) and the information required to create an opportunity (owner and sales division)." />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.InformationOnStep.Value" Value="Use the page to specify information about customer's budget, decision date, need type (the BANT criteria) and the information required to create an opportunity (owner and sales division)." />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.IsRunning.Caption" Value="Running" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.LeadType.Caption" Value="Need type" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.LeadType.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Customer need#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.MeetingTime.Caption" Value="Meeting date and time" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.MeetingTime.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Meeting date and time#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Module.Caption" Value="Card module" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Module.DisplayValue" Value="[#Lookup.Schema used in workspace (view) .Process page display module#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OpportunityDepartment.Caption" Value="Sales division" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OpportunityDepartment.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Sales division#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OpportunityResponsible.Caption" Value="Sales owner" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OpportunityResponsible.DisplayValue" Value="[#Read lead for processing the result of proceeding to handoff.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.OwnerId.DisplayValue" Value="[#System variable.Current user contact#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.PressedButtonCode.Caption" Value="Code of the button that the user clicked" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Recommendation.DisplayValue" Value="Specify information that is required for proceeding to handoff" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Recommendation.Value" Value="Specify information that is required for proceeding to handoff" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.ShowExecutionPage.DisplayValue" Value="[#Boolean value.True#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Template.Caption" Value="Template" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Template.DisplayValue" Value="[#Lookup.Schema used in workspace (view) .Tabbed page with area on top#]" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Title.Caption" Value="Title" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Title.DisplayValue" Value="Proceed to handoff: Information" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Title.Value" Value="Proceed to handoff: Information" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Url.Caption" Value="Url" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.Url.DisplayValue" Value="&quot;[Module]/[Page]/add&quot;" />
+			<Item Name="BaseElements.PreconfiguredPageHandoff.Parameters.UseCardProcessModule.Caption" Value="Use standard page generator" />
+			<Item Name="BaseElements.ReadActivityData.Caption" Value="Read detailed activity result" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadActivityData.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Read lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Caption" Value="Read lead for processing the result of proceeding to handoff" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadLeadForHandoff.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.TerminateOpportunity.Caption" Value="Awaiting sale" />
+			<Item Name="BaseElements.UsePreconfiguredPageSequenceFlow.Caption" Value="Use preconfigured page" />
+			<Item Name="Caption" Value="Handoff to sales 7.8.0" />
+			<Item Name="LaneSets.LeadHandoffProcess.Caption" Value="Proceeding to handoff process" />
+			<Item Name="LaneSets.LeadHandoffProcess.Lanes.LeadHandoff.Caption" Value="Handoff to sales 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.FeedMessage.Caption" Value="FeedMessage" />
+			<Item Name="Parameters.FeedMessage.DisplayValue" Value="Information about proceeding to handoff:" />
+			<Item Name="Parameters.FeedMessage.Value" Value="Information about proceeding to handoff:" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.OpenTaskPage.Caption" Value="OpenTaskPage" />
+			<Item Name="Parameters.UsePreconfiguredPage.Caption" Value="Use preconfigured page" />
+			<Item Name="Parameters.UsePreconfiguredPage.DisplayValue" Value="[#Boolean value.True#]" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,54 @@
+@keyframes opacityAnimation {
+	0% {
+		opacity: 0;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+#MiniPageContainer {
+	.forecast-column-designer-alignable-container {
+		top: 10% !important;
+		width: 500px;
+		animation: 0.5s ease-out 0s 1 opacityAnimation;
+
+		.base-minipage-edit-button-container.forecast-column-designer-button-container {
+			padding-top: 0px;
+		}
+
+		.forecast-column-designer-container {
+
+			.grid-layout {
+				width: 100%;
+				padding-bottom: 0px;
+			}
+
+			.label-wrap {
+				padding-right: 14px;
+				margin-right: 0px;
+				max-width: 15em;
+			}
+		}
+
+		.fractional-part-checkbox-container,
+		.hide-column-checkbox-container {
+			.label-wrap {
+				display: inline-block;
+			}
+			.control-wrap {
+				float: left;
+				width: auto;
+				display: inline-block;
+				padding-right: 5px;
+			}
+		}
+
+		.t-btn-style-default {
+			&.delete-button:hover {
+				background: #f2f5ff;
+			}
+		}
+	}
+}
+

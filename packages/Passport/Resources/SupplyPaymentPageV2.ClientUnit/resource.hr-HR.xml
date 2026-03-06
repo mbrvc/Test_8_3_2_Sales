@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hr-HR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Stanje plana obročne otplate" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Value in the &quot;Actual amount&quot; cannot be negative" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Vrijednost ne može biti negativna" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Vrijednost u polju &quot;Očekivani iznos&quot; ne može biti negativan" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Očekivana isporuka ili iznos plaćanja. Iznos se izračunava na temelju stope narudžbe ili proizvoda koji su dodani koraku obročnog plana" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Za plaćanje je generirana faktura. Želite li izmijeniti podatke fakture?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Jeste li sigurni da želite poništiti fakturu i isključiti je iz obročnog plana?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Valuta" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Tečaj" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Rok isporuke i plaćanja. Datum se izračunava automatski na temelju prethodnog koraka i broja dana odgode. Kod odabira tipa odgode “Fiksni datum” vrijednost morate unijeti ručno" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Vrsta odgode za izračun planiranog datuma plaćanja ili isporuke. Vrijednost &quot;Fiksni datum&quot; koristi se ručno za planirani datum i uvijek je navedena za prvi zapis u detaljima. Vrste odgode “Odgoda od datuma dospijeća” i “Odgoda od stvarnog datuma” koriste se za automatski izračun datuma od planiranog ili stvarnog datuma plaćanja ili isporuke. Polje [Prethodni unos] potrebno je kada su te vrijednosti odabrane. Ako vrsta odgode &quot;Odgodi od stvarnog datuma&quot; ne sadrži stvarni datum naveden u prethodnom koraku, izračun se izvodi s planiranim datumom prethodnog koraka" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="&quot;Postotak, %&quot; polje nije moguće uređivati ​​za plaćanja koja sadrže proizvode" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="&quot;Postotak, %&quot; polje se ne može uređivati ​​za isporuku" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Planirani postotak plaćanja ili postotak isporuke ukupne narudžbe. Polje se automatski popunjava postotkom koji nije raspoređen između isporuke i plaćanja za trenutnu narudžbu. Proizvodi dodani tijekom koraka isporuke ili plaćanja uključeni su u izračun" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Prethodni datum plaćanja ili isporuke koji se koristi za izračun planiranog datuma tekućeg plaćanja ili isporuke. Ovo polje je obavezno ako je vrijednost &quot;Odgodi od datuma dospijeća&quot; ili &quot;Odgodi od stvarnog datuma&quot; navedena u polju [Vrsta odgode]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Proizvodi" />
+		</Items>
+	</Group>
+</Resources>

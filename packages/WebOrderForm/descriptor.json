@@ -1,0 +1,21 @@
+﻿{
+  "Descriptor": {
+    "UId": "dc67ca89-0f24-44fc-8a0d-53169b1dec01",
+    "PackageVersion": "7.8.0",
+    "Name": "WebOrderForm",
+    "ModifiedOnUtc": "\/Date(1732030537000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "6651f29c-3f6e-4519-a8f4-127deb7515e2",
+        "PackageVersion": "7.8.0",
+        "Name": "WebForm"
+      },
+      {
+        "UId": "ef11e995-ba92-40e9-9077-1a6fee8d4c35",
+        "PackageVersion": "7.8.0",
+        "Name": "Order"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ja-JP">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="プレゼンテーションの準備" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="プレゼンテーションの準備" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="プレゼンテーションの準備" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="顧客に電話してフィードバックを受け取り、プレゼンテーションの同意を得る" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="顧客へ電話：関心を指定し、プレゼンテーションを準備" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="顧客へ電話：関心を指定し、プレゼンテーションを準備" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="ステージをプレゼンテーションに設定" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="完了" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="予定のミーティング" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="後で電話する" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="通話の顧客ページを表示" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="案件ステージは変更されましたが、資格ではありません" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="レコードId" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="案件の詳細を入力" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="空" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="案件の詳細を入力" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="案件の詳細を入力" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="案件データを読み込む" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="資格に変更された案件ステージ" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="レコードId" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="終了" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="プレゼンテーションプロセスを開始" />
+			<Item Name="Caption" Value="資格 v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="レーンセット 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="レーン 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="すぐにコールカスタマーページを開く" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="false" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hu-HU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Új jóváhagyás" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Adatforrás-szűrők" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Felvétel hozzáadása mód" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Állítsa be az oszlopértékeket" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Létrehozva rekord Id" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Jóváhagyás megadva" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Törölje az összes korábbi jóváhagyást" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Adatforrás-szűrők" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Tárgy" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Ha az objektum megfelel a következő feltételeknek" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Állítsa be az oszlopértékeket" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="A paraméterek nem feleltek meg" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Vegye figyelembe a korábbi jóváhagyást" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Megadott jóváhagyás található" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Hiba" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Adja meg az eredményt" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Jóváhagyás megadva" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="Jóváhagyás elutasítva" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="A jóváhagyás visszavonva" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Találj pozitív jóváhagyást" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Az összesített függvény oszlopának neve" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="A nem véglegesített adatok olvasása" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Vegye figyelembe az időt a szűrőben" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="A szűrők adatforrása" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Olvasható oszlopok" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Összesített függvénytípus" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Ne olvassa el a keresőoszlopok megjelenített értékeit" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Az olvasandó rekordok száma" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Oszlopok sorrendje" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Először olvassa el" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Feljegyzések gyűjteménye" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Rekordok száma" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Az így létrejött gyűjtemény első tétele" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Eredményes gyűjtemény" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Funkció eredménye" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Olvasott rekordok száma" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Az eredmény típusa" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Folyamat indítása" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Jóváhagyás megadva" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="A jóváhagyás visszavonva" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Jóváhagyás elutasítva" />
+			<Item Name="Caption" Value="Megrendelés jóváhagyása" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="Számla jóváhagyása" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="1. sáv" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="A delegálás engedélyezett" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Vegye figyelembe a korábbi jóváhagyást" />
+			<Item Name="Parameters.Order.Caption" Value="Rendezés" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Jóváhagyás célja" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Jóváhagyó" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Találat" />
+		</Items>
+	</Group>
+</Resources>

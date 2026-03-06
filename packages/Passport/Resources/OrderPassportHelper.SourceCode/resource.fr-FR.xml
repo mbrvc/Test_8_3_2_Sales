@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="OrderPassportHelper" />
+			<Item Name="LocalizableStrings.CannotSetProductCountMessage.Value" Value="Le nombre de produits est supérieur à celui de la commande" />
+			<Item Name="LocalizableStrings.CascadeCycleMessage.Value" Value="Impossible de connecter à l'étape spécifiée car elle provoquera un graphique en boucle" />
+			<Item Name="LocalizableStrings.ValidateOrderProductQuantityErrorMessage.Value" Value="Nombre incorrect. {0} est déjà utilisé dans les étapes de l'échéancier de type &quot;{1}&quot;" />
+			<Item Name="LocalizableStrings.ValidateTotalAmountPlanErrorMessage.Value" Value="La somme des valeurs du champ &quot;Quantité attendue&quot; ne peut être supérieure au montant de la commande. La valeur max est {0}" />
+			<Item Name="LocalizableStrings.ValidateTotalPercentageErrorMessage.Value" Value="La somme des valeurs du champ &quot;Pourcentage,%&quot; ne peut pas dépasser 100%. La valeur maximale est {0}%" />
+		</Items>
+	</Group>
+</Resources>

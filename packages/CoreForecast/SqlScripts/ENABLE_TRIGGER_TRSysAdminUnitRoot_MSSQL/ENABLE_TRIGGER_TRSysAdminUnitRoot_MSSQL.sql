@@ -1,0 +1,1 @@
+ENABLE TRIGGER [dbo].[TRSysAdminUnitRoot] ON [dbo].[SysAdminUnit];

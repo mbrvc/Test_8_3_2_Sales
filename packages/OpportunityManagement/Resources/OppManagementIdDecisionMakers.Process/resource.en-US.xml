@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stage modified" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Opportunity stage modified" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;560d68a0-c1bd-42c8-8768-b6bf0338d22a&quot;,name:&quot;FilterEdit&quot;,items:[]}" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Parameters.RecordId.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Specify opportunity decision makers, influencers, and contacts" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Duration.DisplayValue" Value="30" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.DisplayValue" Value="1. Create detailed decision-making map.&#xA;2. Specify list of decision makers, add new contacts if any." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Create detailed decision-making map.&#xA;2. Specify list of decision makers, add new contacts if any." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Specify opportunity decision makers" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Specify opportunity decision makers" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordId.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RemindBefore.DisplayValue" Value="5" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read opportunity data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Value" Value="{_isFilter:false,uId:&quot;3e1529a9-69fb-4401-acbd-4f15622ec3a3&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,uId:&quot;4ae4dc2e-9f4a-40bd-b43e-4f0cc02ec47c&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;ae0e45ca-c495-4fe7-a39d-3ab7278e1617&quot;,caption:&quot;Id&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Custom&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false},parameterValues:[{displayValue:&quot;&amp;quot;Current opportunity&amp;quot;&quot;,parameterValue:&quot;\&quot;cbb65c6d-d043-4d11-85a7-26af67cc05bf\&quot;&quot;},{displayValue:&quot;&amp;quot;Current opportunity&amp;quot;&quot;,parameterValue:&quot;\&quot;[IsOwnerSchema:false].[IsSchema:false].[Parameter:{cbb65c6d-d043-4d11-85a7-26af67cc05bf}]\&quot;&quot;}]}}]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="Caption" Value="Identify decision makers" />
+			<Item Name="LaneSets.IdDecisionMakers.Caption" Value="Identify decision makers" />
+			<Item Name="LaneSets.IdDecisionMakers.Lanes.SalesManager.Caption" Value="Sales representative" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Current opportunity" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primary contact" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stage modified" />
+		</Items>
+	</Group>
+</Resources>

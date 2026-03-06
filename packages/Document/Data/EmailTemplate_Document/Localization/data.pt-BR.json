@@ -1,0 +1,34 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "37dccd2e-8d89-4943-b00a-b484faa072a1"
+        },
+        {
+          "SchemaColumnUId": "ca53e2c8-0767-4f2c-8a18-2ee5821f134e",
+          "Value": "Modelo de notificação da aprovação de novo documento"
+        },
+        {
+          "SchemaColumnUId": "2e7c35e3-0774-4a4a-bea5-6ce4c8de1465",
+          "Value": "Pedido de Aprovação"
+        },
+        {
+          "SchemaColumnUId": "feab52f3-9df5-4499-8425-855973838905",
+          "Value": "ab96fa02-7fe6-df11-971b-001d60e938c6",
+          "DisplayValue": "Medium"
+        },
+        {
+          "SchemaColumnUId": "54425b16-8b5b-40a1-baf1-3997560a6b0e",
+          "Value": "<div>\n\t<div>\n\t\t[#Recipient.Salutation#],</div>\n\t<div>\n\t\t&nbsp;</div>\n\t<div>\n\t\t<a href=\"{0}\" style=\"color: rgb(8, 87, 166);\" target=\"_blank\">[#Document.Type.Name#]&nbsp;No.[#Document.Number#]</a>&nbsp;from [#Document.Date#] requires approval by user or role&nbsp;\"[#Approver.Name#]\".</div>\n\t<div>\n\t\t<div>\n\t\t\t<div>\n\t\t\t\t#DeleteIfEmpty#\n\t\t\t\t<p style=\"margin-left: 40px !important;\">\n\t\t\t\t\tOwner: [#Document.Owner.Contact Name#]</p>\n\t\t\t</div>\n\t\t\t<div>\n\t\t\t\t#/DeleteIfEmpty##DeleteIfEmpty#\n\t\t\t\t<p style=\"margin-left: 40px !important;\">\n\t\t\t\t\tAccount: [#Document.Account.Account Name#]</p>\n\t\t\t\t#/DeleteIfEmpty#</div>\n\t\t\t<div>\n\t\t\t\t#DeleteIfEmpty#\n\t\t\t\t<p style=\"margin-left: 40px !important;\">\n\t\t\t\t\tContact: [#Document.Contact.Contact Name#]</p>\n\t\t\t\t#/DeleteIfEmpty#</div>\n\t\t\t<div>\n\t\t\t\t#DeleteIfEmpty#Approval objective: [#Approval Objective#]#/DeleteIfEmpty#</div>\n\t\t</div>\n\t\t<div>\n\t\t\t&nbsp;</div>\n\t</div>\n\t<div>\n\t\t&nbsp;</div>\n</div>\n<div>\n\t&nbsp;</div>\n"
+        },
+        {
+          "SchemaColumnUId": "cf75d513-0d42-439c-b19f-8c7fe4234460",
+          "Value": "e75ac3fe-be9b-4a01-87db-c7dffd354f8c",
+          "DisplayValue": "Personal message to each recipient"
+        }
+      ]
+    }
+  ]
+}

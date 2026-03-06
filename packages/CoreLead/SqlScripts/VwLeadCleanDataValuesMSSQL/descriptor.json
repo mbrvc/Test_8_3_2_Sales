@@ -1,0 +1,20 @@
+﻿{
+  "SqlScript": {
+    "UId": "07e47d17-c1fd-4048-a5ac-7bede980a5e0",
+    "Name": "VwLeadCleanDataValuesMSSQL",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1525688386000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "1a0329d1-74c1-40a7-bddf-6a4292cd10fc",
+        "Name": "fn_NormalizeString"
+      },
+      {
+        "UId": "0e86dd60-5929-437e-9396-a3e366a29dab",
+        "Name": "fn_NormalizeFullName"
+      }
+    ]
+  }
+}

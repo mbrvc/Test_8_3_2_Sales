@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="lv-LV">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Maksājumu plāna lapa" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Lauka &quot;Faktiskā summa&quot; vērtība nevar būt negatīva" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Summa nevar būt negatīva" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Lauka &quot;Paredzamā summa&quot; vērtība nevar būt negatīva" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Paredzamā piegādes vai maksājuma summa. Summa tiek aprēķināta, pamatojoties uz pasūtījuma likmi vai produktiem, kas pievienoti maksājumu plāna solim" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Maksājumam ir ģenerēts rēķins. Vai vēlaties mainīt rēķina datus?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Vai tiešām vēlaties atcelt rēķinu un atvienot to no maksājumu plāna?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Valūta" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Valūtas kurss" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Piegādes un maksājuma termiņš. Datums tiek automātiski aprēķināts, pamatojoties uz iepriekšējo soli un atlikuma dienu skaitu. Izvēloties &quot;Fiksēts datums&quot; atlikuma veidu, vērtība jāaizpilda manuāli" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Atlikuma veids, lai aprēķinātu plānoto maksājuma vai piegādes datumu. &quot;Fiksēts datums&quot; vērtība tiek izmantota manuāli plānotajam datumam un vienmēr tiek norādīta pirmajam ierakstam detaļā. &quot;Atlikt no termiņa&quot; un &quot;Atlikt no faktiskā datuma&quot; atlikuma veidi tiek izmantoti automātiskai datuma aprēķināšanai no plānotā vai faktiskā maksājuma vai piegādes datuma. Lauks [Iepriekšējais ieraksts] ir obligāts, kad šīs vērtības ir izvēlētas. Ja &quot;Atlikt no faktiskā datuma&quot; atlikuma veidā nav norādīts faktiskā datuma iepriekšējā solī, aprēķins tiek veikts pēc iepriekšējā soļa plānotā datuma" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Lauks &quot;Procenti, %&quot; nav rediģējams maksājumiem, kas satur produktus" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Lauks &quot;Procenti, %&quot; nav rediģējams piegādei" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Plānotais maksājuma procentuālais vai piegādes procentuālais daudzums no kopējā pasūtījuma. Lauks automātiski aizpildās ar procentu, kas nav sadalīts starp piegādi un maksājumu pašreizējam pasūtījumam. Produkti, kas pievienoti piegādes vai maksājuma solī, tiek iekļauti aprēķinā" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Iepriekšējais maksājuma vai piegādes datums, ko izmanto pašreizējā maksājuma vai piegādes plānotā datuma aprēķināšanai. Šis lauks ir obligāts, ja [Atlikuma veids] laukā ir norādīta vērtība &quot;Atlikt no termiņa&quot; vai &quot;Atlikt no faktiskā datuma&quot;" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produkti" />
+		</Items>
+	</Group>
+</Resources>

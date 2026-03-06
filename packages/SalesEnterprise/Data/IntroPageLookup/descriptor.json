@@ -1,0 +1,49 @@
+﻿{
+  "Descriptor": {
+    "UId": "79856795-77f7-4d63-bc2d-0b4f265912e8",
+    "Name": "IntroPageLookup",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "5bf5c87a-6fe3-4d5e-9432-14f7fcc7b1c8",
+      "Name": "IntroPageLookup"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "0cf82306-7f75-4096-965d-9f7cf3e55b19",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "VideoCaption",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "63367d45-a96a-40b5-9d3d-3acbbedeff62",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "AcademyUrl",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "9001f045-69f7-482c-8e32-a9737674f261",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "VideoUrl",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "e616bf14-23f4-4f6f-bff6-08540d790290",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "CodePage",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      }
+    ]
+  }
+}

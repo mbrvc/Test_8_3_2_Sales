@@ -1,0 +1,70 @@
+﻿{
+  "Descriptor": {
+    "UId": "ae4f4f6a-79d9-43c6-a6bd-8a45dca4cd4f",
+    "Name": "RuleRelation_Order",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "1be83bef-9c97-43f4-a578-a2fe0f45d7fd",
+      "Name": "RuleRelation"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "409f998a-e2f9-45d5-80f0-72e58f6f5714",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "EntitySchemaUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "660da5c1-37dd-4913-8e53-abf546136159",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "EntitySchemaSearchUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "7d180e22-277d-4ddb-aedd-5b41c0f3019a",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "EntitySchemaSearchColumnUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "81cc6ff9-b3c0-41ac-9532-b2f8c8109b70",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "EntitySchemaColumnUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "822820d3-efdf-40c9-ad63-6540c275d28d",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Rule",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      },
+      {
+        "ColumnUId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

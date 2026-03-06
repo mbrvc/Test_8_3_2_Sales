@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Caption" Value="Grant permission to modify account to the owner" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.Caption" Value="List of rights to add" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.DisplayValue" Value="[{Id:&quot;a8e84fa3-72de-46be-aeb7-82599aa924a6&quot;,ParameterName:&quot;Employee1&quot;,Name:&quot;[#Read data 1.First item of resulting collection.Owner#]&quot;,CanRead:true,CanEdit:true,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{4c404844-a394-49c1-8a5f-edc34253eb41}].[Parameter:{b2bc1951-86fa-43e8-9538-a1c69388728e}].[EntityColumn:{684553a7-a59d-46fa-af4b-fc76e9fe3694}]#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DataSourceFilters.Caption" Value="Object meets condition" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.Caption" Value="List of rights to delete" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.DisplayValue" Value="[]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.DisplayValue" Value="[#Read opportunity owner.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.EntitySchemaUId.DisplayValue" Value="25d7c1ab-1de0-4501-b402-02e0e5a72d6e" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Caption" Value="Grant permission to view all opportunities of the account to the owner" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.AddRights.Caption" Value="List of rights to add" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.AddRights.DisplayValue" Value="[{Id:&quot;a221e15a-9508-4329-949a-d26071d2b5e1&quot;,ParameterName:&quot;Employee1&quot;,Name:&quot;[#Read data 1.First item of resulting collection.Owner#]&quot;,CanRead:true,CanEdit:false,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{4c404844-a394-49c1-8a5f-edc34253eb41}].[Parameter:{b2bc1951-86fa-43e8-9538-a1c69388728e}].[EntityColumn:{684553a7-a59d-46fa-af4b-fc76e9fe3694}]#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DataSourceFilters.Caption" Value="Object meets condition" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DeleteRights.Caption" Value="List of rights to delete" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DeleteRights.DisplayValue" Value="[]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.Employee1.DisplayValue" Value="[#Read opportunity owner.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.EntitySchemaUId.DisplayValue" Value="ae46fb87-c02c-4ae8-ad31-a923cdd994cf" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Caption" Value="Grant permission to modify contact to the owner" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.AddRights.Caption" Value="List of rights to add" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.AddRights.DisplayValue" Value="[{Id:&quot;2f10d9d4-03c1-4389-a20e-0bda35dd2bd5&quot;,ParameterName:&quot;Employee1&quot;,Name:&quot;[#Read data 1.First item of resulting collection.Owner#]&quot;,CanRead:true,CanEdit:true,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{4c404844-a394-49c1-8a5f-edc34253eb41}].[Parameter:{b2bc1951-86fa-43e8-9538-a1c69388728e}].[EntityColumn:{684553a7-a59d-46fa-af4b-fc76e9fe3694}]#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DataSourceFilters.Caption" Value="Object meets condition" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DeleteRights.Caption" Value="List of rights to delete" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DeleteRights.DisplayValue" Value="[]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.Employee1.DisplayValue" Value="[#Read opportunity owner.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.EntitySchemaUId.DisplayValue" Value="16be3651-8fe2-4159-8dd0-a803d4683dd3" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Caption" Value="Grant permission to modify contact to the owner" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.AddRights.Caption" Value="List of rights to add" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.AddRights.DisplayValue" Value="[{Id:&quot;18133e4d-cf10-4802-a56b-948600113b9a&quot;,ParameterName:&quot;Employee1&quot;,Name:&quot;[#Read data 1.First item of resulting collection.Owner#]&quot;,CanRead:true,CanEdit:false,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{4c404844-a394-49c1-8a5f-edc34253eb41}].[Parameter:{b2bc1951-86fa-43e8-9538-a1c69388728e}].[EntityColumn:{684553a7-a59d-46fa-af4b-fc76e9fe3694}]#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DataSourceFilters.Caption" Value="Object meets condition" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DeleteRights.Caption" Value="List of rights to delete" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DeleteRights.DisplayValue" Value="[]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.Employee1.Caption" Value="Employee1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.Employee1.DisplayValue" Value="[#Read opportunity owner.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.EntitySchemaUId.DisplayValue" Value="ae46fb87-c02c-4ae8-ad31-a923cdd994cf" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="No" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Yes" />
+			<Item Name="BaseElements.DefaultSequenceFlow4.Caption" Value="No" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Installed account" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read opportunity owner" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ScriptTask4.Caption" Value="Sales are administrated by records?" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Change opportunity owner" />
+			<Item Name="Caption" Value="Set access rights when opportunity owner changed" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Pool 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.Caption" Value="IsOpportunityRightsUsed" />
+			<Item Name="Parameters.IsOpportunityRightsUsed.DisplayValue" Value="false" />
+		</Items>
+	</Group>
+</Resources>

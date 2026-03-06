@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="es-ES">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="No" />
+			<Item Name="BaseElements.ExclusiveGatewayLeadDefined.Caption" Value="¿Cliente potencial indicado?" />
+			<Item Name="BaseElements.IntermediateCatchSignalEventChangeState.Caption" Value="Cambiar etapa de cliente potencial" />
+			<Item Name="Caption" Value="En espera de venta" />
+			<Item Name="LaneSets.LeadAwaitingSalesProcess.Caption" Value="Proceso de espera de venta" />
+			<Item Name="LaneSets.LeadAwaitingSalesProcess.Lanes.LeadAwaitingSales.Caption" Value="En espera de venta" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Cliente potencial" />
+		</Items>
+	</Group>
+</Resources>

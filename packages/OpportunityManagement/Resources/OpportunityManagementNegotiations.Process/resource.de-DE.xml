@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Abmachung verhandeln" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Abmachung verhandeln" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Abmachung verhandeln" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Ja" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Abgebrochen, Abgeschlossen" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Phase modifiziert" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Opportunity-Phase geändert" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Verkaufstaktik und weitere Aktionen angeben" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Verkaufstaktik und weitere Aktionen angeben" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Verkaufstaktik und weitere Aktionen angeben" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Verkaufstaktik mit Manager besprechen" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Verkaufstaktik mit Manager besprechen" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Verkaufstaktik mit Manager besprechen" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Opportunity-Daten lesen" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow6.Caption" Value="Nein" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Diskussion mit Manager über Verhanlungstaktik erforderlich?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;795844af-ba17-41de-b58b-4d80c120bc07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;48033e06-83a0-4656-b6ca-d75243a6907c&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Diskussion mit Manager über Verhanlungstaktik erforderlich?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Diskussion mit Manager über Verhanlungstaktik erforderlich?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Diskussion mit Manager über Verhanlungstaktik erforderlich?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Seite Antwortauswahl - Item &quot;Verhandlungstaktik mit Manager diskutieren?&quot;" />
+			<Item Name="Caption" Value="Verhandlungen" />
+			<Item Name="LaneSets.Negotiations.Caption" Value="Verhandlungen" />
+			<Item Name="LaneSets.Negotiations.Lanes.SalesManager.Caption" Value="Vertriebsmitarbeiter" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Aktuelle Opportunity" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primärkontakt" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Phase geändert" />
+		</Items>
+	</Group>
+</Resources>

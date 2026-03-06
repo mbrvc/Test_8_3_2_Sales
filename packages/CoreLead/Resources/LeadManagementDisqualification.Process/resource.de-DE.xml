@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Lead als Kontakt qualifiziert" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Lead vom Lead-Management-Prozess ausschließen" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Leadphase geändert" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Kontakt lesen" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Lead lesen" />
+			<Item Name="Caption" Value="Leadausschluss" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Leadausschluss" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="ID des Qualifizierungsprozess" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

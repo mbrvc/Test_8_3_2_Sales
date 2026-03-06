@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Обади се на клиента: уточни интерес, организирай презентация" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Посочи нуждите и изискванията на клиента.&#xA;2. Посочи времева рамка.&#xA;3. Посочи бюджета на клиента.&#xA;4. Посочи дата и час на представяне.&#xA;5. Посочи участници в презентацията.&#xA;6. Посочи източник на възможност.&#xA;7. Посочи конкуренти, ако има такива." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Обади се на клиента: уточни интерес, организирай презентация" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Обади се на клиента: уточни интерес, организирай презентация" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Обади се на клиента: уточни интерес, организирай презентация" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Посочи нуждите и изискванията на клиента.&#xA;2. Посочи времева рамка.&#xA;3. Посочи бюджета на клиента.&#xA;4. Посочи дата и час на представяне.&#xA;5. Посочи участници в презентацията.&#xA;6. Посочи източник на възможност.&#xA;7. Посочи конкуренти, ако има такива." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Обади се на клиента: уточни интерес, организирай презентация" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Обади се на клиента: уточни интерес, организирай презентация" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Контакт" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Обади се по-късно, Няма отговор" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Обади се по-късно, Няма отговор" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Юридическо Лице" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Модифициран етап" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Етапът на възможността е променен" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Събирай информация за клиенти от публични източници" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Създай списък с вземащи решения и собственици на компании.&#xA;2. Намери полезна информация за вземащите решения и собствениците на компании и ги прикачи към раздел &quot;Приложенията&quot;.&#xA;3. Намери профилите на вземащите решения в социалните мрежи.&#xA;4. Намери полезна информация за историята на компанията и я прикачи към раздел &quot;Прикачени файлове&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Събирай информация за клиенти от публични източници" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Събирай информация за клиенти от публични източници" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Събирай информация за клиенти от публични източници" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Създай списък с вземащи решения и собственици на компании.&#xA;2. Намери полезна информация за вземащите решения и собствениците на компании и ги прикачи към раздел &quot;Приложенията&quot;.&#xA;3. Намери профилите на вземащите решения в социалните мрежи.&#xA;4. Намери полезна информация за историята на компанията и я прикачи към раздел &quot;Прикачени файлове&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Събирай информация за клиенти от публични източници" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Събирай информация за клиенти от публични източници" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Прочети данните за възможностите" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Анализ на нуждите" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Анализ на нуждите" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Търговски представител" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Текуща възможност" />
+			<Item Name="Parameters.MainContact.Caption" Value="Първичен контакт" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Модифициран етап" />
+		</Items>
+	</Group>
+</Resources>

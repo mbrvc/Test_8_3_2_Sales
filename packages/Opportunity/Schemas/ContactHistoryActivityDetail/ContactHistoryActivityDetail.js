@@ -1,0 +1,3 @@
+define("ContactHistoryActivityDetail", [], function() {
+	return {};
+});

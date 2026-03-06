@@ -1,0 +1,38 @@
+﻿{
+  "Descriptor": {
+    "UId": "ef11e995-ba92-40e9-9077-1a6fee8d4c35",
+    "PackageVersion": "7.8.0",
+    "Name": "Order",
+    "ModifiedOnUtc": "\/Date(1749732326000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "5e8400f1-2850-4048-bcfe-d1ac195bbe9e",
+        "PackageVersion": "7.8.0",
+        "Name": "ProcessLibrary"
+      },
+      {
+        "UId": "613fd913-be03-46ce-909b-f44e4225469e",
+        "PackageVersion": "7.8.0",
+        "Name": "UIv2"
+      },
+      {
+        "UId": "9310225d-1ff8-45f2-9f34-9faf094d635a",
+        "PackageVersion": "7.8.0",
+        "Name": "Timeline"
+      },
+      {
+        "UId": "9fc007fe-2882-0941-7cdc-e611d7fae63e",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtSupplyPayment",
+        "Type": 1
+      },
+      {
+        "UId": "f4c73657-d87d-8d4e-851a-51d05de34d73",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOrderVisaProvider",
+        "Type": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="No" />
+			<Item Name="BaseElements.ExclusiveGatewayLeadDefined.Caption" Value="Is lead specified?" />
+			<Item Name="BaseElements.IntermediateCatchSignalEventChangeState.Caption" Value="Changing lead stage" />
+			<Item Name="BaseElements.IntermediateCatchSignalEventChangeState.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;fd9b906c-9f3f-4a76-bfbb-44bc56f67580&quot;,name:&quot;FilterEdit&quot;,items:[]}" />
+			<Item Name="BaseElements.IntermediateCatchSignalEventChangeState.Parameters.RecordId.DisplayValue" Value="[#Lead#]" />
+			<Item Name="Caption" Value="Awaiting sale" />
+			<Item Name="LaneSets.LeadAwaitingSalesProcess.Caption" Value="Awaiting sale process" />
+			<Item Name="LaneSets.LeadAwaitingSalesProcess.Lanes.LeadAwaitingSales.Caption" Value="Awaiting sale" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+		</Items>
+	</Group>
+</Resources>

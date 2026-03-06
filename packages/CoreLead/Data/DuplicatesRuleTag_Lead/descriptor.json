@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "451cbdd7-3174-46bb-b26a-c70af669959e",
+    "Name": "DuplicatesRuleTag_Lead",
+    "ModifiedOnUtc": "\/Date(1447771622000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "655501e6-0dd8-48a2-91ad-1d67671dfc00",
+      "Name": "DuplicatesRuleTag"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "43733df0-6000-45de-861c-88d3b8821a46",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "f2e0d52d-58a4-4d49-aa03-89f023007a40",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Type",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

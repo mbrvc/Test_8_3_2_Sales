@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hr-HR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Novo odobrenje" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filteri izvora podataka" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Način dodavanja zapisa" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Postavite vrijednosti stupaca" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Id kreiranog zapisa" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Odobrenje izdano" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Poništi sva prethodna odobrenja" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filteri izvora podataka" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Objekt" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Ako objekt ispunjava sljedeće uvjete" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Postavite vrijednosti stupaca" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Parametri nisu prošli" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Razmotrite prethodno odobrenje" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Pronađeno odobrenje" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Greška" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Navedite rezultat" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Navedite rezultat" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Navedite rezultat" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Navedite rezultat" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Navedite rezultat" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Odobrenje izdano" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="Odobrenje odbijeno" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="Odobrenje poništeno" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Pronađite pozitivno odobravanje" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Naziv stupca agregatne funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Pročitaj neizvršene podatke" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Uzmite u obzir vrijeme u filtru" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Izvor podataka filtera" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Stupci za čitanje" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Vrsta agregatne funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Nemojte čitati prikazane vrijednosti stupaca pretraživanja" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Broj zapisa za čitanje" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Redoslijed stupaca" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Pročitaj prvo" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Zbirka zapisa" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Broj zapisa" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Rezultat funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Prva stavka u konačnoj zbirci" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Dobivena kolekcija" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Rezultat funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Rezultat funkcije" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Broj pročitanih zapisa" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Vrsta rezultata" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Početak procesa" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Odobrenje izdano" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Odobrenje poništeno" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Odobrenje odbijeno" />
+			<Item Name="Caption" Value="Dobivanje odobrenja narudžbe" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="Dobivanje odobrenja fakture" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="Traka 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegiranje dopušteno" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Razmotrite prethodno odobrenje" />
+			<Item Name="Parameters.Order.Caption" Value="Narudžba" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Svrha odobrenja" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Odobravatelj" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Rezultat" />
+		</Items>
+	</Group>
+</Resources>

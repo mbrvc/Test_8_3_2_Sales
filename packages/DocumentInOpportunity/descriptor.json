@@ -1,0 +1,28 @@
+﻿{
+  "Descriptor": {
+    "UId": "9494dcf4-12a2-4999-9d31-087106a5399e",
+    "PackageVersion": "7.8.0",
+    "Name": "DocumentInOpportunity",
+    "ModifiedOnUtc": "\/Date(1732030535000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "3e884542-e958-4f64-b6de-a1b587b3b7e5",
+        "PackageVersion": "7.8.0",
+        "Name": "Opportunity"
+      },
+      {
+        "UId": "94637599-7126-73cd-8ba4-e71e49802618",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtDocumentInOpportunity",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "f0a4df72-c82f-425f-8080-82c120139634",
+        "PackageVersion": "7.8.0",
+        "Name": "Document"
+      }
+    ]
+  }
+}

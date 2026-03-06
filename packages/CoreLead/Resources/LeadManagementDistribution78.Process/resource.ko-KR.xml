@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddReminder.Caption" Value="소유자에 대한 주의사항 추가" />
+			<Item Name="BaseElements.AddReminder.Parameters.DataSourceFilters.Caption" Value="데이터 원본 필터" />
+			<Item Name="BaseElements.AddReminder.Parameters.EntitySchemaId.Caption" Value="개체" />
+			<Item Name="BaseElements.AddReminder.Parameters.FilterEntitySchemaId.Caption" Value="개체" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordAddMode.Caption" Value="레코드 추가 모드" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordDefValues.Caption" Value="열 값 설정" />
+			<Item Name="BaseElements.AddReminder.Parameters.RecordId.Caption" Value="생성된 레코드 ID" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="영업에 인계" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="관심이 많지 않습니다" />
+			<Item Name="BaseElements.ConditionalFlowCreateReminder.Caption" Value="새 주의사항" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="아니요" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="조건부 흐름 1" />
+			<Item Name="BaseElements.DistributionLeadPage.Caption" Value="유통 페이지" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.ClientUnitSchemaUId.Caption" Value="모듈" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntityId.Caption" Value="개체" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntitySchemaUId.Caption" Value="개체 스키마" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.EntryPointId.Caption" Value="진입점" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.InformationOnStep.Caption" Value="단계별 정보" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.IsRunning.Caption" Value="실행 중" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.LeadId.Caption" Value="리드" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.LeadOwnerId.Caption" Value="리드 주인" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Module.Caption" Value="카드 모듈" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.OpportunityDepartment.Caption" Value="판매 부서" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.OwnerId.Caption" Value="주인" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.PressedButtonCode.Caption" Value="사용자가 누른 단추의 코드" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.Caption" Value="권고" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.DisplayValue" Value="리드 유통 및 리드 육성 전략 지정" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Recommendation.Value" Value="리드 유통 및 리드 육성 전략 지정" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.RemindToOwner.Caption" Value="소유자 알림" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Result.Caption" Value="유통 결과" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.ShowExecutionPage.Caption" Value="실행 페이지 자동 표시" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Template.Caption" Value="템플릿" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Title.Caption" Value="제목" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Title.Value" Value="유통 페이지" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.Url.Caption" Value="Url" />
+			<Item Name="BaseElements.DistributionLeadPage.Parameters.UseCardProcessModule.Caption" Value="표준 페이지 생성기 사용" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="리드가 지정되어 있습니까?" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="리드 단계 변경된" />
+			<Item Name="BaseElements.LinkLeadToProcess.Caption" Value="납에 프로세스 연결" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntityId.Caption" Value="개체" />
+			<Item Name="BaseElements.LinkLeadToProcess.Parameters.EntitySchemaId.Caption" Value="개체 스키마" />
+			<Item Name="BaseElements.ReadLeadContact.Caption" Value="리드 접점 읽기" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.AggregationColumnName.Caption" Value="집계함수열의 이름" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.CanReadUncommitedData.Caption" Value="커밋되지 않은 데이터 읽기" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ConsiderTimeInFilter.Caption" Value="필터의 시간을 고려" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.DataSourceFilters.Caption" Value="필터의 데이터 원본" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.EntityColumnMetaPathes.Caption" Value="읽을 열" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.FunctionType.Caption" Value="집계함수종류" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.IgnoreDisplayValues.Caption" Value="조회 열의 표시된 값을 읽지 않음" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.NumberOfRecords.Caption" Value="읽을 레코드 수" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.OrderInfo.Caption" Value="열 순서" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ReadSomeTopRecords.Caption" Value="먼저 읽기" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultCompositeObjectList.Caption" Value="기록 수집" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultCount.Caption" Value="레코드 수" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultDateTimeFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultEntity.Caption" Value="결과수집 첫 번째 항목" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultEntityCollection.Caption" Value="결과수집" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultFloatFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultIntegerFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultRowsCount.Caption" Value="읽은 레코드 수" />
+			<Item Name="BaseElements.ReadLeadContact.Parameters.ResultType.Caption" Value="결과 유형" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="리드 읽기" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="집계함수열의 이름" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="커밋되지 않은 데이터 읽기" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="필터의 시간을 고려" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="필터의 데이터 원본" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="읽을 열" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="집계함수종류" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="조회 열의 표시된 값을 읽지 않음" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="읽을 레코드 수" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="열 순서" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="먼저 읽기" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="기록 수집" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="레코드 수" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="결과수집 첫 번째 항목" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="결과수집" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="읽은 레코드 수" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="결과 유형" />
+			<Item Name="BaseElements.ReadLeadType.Caption" Value="고객 필요 읽기" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.AggregationColumnName.Caption" Value="집계함수열의 이름" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.CanReadUncommitedData.Caption" Value="커밋되지 않은 데이터 읽기" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ConsiderTimeInFilter.Caption" Value="필터의 시간을 고려" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.DataSourceFilters.Caption" Value="필터의 데이터 원본" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.EntityColumnMetaPathes.Caption" Value="읽을 열" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.FunctionType.Caption" Value="집계함수종류" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.IgnoreDisplayValues.Caption" Value="조회 열의 표시된 값을 읽지 않음" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.NumberOfRecords.Caption" Value="읽을 레코드 수" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.OrderInfo.Caption" Value="열 순서" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ReadSomeTopRecords.Caption" Value="먼저 읽기" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultCompositeObjectList.Caption" Value="기록 수집" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultCount.Caption" Value="레코드 수" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultDateTimeFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultEntity.Caption" Value="결과수집 첫 번째 항목" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultEntityCollection.Caption" Value="결과수집" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultFloatFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultIntegerFunction.Caption" Value="함수결과" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultRowsCount.Caption" Value="읽은 레코드 수" />
+			<Item Name="BaseElements.ReadLeadType.Parameters.ResultType.Caption" Value="결과 유형" />
+			<Item Name="BaseElements.SaveLeadByDefault.Caption" Value="기본 데이터 변경" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.DataSourceFilters.Caption" Value="데이터 원본 필터" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.EntitySchemaUId.Caption" Value="개체" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.IsMatchConditions.Caption" Value="객체가 다음 조건을 만족하는 경우" />
+			<Item Name="BaseElements.SaveLeadByDefault.Parameters.RecordColumnValues.Caption" Value="열 값 설정" />
+			<Item Name="BaseElements.SaveLeadHandoff.Caption" Value="&quot;영업에 인도&quot; 단계 설정" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.DataSourceFilters.Caption" Value="데이터 원본 필터" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.EntitySchemaUId.Caption" Value="개체" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.IsMatchConditions.Caption" Value="객체가 다음 조건을 만족하는 경우" />
+			<Item Name="BaseElements.SaveLeadHandoff.Parameters.RecordColumnValues.Caption" Value="열 값 설정" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Caption" Value="무대 설정 및 &quot;관심 없음&quot;은 성숙도 필요" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.DataSourceFilters.Caption" Value="데이터 원본 필터" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.EntitySchemaUId.Caption" Value="개체" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.IsMatchConditions.Caption" Value="객체가 다음 조건을 만족하는 경우" />
+			<Item Name="BaseElements.SaveLeadNoInterest.Parameters.RecordColumnValues.Caption" Value="열 값 설정" />
+			<Item Name="BaseElements.SequenceFlow10.Caption" Value="나중에 유통" />
+			<Item Name="BaseElements.TerminateHandoff.Caption" Value="영업에 인계" />
+			<Item Name="BaseElements.TerminateLeadIsNotSet.Caption" Value="리드가 지정되지 않았습니다" />
+			<Item Name="Caption" Value="리드 분포 7.8.0" />
+			<Item Name="LaneSets.LeadDistributionProcess.Caption" Value="납 분포 7.8.0 프로세스" />
+			<Item Name="LaneSets.LeadDistributionProcess.Lanes.LeadDistribution.Caption" Value="리드 분포 7.8.0" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.CreateReminder.Caption" Value="소유자에 대한 주의사항 작성" />
+			<Item Name="Parameters.CreateReminder.DisplayValue" Value="[#Distribution page.Remind owner#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="리드" />
+			<Item Name="Parameters.NotificationTemplate.Caption" Value="알림 템플릿" />
+			<Item Name="Parameters.NotificationTemplate.DisplayValue" Value="{1} 연락처 중 {0}이(가) 핸드오프를 진행했습니다" />
+			<Item Name="Parameters.NotificationTemplate.Value" Value="{1} 연락처 중 {0}이(가) 핸드오프를 진행했습니다" />
+			<Item Name="Parameters.ResponsibleId.Caption" Value="리드 주인" />
+			<Item Name="Parameters.ResponsibleId.DisplayValue" Value="[#Distribution page.Lead owner#]" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="배포 페이지 표시" />
+			<Item Name="Parameters.ShowDistributionPage.DisplayValue" Value="틀린" />
+		</Items>
+	</Group>
+</Resources>

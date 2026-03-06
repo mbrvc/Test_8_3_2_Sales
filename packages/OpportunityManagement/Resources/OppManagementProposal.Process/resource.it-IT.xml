@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Preparare materiali per l'invio della proposta" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Value" Value="Controlla che tutti i materiali siano pronti: 1. Presentazione. 2. Documentazione. 3. Biglietti da visita. 4. Stampe." />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Preparare materiali per l'invio della proposta" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Preparare materiali per l'invio della proposta" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="Invia la proposta" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="Invia la proposta" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="Invia la proposta" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Annullato, completato" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Completato, Annullato" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Riprogrammato" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stadio modificato" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Stadio dell'opportunità modificato" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Discuti tattiche di vendita con il manager" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Discuti tattiche di vendita con il manager" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Discuti tattiche di vendita con il manager" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Leggi dati opportunità" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="Presentazione proposta" />
+			<Item Name="LaneSets.Proposal.Caption" Value="Presentazione proposta" />
+			<Item Name="LaneSets.Proposal.Lanes.SalesManager.Caption" Value="Venditore" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunità attuale" />
+			<Item Name="Parameters.MainContact.Caption" Value="Contatto principale" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stadio modificato" />
+		</Items>
+	</Group>
+</Resources>

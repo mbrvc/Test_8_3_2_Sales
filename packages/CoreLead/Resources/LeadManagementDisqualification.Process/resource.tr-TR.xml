@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="tr-TR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Lead qualified as contact" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Exclude lead from lead management process" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Potansiyel Müşteri aşaması değişti " />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="İletişimi oku" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Lead'i Oku" />
+			<Item Name="Caption" Value="Potansiyel Müşteri diskalifiye" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Kurşun diskalifiye" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Qualifiqasyon sürecinin tanımlayıcısı" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ro-RO">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Pregateste materialele pentru transmiterea propunerii" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Value" Value="Verifica daca toate materialele sunt gata: 1. Prezentare. 2. Brosuri. 3. Carti de vizita. 4. Documente printabile." />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Pregateste materialele pentru transmiterea propunerii" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Pregateste materialele pentru transmiterea propunerii" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="Transmite propunerea" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="Transmite propunerea" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="Transmite propunerea" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Anulat, finalizat" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Finalizat, Anulat" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Replanificat" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stadiu modificat" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Stadiu oportunitate modificat" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Discuta tacticile de vanzare cu manager-ul" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Discuta tacticile de vanzare cu manager-ul" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Discuta tacticile de vanzare cu manager-ul" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Citeste datele despre oportunitate" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="Transmitere propunere" />
+			<Item Name="LaneSets.Proposal.Caption" Value="Transmitere propunere" />
+			<Item Name="LaneSets.Proposal.Lanes.SalesManager.Caption" Value="Reprezentant vanzari" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Oportunitate curenta" />
+			<Item Name="Parameters.MainContact.Caption" Value="Contact primar" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stadiu modificat" />
+		</Items>
+	</Group>
+</Resources>

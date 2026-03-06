@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hu-HU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Hívja fel az ügyfelet: adja meg érdeklődését, szervezze meg a bemutatót" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Határozza meg az ügyfél igényeit és követelményeit. 2. Adja meg az időkeretet. 3. Adja meg az ügyfél költségvetését. 4. Adja meg a bemutató dátumát és időpontját. 5. Adja meg a prezentáció résztvevőit. 6. Adja meg a lehetőség forrását. 7. Adja meg a versenyzőket, ha vannak." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Hívja fel az ügyfelet: adja meg érdeklődését, szervezze meg a bemutatót" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Hívja fel az ügyfelet: adja meg érdeklődését, szervezze meg a bemutatót" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Hívja fel az ügyfelet: adja meg érdeklődését, szervezze meg a bemutatót" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Határozza meg az ügyfél igényeit és követelményeit. 2. Adja meg az időkeretet. 3. Adja meg az ügyfél költségvetését. 4. Adja meg a bemutató dátumát és időpontját. 5. Adja meg a prezentáció résztvevőit. 6. Adja meg a lehetőség forrását. 7. Adja meg a versenyzőket, ha vannak." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Hívja fel az ügyfelet: adja meg érdeklődését, szervezze meg a bemutatót" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Hívja fel az ügyfelet: adja meg érdeklődését, szervezze meg a bemutatót" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Kapcsolat" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Hívjon később, nincs válasz" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Hívjon később, nincs válasz" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Fiók" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="A színpad módosult" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Lehetőség szakasz módosítva" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Gyűjtsön vásárlói információkat nyilvános forrásokból" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Készítsen listát a döntéshozókról és a cégtulajdonosokról. 2. Keressen hasznos információkat a döntéshozókról és a cégtulajdonosokról, és csatolja azokat a &quot;Mellékletek&quot; lapon. 3. Keresse meg a döntéshozók profilját a közösségi hálózatokon. 4. Keressen hasznos információkat a vállalat történetéről, és csatolja a &quot;Mellékletek&quot; lapon." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Gyűjtsön vásárlói információkat nyilvános forrásokból" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Gyűjtsön vásárlói információkat nyilvános forrásokból" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Gyűjtsön vásárlói információkat nyilvános forrásokból" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Készítsen listát a döntéshozókról és a cégtulajdonosokról. 2. Keressen hasznos információkat a döntéshozókról és a cégtulajdonosokról, és csatolja azokat a &quot;Mellékletek&quot; lapon. 3. Keresse meg a döntéshozók profilját a közösségi hálózatokon. 4. Keressen hasznos információkat a vállalat történetéről, és csatolja a &quot;Mellékletek&quot; lapon." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Gyűjtsön vásárlói információkat nyilvános forrásokból" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Gyűjtsön vásárlói információkat nyilvános forrásokból" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Olvassa el a lehetőségek adatait" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Szükséges elemzés" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Szükséges elemzés" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Üzletkötő" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Aktuális lehetőség" />
+			<Item Name="Parameters.MainContact.Caption" Value="Elsődleges kapcsolat" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="A színpad módosult" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "b7a97ad1-2454-4220-97f0-05109b84c958"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": "Kanalet e klientit të mundshëm"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Module\":{\"parameters\":{\"moduleName\":\"ChartModule\",\"caption\":\"Moduli i zgjeruar i ndërtimit të grafikut\",\"parameters\":{\"seriesConfig\":[],\"orderBy\":\"ChartEntityColumn:0\",\"orderDirection\":\"Descending\",\"dateTimeFormat\":null,\"caption\":\"Kanalet e klientit të mundshëm\",\"sectionId\":\"B4EEEC02-229D-4FB8-B9F7-A22996DD481E\",\"primaryColumnName\":\"Id\",\"yAxisConfig\":{\"position\":0},\"schemaName\":\"Lead\",\"sectionBindingColumn\":\"WebForm\",\"func\":1,\"type\":\"bar\",\"xAxisColumn\":\"LeadMedium\",\"YAxisCaption\":\"Klientët e mundshëm\",\"styleColor\":\"widget-violet\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Lead\\\",\\\"key\\\":\\\"\\\"}\",\"gridConfig\":{\"Lead_LeadMedium_Id\":{\"profileColumns\":[{\"name\":\"LeadMediumListedGridColumn\",\"bindTo\":\"LeadMedium\",\"caption\":\"Kanali\",\"orderDirection\":1,\"dataValueType\":10},{\"name\":\"LeadListedGridColumn\",\"bindTo\":\"Id\",\"aggregationType\":1,\"caption\":\"Klientët e mundshëm\",\"type\":\"title\",\"dataValueType\":4},{\"name\":\"QualifiedListedGridColumn\",\"bindTo\":\"Qualified\",\"aggregationType\":2,\"caption\":\"Klientë të mundshëm të kualifikuar\",\"type\":\"title\",\"dataValueType\":4},{\"name\":\"QualifiedPercentListedGridColumn\",\"bindTo\":\"QualifiedPercent\",\"caption\":\"% e të kualifikuarve\",\"type\":\"title\",\"dataValueType\":5},{\"name\":\"SaleParticipantListedGridColumn\",\"bindTo\":\"SaleParticipant\",\"aggregationType\":2,\"caption\":\"Dorëzuar te shitjet\",\"type\":\"title\",\"dataValueType\":4},{\"name\":\"SalePercentListedGridColumn\",\"bindTo\":\"SalePercent\",\"caption\":\"% e mundësive\",\"type\":\"title\",\"dataValueType\":5}],\"queryConfig\":{\"isDistinct\":true,\"rowCount\":20},\"columnValuesExpression\":[{\"columnName\":\"QualifiedPercent\",\"expression\":\"{Qualified}/({Id}/100.0)\"},{\"columnName\":\"SalePercent\",\"expression\":\"{SaleParticipant}/({Id}/100.0)\"}]}}},\"configurationMessage\":\"GetChartConfig\"},\"widgetType\":\"Module\"}}"
+        }
+      ]
+    }
+  ]
+}

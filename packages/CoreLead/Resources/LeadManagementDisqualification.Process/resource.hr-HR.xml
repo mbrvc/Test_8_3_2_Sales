@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hr-HR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Potencijalni klijent kvalificiran kao kontakt" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Isključite potencijalnog klijenta iz procesa upravljanja potencijalnim klijentima" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Stadij potencijalnog klijenta promijenjen" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Pročitaj kontakt" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Čitaj potencijalnog klijenta" />
+			<Item Name="Caption" Value="Diskvalifikacija potencijalnog klijenta" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Diskvalifikacija potencijalnog klijenta" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Identifikator procesa kvalifikacije" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

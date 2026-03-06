@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Добавить визу" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Фильтры источника данных" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Объект" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Объект" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Режим добавления записей" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Значения полей" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Id созданной записи" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Виза получена" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Все предыдущие визы сделать неактуальными" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Фильтры источника данных" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Объект" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Если объект соответствует условиям" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Значения полей" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Параметры не переданы" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Учитывать предыдущую визу" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Есть положительная виза" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Ошибка" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Установить результат" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Установить результат" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Установить результат" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Установить результат" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Установить результат" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Получена положительная виза" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="Получена отрицательная виза" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="Виза неактуальна" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Найти положительную визу" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Имя колонки для агрегирующей функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Выполнять &quot;грязное чтение&quot;" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Учитывать время в фильтре" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Источник данных фильтров" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Перечень колонок для чтения" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Тип агрегирующей функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Не читать отображаемые значения колонок Справочников" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Количество записей для чтения" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Порядок сортировки колонок" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Читать первые" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Коллекция записей" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Количество записей" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Первый элемент результирующей коллекции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Результирующая коллекция" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Результат функции" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Количество прочитанных записей" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Тип результата" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Запуск процесса" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Виза получена" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Виза неактуальна" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Виза отклонена" />
+			<Item Name="Caption" Value="Получение визы по заказу" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="Получение визы по счету" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="Дорожка 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Разрешено делегирование" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Учитывать предыдущую визу" />
+			<Item Name="Parameters.Order.Caption" Value="Заказ" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Цель визы" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Визирующий" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Результат" />
+		</Items>
+	</Group>
+</Resources>

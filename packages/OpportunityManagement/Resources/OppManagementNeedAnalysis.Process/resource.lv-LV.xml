@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="lv-LV">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Zvanīt klientam: precizēt interesi, sarunāt prezentāciju" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Precizēt klienta vajadzības un prasības.&#xA;2. Precizēt laika grafiku.&#xA;3. Precizēt klienta budžetu.&#xA;4. Precizēt prezentācijas datumu un laiku.&#xA;5. Precizēt prezentācijas dalībniekus.&#xA;6. Precizēt iespējas avotu.&#xA;7. Precizēt konkurentus, ja tādi ir." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Zvanīt klientam: precizēt interesi, sarunāt prezentāciju" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Zvanīt klientam: precizēt interesi, sarunāt prezentāciju" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Zvanīt klientam: precizēt interesi, sarunāt prezentāciju" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Precizēt klienta vajadzības un prasības.&#xA;2. Precizēt laika grafiku.&#xA;3. Precizēt klienta budžetu.&#xA;4. Precizēt prezentācijas datumu un laiku.&#xA;5. Precizēt prezentācijas dalībniekus.&#xA;6. Precizēt iespējas avotu.&#xA;7. Precizēt konkurentus, ja tādi ir." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Zvanīt klientam: precizēt interesi, sarunāt prezentāciju" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Zvanīt klientam: precizēt interesi, sarunāt prezentāciju" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Kontakts" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Zvanīt vēlāk, Nav atbildes" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Zvanīt vēlāk, Nav atbildes" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Konts" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stadija ir mainīta" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Iespējas stadija ir mainīta" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Vākt klienta informāciju no publiskiem avotiem" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Izveidot lēmumu pieņēmēju un uzņēmumu īpašnieku sarakstu.&#xA;2. Atrast noderīgu informāciju par lēmumu pieņēmējiem un uzņēmumu īpašniekiem un pievienot to cilnei &quot;Pielikumi&quot;.&#xA;3. Atrast lēmumu pieņēmēju profilus sociālajos tīklos.&#xA;4. Atrast noderīgu informāciju par uzņēmuma vēsturi un pievienot to cilnei &quot;Pielikumi&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Vākt klientu informāciju no publiskiem avotiem" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Vākt klientu informāciju no publiskiem avotiem" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Vākt klientu informāciju no publiskiem avotiem" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Izveidot lēmumu pieņēmēju un uzņēmumu īpašnieku sarakstu.&#xA;2. Atrast noderīgu informāciju par lēmumu pieņēmējiem un uzņēmumu īpašniekiem un pievienot to cilnei &quot;Pielikumi&quot;.&#xA;3. Atrast lēmumu pieņēmēju profilus sociālajos tīklos.&#xA;4. Atrast noderīgu informāciju par uzņēmuma vēsturi un pievienot to cilnei &quot;Pielikumi&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Vākt klientu informāciju no publiskiem avotiem" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Vākt klientu informāciju no publiskiem avotiem" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Nolasīt iespējas datus" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Vajadzību analīze" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Vajadzību analīze" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Pārdošanas pārstāvis" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Pašreizējā iespēja" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primārais kontakts" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stadija ir mainīta" />
+		</Items>
+	</Group>
+</Resources>

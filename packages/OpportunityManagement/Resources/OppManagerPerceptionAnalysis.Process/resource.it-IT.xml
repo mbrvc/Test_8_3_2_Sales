@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Prepara e carica calcolo della proposta" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Prepara e carica calcolo della proposta" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Prepara e carica calcolo della proposta" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Preparare proposta" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Preparare proposta" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Preparare proposta" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="No" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Annullato, completato" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Annullato, completato" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stadio modificato" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Stadio dell'opportunità modificato" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Leggi i dati dal lookup della &quot;Divisione vendite&quot;" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Nome:1:1" />
+			<Item Name="BaseElements.ReadOpportunityData.Caption" Value="Leggi dati opportunità" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow5.Caption" Value="Sì" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="E' richiesto il calcolo della proposta?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;2f2b2cb9-f22b-4966-8f9b-47b437803b07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;ba47c6c2-59c7-48a7-9cb3-82748390f533&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="E' richiesto il calcolo della proposta?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="E' richiesto il calcolo della proposta?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="E' richiesto il calcolo della proposta?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Pagina per selezionare la risposta all'elemento &quot;E' richiesto il calcolo della proposta?&quot;" />
+			<Item Name="Caption" Value="Offerta formativa" />
+			<Item Name="LaneSets.PerceptionAnalysis.Caption" Value="Offerta formativa" />
+			<Item Name="LaneSets.PerceptionAnalysis.Lanes.SalesManager.Caption" Value="Venditore" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunità attuale" />
+			<Item Name="Parameters.MainContact.Caption" Value="Contatto principale" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stadio modificato" />
+		</Items>
+	</Group>
+</Resources>

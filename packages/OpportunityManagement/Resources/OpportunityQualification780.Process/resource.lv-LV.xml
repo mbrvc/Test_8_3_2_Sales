@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="lv-LV">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Sagatavot prezentāciju" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Sagatavot prezentāciju" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Sagatavot prezentāciju" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Zvanīt klientam, lai saņemtu atsauksmes un vienotos par prezentāciju" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Zvanīt klientam: norādiet interesi, sarunājiet prezentāciju" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Zvanīt klientam: norādiet interesi, sarunājiet prezentāciju" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Iestatīt stadiju uz Prezentāciju" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Pabeigts" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Tikšanās ieplānota" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Piezvanīt vēlāk" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Parādīt zvanu klientam lapu" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Iespējas stadija bija mainīta, bet ne uz Kvalifikāciju" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Ieraksta Id" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Ievadiet iespējas detaļas" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="nulle" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Ievadiet iespējas detaļas" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Ievadiet iespējas detaļas" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Lasīt iespējas datus" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Iespējas stadija mainīta uz Kvalifikāciju" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Ieraksta Id" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Izbeigt" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Sākt prezentācijas procesu" />
+			<Item Name="Caption" Value="Kvalifikācija v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="1. josla" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Atvērt zvanu klientam lapu uzreiz" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="nepatiesi" />
+		</Items>
+	</Group>
+</Resources>

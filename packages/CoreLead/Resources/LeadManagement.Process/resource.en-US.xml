@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AttachLeadToProcessScriptTask.Caption" Value="Link lead to process" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Caption" Value="Await sale" />
+			<Item Name="BaseElements.AwaitingSalesSubProcess.Parameters.LeadId.DisplayValue" Value="[#Lead#]" />
+			<Item Name="BaseElements.ConditionalFlowAwaitingSales.Caption" Value="Awaiting sale" />
+			<Item Name="BaseElements.ConditionalFlowDistribution.Caption" Value="Distribution" />
+			<Item Name="BaseElements.ConditionalFlowHandoff.Caption" Value="Handoff to sales" />
+			<Item Name="BaseElements.ConditionalFlowQualification.Caption" Value="Qualification" />
+			<Item Name="BaseElements.DistributionSubProcess.Caption" Value="Distribute" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.CreateReminder.DisplayValue" Value="[#Distribution page.Remind owner#]" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.LeadId.DisplayValue" Value="[#Lead#]" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ResponsibleId.DisplayValue" Value="[#Distribution page.Lead owner#]" />
+			<Item Name="BaseElements.DistributionSubProcess.Parameters.ShowDistributionPage.DisplayValue" Value="[#ShowDistributionPage#]" />
+			<Item Name="BaseElements.ExclusiveGatewayStage.Caption" Value="What stage is lead on?" />
+			<Item Name="BaseElements.HandoffSubProcess.Caption" Value="Proceed to handoff" />
+			<Item Name="BaseElements.HandoffSubProcess.Parameters.LeadId.DisplayValue" Value="[#Lead#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Caption" Value="Qualify" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.ContactId.DisplayValue" Value="[#Qualification page.Qualified as contact#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.CreateAccountOnQualification.DisplayValue" Value="[#Read system settings.First item of resulting collection.Logic value#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountCategory.DisplayValue" Value="[#Read lead data.First item of resulting collection.Category#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountId.DisplayValue" Value="[#Read lead data.First item of resulting collection.Account#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountName.DisplayValue" Value="[#Read lead data.First item of resulting collection.Account name#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAccountName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{85e56029-bf1f-46b8-9293-a6395e7f00f9}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddress.DisplayValue" Value="[#Read lead data.First item of resulting collection.Street#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddress.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{76b846c6-6af5-40c2-9576-5c5dbc0d6200}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAddressType.DisplayValue" Value="[#Read lead data.First item of resulting collection.Address type#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadAnnualRevenue.DisplayValue" Value="[#Read lead data.First item of resulting collection.Annual revenue#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadBusinessPhone.DisplayValue" Value="[#Read lead data.First item of resulting collection.Business phone#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadBusinessPhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{94a3a853-08cb-485f-89f4-182878a5aaeb}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCity.DisplayValue" Value="[#Read lead data.First item of resulting collection.City#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactId.DisplayValue" Value="[#Read lead data.First item of resulting collection.Contact#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactName.DisplayValue" Value="[#Read lead data.First item of resulting collection.Contact name#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadContactName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{865eb25f-3941-423f-a4c0-c7834368a7af}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadCountry.DisplayValue" Value="[#Read lead data.First item of resulting collection.Country#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDear.DisplayValue" Value="[#Read lead data.First item of resulting collection.Salutation#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDear.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{ee7282d6-232b-449f-bf7b-1bd2e1f36a58}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDecisionRole.DisplayValue" Value="[#Read lead data.First item of resulting collection.Role#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadDepartment.DisplayValue" Value="[#Read lead data.First item of resulting collection.Department#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmail.DisplayValue" Value="[#Read lead data.First item of resulting collection.email#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmail.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{fee32d81-7e24-4a34-91c7-3083e4d4938f}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadEmployeesNumber.DisplayValue" Value="[#Read lead data.First item of resulting collection.No. of employees#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFax.DisplayValue" Value="[#Read lead data.First item of resulting collection.Fax#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFax.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{75485248-dedd-4fa5-ace4-787e2d097627}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFullJobTitle.DisplayValue" Value="[#Read lead data.First item of resulting collection.Full job title#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadFullJobTitle.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{4d0cc359-3e5f-481c-b8aa-117ca6b24c06}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadGender.DisplayValue" Value="[#Read lead data.First item of resulting collection.Gender#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadId.DisplayValue" Value="[#Lead#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadIndustry.DisplayValue" Value="[#Read lead data.First item of resulting collection.Industry#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadJob.DisplayValue" Value="[#Read lead data.First item of resulting collection.Job title#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadMobilePhone.DisplayValue" Value="[#Read lead data.First item of resulting collection.Mobile phone#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadMobilePhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{40fef1d9-f9d9-4246-a90f-389e256aacd4}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadOwnership.DisplayValue" Value="[#Read lead data.First item of resulting collection.Business entity#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadRegion.DisplayValue" Value="[#Read lead data.First item of resulting collection.State/province#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadSalutation.DisplayValue" Value="[#Read lead data.First item of resulting collection.Salutation#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadWebsite.DisplayValue" Value="[#Read lead data.First item of resulting collection.Web#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadWebsite.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e753916c-14d1-4213-bb77-9334d5e6bf7f}]#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadZip.DisplayValue" Value="[#Read lead data.First item of resulting collection.ZIP/postal code#]" />
+			<Item Name="BaseElements.QualificationSubProcess.Parameters.LeadZip.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e1f35c38-67f2-4da3-a3f6-d4294aada246}]#]" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Read lead data" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Value" Value="{_isFilter:false,uId:&quot;3c4a8355-d18d-4f27-82a9-47a500f24e39&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,uId:&quot;461017f1-5f29-4fe8-b108-edf0362d067b&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;ae0e45ca-c495-4fe7-a39d-3ab7278e1617&quot;,caption:&quot;Id&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Custom&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false},parameterValues:[{displayValue:&quot;&amp;quot;Lead&amp;quot;&quot;,parameterValue:&quot;\&quot;dcaf025e-49c8-42ea-8f2d-0ffad1fb7e33\&quot;&quot;},{displayValue:&quot;&amp;quot;Lead&amp;quot;&quot;,parameterValue:&quot;\&quot;[IsOwnerSchema:false].[IsSchema:false].[Parameter:{dcaf025e-49c8-42ea-8f2d-0ffad1fb7e33}]\&quot;&quot;}]}}]}" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Value" Value="Id:0:0,LeadName:1:1" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="Caption" Value="Lead management" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Caption" Value="Lead management process" />
+			<Item Name="LaneSets.LeadManagementLaneSet.Lanes.LeadManagementLane.Caption" Value="Lead management" />
+			<Item Name="Parameters.LeadId.Caption" Value="Lead" />
+			<Item Name="Parameters.ShowDistributionPage.Caption" Value="ShowDistributionPage" />
+		</Items>
+	</Group>
+</Resources>

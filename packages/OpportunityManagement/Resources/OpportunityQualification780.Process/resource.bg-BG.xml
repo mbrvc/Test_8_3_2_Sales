@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Подготви презентация" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Подготви презентация" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Подготви презентация" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Обади се на клиента, за да получиш обратна връзка и да се договориш за презентация" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Обади се на клиента: уточни интерес, организирай презентация" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Обади се на клиента: уточни интерес, организирай презентация" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Задай етап на презентация" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Завършенo" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Планирана среща" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Обади се по-късно" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Покажи клиентска страница за обаждания" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Етапът на възможността беше променен, но не и на квалификацията" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Уникален идентификатор на запис" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Въведи детайлите за възможността" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="нула" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Въведи детайлите за възможността" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Въведи детайлите за възможността" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Прочети данните за възможностите" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Етап на възможност, модифициран на Квалификация" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Уникален идентификатор на запис" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Прекрати" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Стартирай процеса на представяне" />
+			<Item Name="Caption" Value="Квалификация v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Пътека 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Пътека 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Отвори незабавно страницата за обаждане на клиента" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="невярно" />
+		</Items>
+	</Group>
+</Resources>

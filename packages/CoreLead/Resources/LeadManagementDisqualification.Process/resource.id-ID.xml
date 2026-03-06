@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="id-ID">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Lead memenuhi syarat sebagai kontak" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Keluarkan lead dari proses manajemen lead" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Tahap lead berubah" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Baca kontak" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Baca lead" />
+			<Item Name="Caption" Value="Diskualifikasi lead" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Diskualifikasi lead" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Pengidentifikasi dari proses kualifikasi" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

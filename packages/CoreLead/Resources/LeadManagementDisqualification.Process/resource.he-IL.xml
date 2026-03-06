@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="he-IL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="הכשרת הפניה כאיש קשר" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="אל תכלול הפניה מתהליך ניהול ההפניה" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="שלב ההפניה השתנה" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="קרא איש קשר" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="קרא הפניה" />
+			<Item Name="Caption" Value="פסילת הפניה" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="פסילת הפניה" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="מזהה תהליך הכשרה" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pt-BR">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="OrderPassportHelper" />
+			<Item Name="LocalizableStrings.CannotSetProductCountMessage.Value" Value="A quantidade de um dos produtos é superior ao do pedido" />
+			<Item Name="LocalizableStrings.CascadeCycleMessage.Value" Value="Não foi possível vincular este passo especificado pois isto irá causar um looping do gráfico" />
+			<Item Name="LocalizableStrings.ValidateOrderProductQuantityErrorMessage.Value" Value="Número incorreto. {0} já está distribuído nos passos do plano de parcelamento do tipo &quot;{1}&quot;" />
+			<Item Name="LocalizableStrings.ValidateTotalAmountPlanErrorMessage.Value" Value="A soma dos valores do campo &quot;Valor previsto&quot; não pode exceder o valor do pedido. O valor máximo é {0}" />
+			<Item Name="LocalizableStrings.ValidateTotalPercentageErrorMessage.Value" Value="A soma dos valores do campo &quot;Percentual, %&quot; não pode exceder 100%. O valor máximo é {0}%" />
+		</Items>
+	</Group>
+</Resources>

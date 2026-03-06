@@ -1,0 +1,21 @@
+﻿{
+  "Descriptor": {
+    "UId": "ac31baee-da21-4a6a-8206-cc9cad5b9385",
+    "PackageVersion": "7.8.0",
+    "Name": "CoreForecast",
+    "ModifiedOnUtc": "\/Date(1732030531000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "34a08715-d94b-478c-887e-dbb951baceeb",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreLead"
+      },
+      {
+        "UId": "613fd913-be03-46ce-909b-f44e4225469e",
+        "PackageVersion": "7.8.0",
+        "Name": "UIv2"
+      }
+    ]
+  }
+}

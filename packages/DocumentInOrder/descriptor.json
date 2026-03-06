@@ -1,0 +1,27 @@
+﻿{
+  "Descriptor": {
+    "UId": "485dbdb7-7852-4259-8f94-04ba05c2f3f1",
+    "PackageVersion": "7.8.0",
+    "Name": "DocumentInOrder",
+    "ModifiedOnUtc": "\/Date(1732030535000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "5812e9d4-35e9-e325-2995-b3e37aaae851",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOrderDocument",
+        "Type": 1
+      },
+      {
+        "UId": "ef11e995-ba92-40e9-9077-1a6fee8d4c35",
+        "PackageVersion": "7.8.0",
+        "Name": "Order"
+      },
+      {
+        "UId": "f0a4df72-c82f-425f-8080-82c120139634",
+        "PackageVersion": "7.8.0",
+        "Name": "Document"
+      }
+    ]
+  }
+}

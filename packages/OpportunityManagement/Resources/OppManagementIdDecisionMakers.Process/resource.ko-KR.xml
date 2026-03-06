@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="단계 수정" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="영업 기회 단계 수정" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="기회 의사 결정자, 영향력 행사자 및 연락처 지정" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. 상세한 의사 결정 맵을 작성합니다. 2. 의사 결정자 목록을 지정하고, 새 연락처가 있으면 추가합니다." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="기회 의사 결정자 지정" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="기회 의사 결정자 지정" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="기회 데이터 읽기" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="ID:0:0, 제목:1:1" />
+			<Item Name="Caption" Value="의사 결정자 식별" />
+			<Item Name="LaneSets.IdDecisionMakers.Caption" Value="의사 결정자 식별" />
+			<Item Name="LaneSets.IdDecisionMakers.Lanes.SalesManager.Caption" Value="판매 대리인" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="현재 기회" />
+			<Item Name="Parameters.MainContact.Caption" Value="기본 연락처" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="단계 수정" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Stadio modificato dal processo" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Non mostrare pagina finale" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="&gt; 0" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Stadio modificato manualmente" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Caption" Value="Leggi numero di attività incomplete" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Parameters.AggregationColumnName.Value" Value="Id" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.ReadCurrentStage.Caption" Value="Leggi i dati dal lookup degli stadi dell'opportunità" />
+			<Item Name="BaseElements.ReadCurrentStage.Parameters.OrderInfo.Value" Value="Id:0:0,Nome:1:1" />
+			<Item Name="BaseElements.ReadNextStage.Caption" Value="Leggi i dati di lookup del prossimo stadio dell'opportunità" />
+			<Item Name="BaseElements.ReadNextStage.Parameters.OrderInfo.Value" Value="Id:0:0,Nome:1:1" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="Leggi dati opportunità" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Value" Value="Titolo:1:1,Id:0:0" />
+			<Item Name="BaseElements.SetNextStageByProcess.Caption" Value="Ricorda prossimo stadio" />
+			<Item Name="BaseElements.SetNextStageByUser.Caption" Value="Ricorda prossimo stadio" />
+			<Item Name="BaseElements.SetNextStageNumber.Caption" Value="Calcola i valori del prossimo stadio" />
+			<Item Name="BaseElements.SetShowEndOfStagePage.Caption" Value="Non mostrare la pagina finale dello stadio" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Caption" Value="Fine stadio" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.CurrentStageId.Caption" Value="Stadio attuale" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.IsStageChangedByUser.Caption" Value="Stadio modificato dall'utente" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.NextStageId.Caption" Value="Prossimo stadio" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.NextStageResult.Caption" Value="Risultato" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.OpportunityId.Caption" Value="Opportunità" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.Title.Value" Value="Fine stadio" />
+			<Item Name="BaseElements.UpdateOpportunityStage.Caption" Value="Modifica stadio opportunità" />
+			<Item Name="BaseElements.UpdateOpportunityStage.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,&quot;ColumnMetaPath&quot;:&quot;797ac352-4979-4d28-906f-82feb6dbc9dc&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{d26c5f94-b96a-4031-8d1a-d32b0b0bd489}].[Parameter:{f3923742-d7d7-43e1-8429-ef222561e1eb}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Stage end.Next stage#]&quot;,&quot;MetaPath&quot;:null,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;ccf7d813-fc83-47ad-be61-8f3b3b98a54f&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="Caption" Value="Fine stadio" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Gruppo 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Corsia 1" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunità attuale" />
+			<Item Name="Parameters.CurrentStage.Caption" Value="Stadio attuale" />
+			<Item Name="Parameters.CurrentStage.DisplayValue" Value="[#Read data from Opportunity stages lookup.First item of the resulting collection.Id#]" />
+			<Item Name="Parameters.DontShowPageEndOfStage.Caption" Value="Non mostrare la pagina finale dello stadio" />
+			<Item Name="Parameters.IsStageChangedByUser.Caption" Value="Stadio modificato dall'utente" />
+			<Item Name="Parameters.NextOpportunityStageNumber.Caption" Value="Numero prossimo stadio" />
+			<Item Name="Parameters.NextStage.Caption" Value="Prossimo stadio" />
+			<Item Name="Parameters.Recommendation.Caption" Value="Raccomandazione" />
+			<Item Name="Parameters.Recommendation.DisplayValue" Value="&quot;Hai completato tutti i passaggi della \&quot;&quot; + [#Read data from opportunity stages lookup.First item of the resulting collection.Name#] + &quot;\&quot;. Selezionare l'azione successiva:&quot;" />
+			<Item Name="Parameters.Recommendation.Value" Value="&quot;Hai completato tutti i passaggi della \&quot;&quot; + [#[IsOwnerSchema:false].[IsSchema:false].[Element:{456fe102-f895-4fd8-8351-a77859dd709e}].[Parameter:{e11d0fd9-aca0-4ee9-b9cf-f8d97c1fc2ba}].[EntityColumn:{736c30a7-c0ec-4fa9-b034-2552b319b633}]#] + &quot;\&quot;. Selezionare l'azione successiva:&quot;" />
+		</Items>
+	</Group>
+</Resources>

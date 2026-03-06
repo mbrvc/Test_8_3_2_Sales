@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Лід кваліфікований як контакт" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Відв'язати лід від процесу управління лідами" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Стадія ліда змінена" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Читати контакт" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Читати лід" />
+			<Item Name="Caption" Value="Дискваліфікація ліда" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Дискваліфікація ліда" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Ідентифікатор процесу кваліфікації" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

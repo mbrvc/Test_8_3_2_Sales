@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="th-TH">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="หน้าแผนการผ่อนชำระ" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="ค่าใน &quot;จำนวนเงินที่แท้จริง&quot; ไม่สามารถเป็นลบ" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="จำนวนเงินไม่สามารถเป็นลบได้" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="ค่าใน &quot;จำนวนที่คาด&quot; ไม่สามารถเป็นลบ" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="การส่งมอบที่คาด หรือการชำระเงินที่คาด. จำนวนเงินคำนวณจากอัตราการสั่งซื้อหรือผลิตภัณฑ์ที่เพิ่มในขั้นตอนแผนการผ่อนชำระ" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="มีการสร้างใบแจ้งหนี้สำหรับการชำระเงิน  คุณต้องการปรับเปลี่ยนข้อมูลใบแจ้งหนี้หรือไม่?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="คุณแน่ใจหรือว่าต้องการยกเลิกใบแจ้งหนี้ และปลดการเชื่อมต่อมันจากแผนการผ่อนชำระ?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="สกุลเงิน" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="อัตราแลกเปลี่ยน" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="วันครบกำหนดการส่งมอบและการชำระเงิน. วันที่ถูกคำนวณโดยอัตโนมัติขึ้นอยู่กับขั้นตอนก่อนหน้าและจำนวนของวันที่ผัดผ่อน  คุณจะต้องกรอกค่าด้วยตนเองตอนเลือกประเภทการผัดผ่อน “วันที่กำหนด”" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="ประเภทการผัดผ่อนที่จะคำนวณวันที่วางแผนของการชำระเงิน หรือส่งมอบ. ค่า “วันที่กำหนด” ถูกใช้ด้วยตนเองสำหรับวันที่วางแผนและจะถูกระบุสำหรับบันทึกแรกในรายละเอียดเสมอ  ประเภทการผัดผ่อน “ผัดผ่อนจากวันที่ครบกำหนด” และ “ผัดผ่อนจากวันที่จริง” ถูกใช้สำหรับการคำนวณวันที่อัตโนมัติ จากที่วางแผนหรือวันที่ตามจริงของการชำระเงินหรือการส่งมอบ  ฟิลด์ [ที่ป้อนก่อนหน้า] จำเป็นเมื่อค่าเหล่านั้นถูกเลือก ถ้าประเภทการผัดผ่อน “ผัดผ่อนจากวันที่จริง”  ไม่มีวันที่จริงระบุในขั้นตอนก่อนหน้า การคำนวณจะทำด้วยวันที่ที่วางแผนของขั้นตอนก่อนหน้า" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="ฟิลด์ &quot;เปอร์เซ็นต์, %&quot; แก้ไขไม่ได้สำหรับการชำระเงินที่มีสินค้า" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="ฟิลด์ &quot;เปอร์เซ็นต์, %&quot; ไม่สามารถแก้ไขไดสำหรับการส่งสินค้า" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="เปอร์เซ็นต์ของการชำระเงินที่วางแผนหรือของการส่งมอบของการสั่งซื้อทั้งหมด ฟิลด์จะถูกกรอกโดยอัตโนมัติด้วยเปอร์เซ็นต์ที่ไม่ถูกจัดสรรระหว่างการส่งมอบและการชำระเงินสำหรับคำสั่งซื้อปัจจุบัน  ผลิตภัณฑ์ที่เพิ่มในช่วงขั้นตอนการส่งมอบและการชำระเงินจะนำไปรวมในการคำนวณ" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="การชำระเงินก่อนหน้าหรือวันที่ส่งที่ใช้ในการคำนวณวันที่วางแผนของการชำระเงินหรือการส่งปัจจุบัน  ฟิลด์นี้จำเป็นถ้าค่า “ผัดผ่อนจากวันที่ครบกำหนด” หรือ “ผัดผ่อนจากวันที่จริง” ถูกระบุในฟิลด์ [ประเภทการผัดผ่อน]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="ผลิตภัณฑ์" />
+		</Items>
+	</Group>
+</Resources>

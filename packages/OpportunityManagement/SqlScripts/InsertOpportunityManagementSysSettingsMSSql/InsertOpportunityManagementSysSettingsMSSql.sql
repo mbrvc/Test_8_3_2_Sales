@@ -1,0 +1,7 @@
+DECLARE @SysSettingsCount int = 0;
+SELECT @SysSettingsCount = Count(Id) FROM SysSettings WHERE Code='StartOppBusinessProcess';
+IF @SysSettingsCount = 0
+BEGIN
+	INSERT [dbo].[SysSettings] ([Id], [ModifiedOn], [CreatedOn], [CreatedById], [ModifiedById], [Name], [ValueTypeName], [IsPersonal], [IsCacheable], [SysFolderId], [Code], [Description], [ProcessListeners], [ReferenceSchemaUId], [IsSSPAvailable]) VALUES (N'5d97b1bc-1120-4a8c-90bb-fddeaf33c5f1', CAST(N'2017-03-26 19:17:08.1730000' AS DateTime2), CAST(N'2014-11-14 14:33:25.2330000' AS DateTime2), NULL, N'410006e1-ca4e-4502-a9ec-e54d922d2c00', N'Run opportunity process', N'Boolean', 0, 1, N'84fc2d26-db38-e011-8617-00155d043204', N'StartOppBusinessProcess', N'', 0, NULL, 0)
+	INSERT [dbo].[SysSettingsValue] ([Id], [ModifiedOn], [CreatedOn], [CreatedById], [ModifiedById], [SysSettingsId], [SysAdminUnitId], [IsDef], [TextValue], [IntegerValue], [FloatValue], [BooleanValue], [DateTimeValue], [GuidValue], [BinaryValue], [Position], [ProcessListeners]) VALUES (N'355d31ea-3d94-4798-8c4f-f55c94147d07', CAST(N'2016-11-14 19:05:57.9130000' AS DateTime2), CAST(N'2014-11-14 14:33:47.2030000' AS DateTime2), NULL, N'410006e1-ca4e-4502-a9ec-e54d922d2c00', N'5d97b1bc-1120-4a8c-90bb-fddeaf33c5f1', N'a29a3ba5-4b0d-de11-9a51-005056c00008', 1, N'', 0, CAST(0.00 AS Decimal(18, 2)), 1, NULL, NULL, 0x, 2147483647, 0)
+END

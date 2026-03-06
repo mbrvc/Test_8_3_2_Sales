@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "ab15509b-d8a5-540c-f02c-8b7857c090c9",
+    "Name": "UIRedirectBlacklist",
+    "ModifiedOnUtc": "\/Date(1679661516000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "49eaf5bc-9be7-4a79-bdde-f4ffba2021c8",
+      "Name": "UIRedirectBlacklist"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "580a8482-bf05-7b71-7e25-0eafd5366a93",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      },
+      {
+        "ColumnUId": "854de376-826c-79fe-b11c-af8bf0254d17",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Url",
+        "DataTypeValueUId": "5ca35f10-a101-4c67-a96a-383da6afacfc"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

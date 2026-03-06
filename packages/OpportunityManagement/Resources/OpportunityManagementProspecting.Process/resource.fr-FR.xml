@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Caption" Value="Autoriser le responsable à modifier le compte" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.Value" Value="[{Id:&quot;dbe40eec-c9dc-429e-ac14-9fa16d721d13&quot;,CanRead:true,CanEdit:true,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Name:&quot;[#Read opportunity data after Selecting Owner.First item of the resulting collection.Owner#]&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{c73b530f-d091-4dd0-8bc2-93c77df9cc20}].[Parameter:{a3c7aa4c-5bfb-430e-a3a3-687286f47c61}].[EntityColumn:{684553a7-a59d-46fa-af4b-fc76e9fe3694}]#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.Value" Value="[]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.Caption" Value="Collaborateur 1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Caption" Value="Autoriser le responsable à voir toutes les opportunités du compte" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.AddRights.Value" Value="[{Id:&quot;cca8554b-caff-492a-969a-6897ff936478&quot;,CanRead:true,CanEdit:false,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Name:&quot;[#Read opportunity data after selecting owner.First item of the resulting collection.Owner#]&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{c73b530f-d091-4dd0-8bc2-93c77df9cc20}].[Parameter:{a3c7aa4c-5bfb-430e-a3a3-687286f47c61}].[EntityColumn:{684553a7-a59d-46fa-af4b-fc76e9fe3694}]#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.DeleteRights.Value" Value="[]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask2.Parameters.Employee1.Caption" Value="Collaborateur 1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Caption" Value="Autoriser le responsable à modifier le contact" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.AddRights.Value" Value="[{Id:&quot;03b2071a-f297-4da2-94d0-c7adea6c61ea&quot;,CanRead:true,CanEdit:true,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Name:&quot;[#Read opportunity data after selecting the owner.First item of resulting collection.Contact#]&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{c73b530f-d091-4dd0-8bc2-93c77df9cc20}].[Parameter:{a3c7aa4c-5bfb-430e-a3a3-687286f47c61}].[EntityColumn:{64a05bfa-350d-4dbf-bfd8-fb579a74f39e}]#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.DeleteRights.Value" Value="[]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask3.Parameters.Employee1.Caption" Value="Collaborateur 1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Caption" Value="Autoriser le responsable à modifier le contact" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.AddRights.Value" Value="[{Id:&quot;996fb730-2c63-4c33-ab6c-73743ef3c310&quot;,CanRead:true,CanEdit:false,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Name:&quot;[#Read opportunity data after selecting the owner.First item of resulting collection.Owner#]&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{c73b530f-d091-4dd0-8bc2-93c77df9cc20}].[Parameter:{a3c7aa4c-5bfb-430e-a3a3-687286f47c61}].[EntityColumn:{684553a7-a59d-46fa-af4b-fc76e9fe3694}]#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.DeleteRights.Value" Value="[]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask4.Parameters.Employee1.Caption" Value="Collaborateur 1" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="&gt; 0" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="= 0" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Le département est renseigné" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Non" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Parc installé" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Etape modifiée" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Affecter un manager" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Affecter l'utilisateur actuel" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="L'étape de l'opportunité a été modifiée" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Affecter un responsable à l'opportunité" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Affecter un responsable à l'opportunité" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Affecter un responsable à l'opportunité" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Voir les données de l'opportunité" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Title:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Voir les données de l'opportunité après avoir sélectionné le responsable" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.ReadDataUserTask3.Caption" Value="Lire les données depuis la table de référence &quot;Direction commerciale&quot;" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.OrderInfo.Value" Value="Name:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadDataUserTask4.Caption" Value="Nombre d'enregistrements dans la table de référence" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.AggregationColumnName.Value" Value="Id" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.OrderInfo.Value" Value="Id:0:0,Name:1:1" />
+			<Item Name="BaseElements.ScriptTask1.Caption" Value="Effacer les données &quot;Lire les données de l'opportunité après sélection du responsable&quot;" />
+			<Item Name="Caption" Value="Qualification" />
+			<Item Name="LaneSets.Prospecting.Caption" Value="Qualification" />
+			<Item Name="LaneSets.Prospecting.Lanes.SalesManager.Caption" Value="Responsable commercial" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Opportunité actuelle" />
+			<Item Name="Parameters.MainContact.Caption" Value="Contact principal" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Etape modifiée" />
+		</Items>
+	</Group>
+</Resources>

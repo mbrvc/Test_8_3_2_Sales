@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Update Partnership Parameter" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ConditionalSequenceFlow7.Caption" Value="PartnershipParamete is not exist" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Set Opportunity" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Set Opportunity" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read opportunity data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Read PartnershipParameter" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.DataSourceFilters.DisplayValue" Value="{&quot;className&quot;:&quot;Terrasoft.FilterGroup&quot;,&quot;serializedFilterEditData&quot;:&quot;{\&quot;className\&quot;:\&quot;Terrasoft.FilterGroup\&quot;,\&quot;items\&quot;:{\&quot;a66cc23b-1c25-408f-8d03-82a4392a78d2\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.InFilter\&quot;,\&quot;filterType\&quot;:4,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ColumnExpression\&quot;,\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;Partnership.Account\&quot;},\&quot;isAggregative\&quot;:false,\&quot;key\&quot;:\&quot;a66cc23b-1c25-408f-8d03-82a4392a78d2\&quot;,\&quot;dataValueType\&quot;:10,\&quot;leftExpressionCaption\&quot;:\&quot;Partnership.Account\&quot;,\&quot;referenceSchemaName\&quot;:\&quot;Account\&quot;,\&quot;rightExpressions\&quot;:[{\&quot;className\&quot;:\&quot;Terrasoft.ParameterExpression\&quot;,\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.Parameter\&quot;,\&quot;dataValueType\&quot;:26,\&quot;value\&quot;:{\&quot;value\&quot;:\&quot;[IsOwnerSchema:false].[IsSchema:false].[Element:{82103c56-4cb8-4ead-bc95-ac240563d0bc}].[Parameter:{23a3985f-4ad7-4538-bf84-c822c411bbf0}].[EntityColumn:{75ad358c-8d9c-4bbb-83d5-2d9f60d3b7c3}]\&quot;,\&quot;displayValue\&quot;:\&quot;Read opportunity data.First item of resulting collection.Partner\&quot;,\&quot;Id\&quot;:\&quot;eca1aba3-7f23-4af0-83f3-5de160c2f502\&quot;}}}]},\&quot;389266ab-4b6b-49b1-8698-fbdc96856253\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.CompareFilter\&quot;,\&quot;filterType\&quot;:1,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ColumnExpression\&quot;,\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;Partnership.IsActive\&quot;},\&quot;isAggregative\&quot;:false,\&quot;key\&quot;:\&quot;389266ab-4b6b-49b1-8698-fbdc96856253\&quot;,\&quot;dataValueType\&quot;:12,\&quot;leftExpressionCaption\&quot;:\&quot;Partnership.Active\&quot;,\&quot;rightExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ParameterExpression\&quot;,\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.Parameter\&quot;,\&quot;dataValueType\&quot;:12,\&quot;value\&quot;:true}}},\&quot;965457c1-8258-4877-bfdb-d392a5667efe\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.InFilter\&quot;,\&quot;filterType\&quot;:4,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ColumnExpression\&quot;,\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;PartnerParamCategory\&quot;},\&quot;isAggregative\&quot;:false,\&quot;key\&quot;:\&quot;965457c1-8258-4877-bfdb-d392a5667efe\&quot;,\&quot;dataValueType\&quot;:10,\&quot;leftExpressionCaption\&quot;:\&quot;Parameter\&quot;,\&quot;referenceSchemaName\&quot;:\&quot;PartnerParamCategory\&quot;,\&quot;rightExpressions\&quot;:[{\&quot;className\&quot;:\&quot;Terrasoft.ParameterExpression\&quot;,\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.Parameter\&quot;,\&quot;dataValueType\&quot;:10,\&quot;value\&quot;:{\&quot;Name\&quot;:\&quot;Opportunity amount\&quot;,\&quot;Id\&quot;:\&quot;21607766-159c-49ec-bd12-5b2bc93c9086\&quot;,\&quot;value\&quot;:\&quot;21607766-159c-49ec-bd12-5b2bc93c9086\&quot;,\&quot;displayValue\&quot;:\&quot;Opportunity amount\&quot;}}}]},\&quot;8d470834-d450-4dde-a962-f90c42b88ef2\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.InFilter\&quot;,\&quot;filterType\&quot;:4,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ColumnExpression\&quot;,\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;PartnershipParameterType\&quot;},\&quot;isAggregative\&quot;:false,\&quot;key\&quot;:\&quot;8d470834-d450-4dde-a962-f90c42b88ef2\&quot;,\&quot;dataValueType\&quot;:10,\&quot;leftExpressionCaption\&quot;:\&quot;Type\&quot;,\&quot;referenceSchemaName\&quot;:\&quot;PartnershipParamType\&quot;,\&quot;rightExpressions\&quot;:[{\&quot;className\&quot;:\&quot;Terrasoft.ParameterExpression\&quot;,\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.Parameter\&quot;,\&quot;dataValueType\&quot;:10,\&quot;value\&quot;:{\&quot;Name\&quot;:\&quot;Current\&quot;,\&quot;Id\&quot;:\&quot;a2b453dd-f6e6-4677-a79f-74aaded40ed6\&quot;,\&quot;value\&quot;:\&quot;a2b453dd-f6e6-4677-a79f-74aaded40ed6\&quot;,\&quot;displayValue\&quot;:\&quot;Current\&quot;}}}]},\&quot;7d798f06-7def-4c20-a895-c25d3c3ec7de\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.InFilter\&quot;,\&quot;filterType\&quot;:4,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ColumnExpression\&quot;,\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;ParameterType\&quot;},\&quot;isAggregative\&quot;:false,\&quot;key\&quot;:\&quot;7d798f06-7def-4c20-a895-c25d3c3ec7de\&quot;,\&quot;dataValueType\&quot;:10,\&quot;leftExpressionCaption\&quot;:\&quot;Kind\&quot;,\&quot;referenceSchemaName\&quot;:\&quot;ParameterType\&quot;,\&quot;rightExpressions\&quot;:[{\&quot;className\&quot;:\&quot;Terrasoft.ParameterExpression\&quot;,\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.Parameter\&quot;,\&quot;dataValueType\&quot;:10,\&quot;value\&quot;:{\&quot;Name\&quot;:\&quot;Obligation\&quot;,\&quot;Id\&quot;:\&quot;40bc2ec9-e399-40e3-b8fa-e0b13bc61bfd\&quot;,\&quot;value\&quot;:\&quot;40bc2ec9-e399-40e3-b8fa-e0b13bc61bfd\&quot;,\&quot;displayValue\&quot;:\&quot;Obligation\&quot;}}}]}},\&quot;logicalOperation\&quot;:0,\&quot;isEnabled\&quot;:true,\&quot;filterType\&quot;:6,\&quot;rootSchemaName\&quot;:\&quot;PartnershipParameter\&quot;,\&quot;key\&quot;:\&quot;\&quot;}&quot;,&quot;dataSourceFilters&quot;:&quot;{\&quot;items\&quot;:{\&quot;a66cc23b-1c25-408f-8d03-82a4392a78d2\&quot;:{\&quot;filterType\&quot;:4,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;Partnership.Account\&quot;},\&quot;rightExpressions\&quot;:[{\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;dataValueType\&quot;:26,\&quot;value\&quot;:{\&quot;value\&quot;:\&quot;[IsOwnerSchema:false].[IsSchema:false].[Element:{82103c56-4cb8-4ead-bc95-ac240563d0bc}].[Parameter:{23a3985f-4ad7-4538-bf84-c822c411bbf0}].[EntityColumn:{75ad358c-8d9c-4bbb-83d5-2d9f60d3b7c3}]\&quot;,\&quot;Id\&quot;:\&quot;eca1aba3-7f23-4af0-83f3-5de160c2f502\&quot;}}}]},\&quot;389266ab-4b6b-49b1-8698-fbdc96856253\&quot;:{\&quot;filterType\&quot;:1,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;Partnership.IsActive\&quot;},\&quot;rightExpression\&quot;:{\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;dataValueType\&quot;:12,\&quot;value\&quot;:true}}},\&quot;965457c1-8258-4877-bfdb-d392a5667efe\&quot;:{\&quot;filterType\&quot;:4,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;PartnerParamCategory\&quot;},\&quot;rightExpressions\&quot;:[{\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;dataValueType\&quot;:10,\&quot;value\&quot;:\&quot;21607766-159c-49ec-bd12-5b2bc93c9086\&quot;}}]},\&quot;8d470834-d450-4dde-a962-f90c42b88ef2\&quot;:{\&quot;filterType\&quot;:4,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;PartnershipParameterType\&quot;},\&quot;rightExpressions\&quot;:[{\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;dataValueType\&quot;:10,\&quot;value\&quot;:\&quot;a2b453dd-f6e6-4677-a79f-74aaded40ed6\&quot;}}]},\&quot;7d798f06-7def-4c20-a895-c25d3c3ec7de\&quot;:{\&quot;filterType\&quot;:4,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;ParameterType\&quot;},\&quot;rightExpressions\&quot;:[{\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;dataValueType\&quot;:10,\&quot;value\&quot;:\&quot;40bc2ec9-e399-40e3-b8fa-e0b13bc61bfd\&quot;}}]}},\&quot;logicalOperation\&quot;:0,\&quot;isEnabled\&quot;:true,\&quot;filterType\&quot;:6,\&quot;rootSchemaName\&quot;:\&quot;PartnershipParameter\&quot;}&quot;}" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.EntityColumnMetaPathes.DisplayValue" Value="ae0e45ca-c495-4fe7-a39d-3ab7278e1617" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.NumberOfRecords.DisplayValue" Value="50" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ReadSomeTopRecords.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadDataUserTask3.Caption" Value="Calculate Opportunity amount" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Partner Opportunity updated" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Unique identifier of record" />
+			<Item Name="BaseElements.StartSignal2.Caption" Value="Partner Opportunity created" />
+			<Item Name="BaseElements.StartSignal2.Parameters.RecordId.Caption" Value="Unique identifier of record" />
+			<Item Name="Caption" Value="Update Opportunity amount parameter in PartnershipParameters" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Parameters.Opportunity.Caption" Value="Opportunity" />
+		</Items>
+	</Group>
+</Resources>

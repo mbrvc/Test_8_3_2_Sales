@@ -1,0 +1,1 @@
+DISABLE TRIGGER [dbo].[TRSysAdminUnitRoot] ON [dbo].[SysAdminUnit];

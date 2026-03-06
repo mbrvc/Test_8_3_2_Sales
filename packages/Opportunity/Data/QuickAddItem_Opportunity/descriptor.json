@@ -1,0 +1,42 @@
+﻿{
+  "Descriptor": {
+    "UId": "70f571ce-bc0f-9d3d-a723-fb4a4430ba89",
+    "Name": "QuickAddItem_Opportunity",
+    "ModifiedOnUtc": "\/Date(1666017418000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "bfb1b574-dfc8-4ee5-9ad2-a7fc8c1f5cdf",
+      "Name": "QuickAddItem"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "bd12ea8e-2bc2-42bf-925a-3ab766cc0b9f",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Position",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "d9954173-2af2-050b-f6b0-999f372996d5",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "EntitySchemaName",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "e8648c9e-cfda-a903-3b1c-47645506a285",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "QuickAddMenuSettings",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

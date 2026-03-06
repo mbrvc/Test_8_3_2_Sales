@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="cs-CZ">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Prepare presentation" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Prepare presentation" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Prepare presentation" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Call customer to receive feedback and agree on presentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Zavolat zákazníkovi: zjistit zájem, domluvit si schůzku" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Zavolat zákazníkovi: zjistit zájem, domluvit si schůzku" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Set stage to Presentation" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Ukončeno" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Meeting scheduled" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Call later" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Show call customer page" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Opportunity stage was modified but not to Qualification" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Id záznamu" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Uveďte podrobnosti příležitosti" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Uveďte podrobnosti příležitosti" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Uveďte podrobnosti příležitosti" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Číst data příležitosti" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Opportunity stage modified to Qualification" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Id záznamu" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Terminate" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Start presentation process" />
+			<Item Name="Caption" Value="Qualification v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="Dráha 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Dráha 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Open call customer page immediately" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="lež" />
+		</Items>
+	</Group>
+</Resources>

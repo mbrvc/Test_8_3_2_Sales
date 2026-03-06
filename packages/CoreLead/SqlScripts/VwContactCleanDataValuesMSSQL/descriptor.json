@@ -1,0 +1,20 @@
+﻿{
+  "SqlScript": {
+    "UId": "4175895a-6fbf-4b8e-ab41-e0357cc0afd6",
+    "Name": "VwContactCleanDataValuesMSSQL",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1525688386000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "1a0329d1-74c1-40a7-bddf-6a4292cd10fc",
+        "Name": "fn_NormalizeString"
+      },
+      {
+        "UId": "0e86dd60-5929-437e-9396-a3e366a29dab",
+        "Name": "fn_NormalizeFullName"
+      }
+    ]
+  }
+}

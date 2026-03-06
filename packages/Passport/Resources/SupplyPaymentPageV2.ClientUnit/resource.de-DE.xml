@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Zahlungsplanseite" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Wert in &quot;Aktueller Betrag&quot; darf nicht negativ sein" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Betrag kann nicht negativ sein" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Wert in &quot;Erwarteter Betrag&quot; darf nicht negativ sein" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Erwartete Lieferung oder Zahlbetrag. Der Betrag wird auf Basis der Bestellrate oder der Produkte, die zum Zahlungsplan hinzugefügt wurden, berechnet" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Eine Rechnung wurde für die Zahlung generiert. Möchten Sie das Rechnungsdatum ändern?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Wollen Sie die Rechnung wirklich stornieren und vom Zahlungsplan entfernen?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Währung" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Wechselkurs" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Fälligkeitsdatum Lieferung und Zahlung. Das Datum wird automatisch berechnet, basierend auf den vorhergenden Schritte und der Verzügerung. Sie müssen den Wert händisch pflegen, wenn als Verzögerungstyp &quot;Festes Datum&quot; gewählt wird" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Verzögerungstyp für Berechnung des Plandatum der Zahlung oder der Lieferung. Der &quot;Fixed Day&quot;-Wert wird manuell gesetzt für das Plandatum und wird immer für den ersten Satz in Details angegeben. Die Typen &quot;Verzögerung für Fälligkeisdatum&quot; und &quot;Verzögerung von aktuellem Datum&quot; werden benutzt für automatische Berechnung des Plandatums oder des aktuellen Datums für Zahlung oder Lieferung" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Das &quot;Prozentsatz, %&quot;-Feld ist für Produktzahlungen nicht editierbar" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Das &quot;Prozentsatz, %&quot;-Feld ist nicht editierbar für die Lieferung" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Die geplante Zahlung oder Lieferung in Prozent der gesamten Bestellung. Das Feld wird automatisch mit dem Prozentsatz, das nicht zwischen Lieferung und Zahlung der aktuellen Bestellung verteilt ist, gefüllt. Während der Lieferung hinzugefügte Produkte oder Zahlungsschritte werden in die Berechnung enbezogen" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Vorheriges Zahlungs- oder Lieferdatum wurde für die Berechnung des geplanten Datum der aktuellen Zahlung oder Lieferung benutzt. Dieses Feld ist notwendig, wenn der &quot;Fälligkeit verzögern&quot;- oder &quot;Von aktuellem Datum verzögern&quot;-Wert im Feld &quot;Verzögerungstyp&quot; angegeben ist" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produkte" />
+		</Items>
+	</Group>
+</Resources>

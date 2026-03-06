@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sq-AL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="Ndrysho të dhënat e klientit të mundshëm - Nevojë e plotësuar" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Caption" Value="Ndrysho të dhënat e klientit të mundshëm - shpërndarja" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Mbyllur me rezultat pozitiv" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Jo" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Po" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Mbyllur me rezultat negativ" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Lexo të dhënat e mundësisë" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Lexo të dhënat e fazës" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Mundësia është mbyllur" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="A është përmbushur nevoja e klientit të mundshëm?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.0899f09b-c748-4fa2-bec9-78da0aa4f481.Caption" Value="Po" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.fb70b35b-100e-48e7-8ed3-5c24cb373651.Caption" Value="Jo" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="&quot;A është plotësuar nevoja e klientit të mundshëm nga mundësia&quot; + [#[IsOwnerSchema:false].[IsSchema:false].[Element:{b83c62d8-6c83-4638-8270-2aa30715adc3}].[Parameter:{d3d56bf1-777a-4bc7-aa00-24988a0b714f}].[EntityColumn:{790563cf-fd14-4d5d-a5fd-b6eddb10d6d3}]#] +&quot;?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="A është përmbushur nevoja e klientit të mundshëm?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="A është përmbushur nevoja e klientit të mundshëm?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Answer selection page for item &quot;Is lead need fulfilled?&quot;" />
+			<Item Name="Caption" Value="Mbyllja e mundësisë" />
+		</Items>
+	</Group>
+</Resources>

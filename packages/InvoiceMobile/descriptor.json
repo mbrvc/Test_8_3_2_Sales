@@ -1,0 +1,21 @@
+﻿{
+  "Descriptor": {
+    "UId": "b3d1f533-9b59-4503-9686-227e48f1030e",
+    "PackageVersion": "7.8.0",
+    "Name": "InvoiceMobile",
+    "ModifiedOnUtc": "\/Date(1732030535000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "7ecd2886-795a-4933-9ffb-5358f353a555",
+        "PackageVersion": "7.8.0",
+        "Name": "Mobile"
+      },
+      {
+        "UId": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+        "PackageVersion": "7.8.0",
+        "Name": "Invoice"
+      }
+    ]
+  }
+}

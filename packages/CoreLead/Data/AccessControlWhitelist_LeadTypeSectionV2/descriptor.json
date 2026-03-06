@@ -1,0 +1,28 @@
+﻿{
+  "Descriptor": {
+    "UId": "fc481523-93c4-4f41-3256-a4728949ec05",
+    "Name": "AccessControlWhitelist_LeadTypeSectionV2",
+    "ModifiedOnUtc": "\/Date(1705332702000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "7ee28945-5f73-43da-96f1-10664573cc0e",
+      "Name": "AccessControlWhitelist"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "63c73dc6-01b8-a691-07af-497374e90181",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Page",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hu-HU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Törlesztőrészlet oldal" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Érték a &quot;Tényleges összeg&quot; nem lehet negatív" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Az összeg nem lehet negatív" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="A &quot;Várható összeg&quot; nem lehet negatív" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Várható szállítási vagy fizetési összeg. Az összeg kiszámítása a rendelési arány vagy a részletfizetési terv lépéséhez hozzáadott termékek alapján történik" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="A fizetésről számla készült. Módosítani szeretné a számla adatait?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Biztosan törölni szeretné a számlát, és leválasztja a részletfizetésről?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Pénznem" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Árfolyam" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Szállítási és fizetési határidő. A dátum automatikusan számítódik az előző lépés és a halasztási napok száma alapján. A „Rögzített dátumú” halasztás típusának kiválasztásakor az értéket kézzel kell kitölteni" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Halasztás típusa a fizetés vagy szállítás tervezett dátumának kiszámításához. A „Rögzített dátum” érték manuálisan kerül felhasználásra a tervezett dátumhoz, és mindig a részlet első rekordjához kerül megadásra. A „Halasztás esedékességtől” és a „Tényleges dátumtól halasztás” halasztási típusok az automatikus dátumszámításra szolgálnak a fizetés vagy szállítás tervezett vagy tényleges időpontjától. Az [Előző bejegyzés] mező kitöltése kötelező, ha ezeket az értékeket kiválasztja. Ha az „Elhalasztás a tényleges dátumtól” halasztás típus nem tartalmaz az előző lépésben megadott tényleges dátumot, akkor a számítás az előző lépés tervezett dátumával történik." />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="A &quot;százalék, %&quot; mező nem szerkeszthető termékeket tartalmazó fizetések esetén" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="A &quot;százalék, %&quot; mező nem szerkeszthető kézbesítéskor" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="A teljes megrendelés tervezett fizetési százaléka vagy szállítási százaléka. A mező automatikusan kitölti azt a százalékot, amely nem oszlik meg az aktuális rendelés szállítása és fizetése között. A szállítási vagy fizetési lépés során hozzáadott termékek beleszámítanak a számításba" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Az aktuális fizetés vagy szállítás tervezett dátumának kiszámításához használt korábbi fizetési vagy szállítási dátum. Ezt a mezőt akkor kell kitölteni, ha a „Halasztás a határidőtől” vagy a „Halasztás az aktuális dátumtól” érték meg van adva a [Halasztás típusa] mezőben." />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Termékek" />
+		</Items>
+	</Group>
+</Resources>

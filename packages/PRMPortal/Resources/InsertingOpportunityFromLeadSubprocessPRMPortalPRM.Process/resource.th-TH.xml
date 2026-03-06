@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="th-TH">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Insert partner opportunity" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="ตัวกรองแหล่งข้อมูล" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="โหมดการเพิ่มบันทึก" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="สร้างค่าของคอลัมน์" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="ไอดีของบันทึกที่สร้าง" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Output created opportunity Id" />
+			<Item Name="BaseElements.InsertOpportunity.Caption" Value="Insert opportunity" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.DataSourceFilters.Caption" Value="ตัวกรองแหล่งข้อมูล" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.EntitySchemaId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.FilterEntitySchemaId.Caption" Value="ออบเจ็กต์" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordAddMode.Caption" Value="โหมดการเพิ่มบันทึก" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordDefValues.Caption" Value="สร้างค่าของคอลัมน์" />
+			<Item Name="BaseElements.InsertOpportunity.Parameters.RecordId.Caption" Value="ไอดีของบันทึกที่สร้าง" />
+			<Item Name="BaseElements.IsPartnerSaleSequenceFlow.Caption" Value="Partner sale" />
+			<Item Name="BaseElements.OutputCreatedOpportunityId.Caption" Value="Output created opportunity Id" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="อ่านข้อมูล lead" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.AggregationColumnName.Caption" Value="ชื่อของคอลัมน์ฟังชั่นรวม" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.CanReadUncommitedData.Caption" Value="อ่านข้อมูลที่ไม่มีข้อผูกมัด" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ConsiderTimeInFilter.Caption" Value="พิจารณาเวลาที่ใช้ในการกรอง" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.DataSourceFilters.Caption" Value="แหล่งข้อมูลของตัวกรอง" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.EntityColumnMetaPathes.Caption" Value="คอลัมน์ที่จะอ่าน" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.FunctionType.Caption" Value="ประเภทฟังชั่นราวม" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.IgnoreDisplayValues.Caption" Value="อย่าอ่านค่าที่แสดงของคอลัมน์การค้นหา" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.NumberOfRecords.Caption" Value="จำนวนของบันทึกที่จะอ่าน" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Caption" Value="ลำดับของคอลัมน์" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ReadSomeTopRecords.Caption" Value="อ่านก่อน" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCompositeObjectList.Caption" Value="การรวบรวมบันทึก" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultCount.Caption" Value="จำนวนของบันทึก" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultDateTimeFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntity.Caption" Value="รายการแรกของคอลเลคชั่นที่ส่งผล" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultEntityCollection.Caption" Value="คอลเลกชั่นที่ส่งผล" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultFloatFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultIntegerFunction.Caption" Value="ผลลัพธ์ของฟั่งชั่น" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultRowsCount.Caption" Value="จำนวนของบันทึกที่อ่านแล้ว" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.ResultType.Caption" Value="ประเภทของผลลัพธ์" />
+			<Item Name="Caption" Value="Inserting opportunity from lead subprocess (PRM)" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="ช่องทาง 1" />
+			<Item Name="NotificationCaption.Caption" Value="คำบรรยายอินสแตนซืกระบวนการ" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#ชื่อกระบวนการ#]" />
+			<Item Name="Parameters.Account.Caption" Value="ลูกค้า (บริษัท)" />
+			<Item Name="Parameters.Budget.Caption" Value="งบประมาณ" />
+			<Item Name="Parameters.Contact.Caption" Value="ผู้ติดต่อ" />
+			<Item Name="Parameters.CreatedOpportunityId.Caption" Value="Created opportunity Id" />
+			<Item Name="Parameters.Description.Caption" Value="คำอธิบาย" />
+			<Item Name="Parameters.DueDate.Caption" Value="ปิดเมื่อ" />
+			<Item Name="Parameters.IsPrimary.Caption" Value="ลูกค้าใหม่" />
+			<Item Name="Parameters.LeadType.Caption" Value="ความจำเป็นของลูกค้า" />
+			<Item Name="Parameters.Name.Caption" Value="ชื่อ" />
+			<Item Name="Parameters.Owner.Caption" Value="เจ้าของ" />
+			<Item Name="Parameters.ResponsibleDepartment.Caption" Value="แผนก" />
+			<Item Name="Parameters.SourceLeadId.Caption" Value="Source Lead Id" />
+		</Items>
+	</Group>
+</Resources>

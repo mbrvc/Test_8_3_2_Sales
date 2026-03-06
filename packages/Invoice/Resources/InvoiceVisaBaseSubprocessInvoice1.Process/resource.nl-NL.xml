@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="nl-NL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="Nieuwe goedkeuring" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="Gegevensbron filters" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="Record toevoegen status" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="Stel kolomwaarden in" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="Record-ID gemaakt" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Goedkeuring verleend" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="Annuleer alle eerdere goedkeuringen" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="Gegevensbron filters" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="Als object voldoet aan de volgende voorwaarden" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="Stel kolomwaarden in" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Toegekende goedkeuring gevonden" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Parameters niet doorgegeven" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Overweeg eerdere goedkeuring" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Fout" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="Vind positieve goedkeuring" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="Naam van de statistische functie column" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="Lees vastgelegde gegevens" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="Houd rekening met tijd in het filter" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="Gegevensbron van filters" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="Te lezen kolommen" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="Aggregate functietype" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="Weergegeven waarden van opzoekkolommen niet lezen" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="Aantal records om te lezen" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="Kolomvolgorde" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="Lees eerst" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="Verzameling van records" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="Aantal records" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="Eerste item van de resulterende collectie" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="Resulterende collectie" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="Functie resultaat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="Aantal records gelezen" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="Soort resultaat" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Specificeer resultaat" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Specificeer resultaat" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Specificeer resultaat" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Specificeer resultaat" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Specificeer resultaat" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Proces start" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Goedkeuring verleend" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="Goedkeuring verleend" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Goedkeuring geannuleerd" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="Goedkeuring geannuleerd" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Goedkeuring geweigerd" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="Goedkeuring geweigerd" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="Caption" Value="Het verkrijgen van goedkeuring voor de factuur" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="Het verkrijgen van goedkeuring voor de factuur" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Invoice.Caption" Value="Factuur" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegeren toegestaan" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Overweeg eerdere goedkeuring" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Doel van de goedkeuring" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Tekeningsbevoegde" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Resultaat" />
+		</Items>
+	</Group>
+</Resources>

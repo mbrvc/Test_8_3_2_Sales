@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sv-SE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Avbetalningsplanssida" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Värdet i &quot;Faktiskt belopp&quot; kan inte vara negativt" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Belopp kan inte vara negativt" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Värdet i &quot;Förväntat belopp&quot; kan inte vara negativt" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Förväntad leverans eller betalningsbelopp. Beloppet beräknas baserat på beställningsfrekvensen eller produkter tillagda i avbetalningsplanssteget" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="En faktura har genererats för betalningen. Vill du ändra fakturadatan?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Vill du verkligen avbryta fakturan och koppla loss den från avbetalningsplanen?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Valuta" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Växelkurs" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Leverans- och förÄrendeodatum. Datumet beräknas automatiskt baserat på föregående steg och antalet uppskovsdagar. Du måste fylla i värdet manuellt om du väljer uppskovstypen &quot;Fast datum”" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Uppskovstyp för att beräkna planerat datum för betalning eller leverans. Värdet “Fast datum” används manuellt för det planerade datumet och anges alltid för den första posten i detaljen. Uppskovstyperna “Skjut upp från förÄrendeodatum” och “Skjut upp från faktiskt datum” används för automatisk datumsberäkning från det planerade eller faktiska datumet för betalningen eller leveransen. Fältet [Previous entry] är obligatoriskt när de värdena väljs. Om uppskovstypen “Skjut upp från faktiskt datum” inte innehåller något faktiskt datum angivet i föregående steg, utförs beräkningen med det planerade datumet för föregående steg" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Fältet &quot;Andel, %&quot; kan inte redigeras för betalningar som innehåller produkter" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Fältet &quot;Andel, %&quot; kan inte redigeras för leverans" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Den planerade procentuella betalningsandelen eller leveransandelen av hela beställningen. Fältet fylls automatiskt med andelen som inte distribueras mellan leveransen och betalningen för aktuell beställning. Produkter som läggs till under leveransen eller betalningssteget ingår i beräkningen" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Föregående betalnings- eller leveransdatum som används för att beräkna planerat datum för aktuell betalning eller leverans. Detta fält är obligatoriskt om värdet &quot;Skjut upp från förÄrendeodatum&quot; eller “Skjut upp från faktiskt datum&quot; är angivet i fältet [Uppskovstyp]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produkter" />
+		</Items>
+	</Group>
+</Resources>

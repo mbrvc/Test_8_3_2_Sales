@@ -1,0 +1,1 @@
+(self.webpackChunkapp_studio_enterprise_forecast=self.webpackChunkapp_studio_enterprise_forecast||[]).push([[5963,8344],{78344:(c,r,e)=>{e.r(r),e.d(r,{coerceObservable:()=>u});var n=e(62278);function u(s){return(0,n.isObservable)(s)?s:(0,n.of)(s)}}}]);

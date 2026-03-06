@@ -1,0 +1,38 @@
+﻿{
+  "Descriptor": {
+    "UId": "23109609-1650-4a4b-aecb-d0974c538074",
+    "PackageVersion": "7.8.0",
+    "Name": "OrderLead",
+    "ModifiedOnUtc": "\/Date(1732030536000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "2a13c6ec-0242-23c4-4011-3e7a3b89d251",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOrderLead",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "34a08715-d94b-478c-887e-dbb951baceeb",
+        "PackageVersion": "7.8.0",
+        "Name": "CoreLead"
+      },
+      {
+        "UId": "5be3998b-c5c3-42bb-a01c-2e4149059a97",
+        "PackageVersion": "7.8.0",
+        "Name": "Base"
+      },
+      {
+        "UId": "dc67ca89-0f24-44fc-8a0d-53169b1dec01",
+        "PackageVersion": "7.8.0",
+        "Name": "WebOrderForm"
+      },
+      {
+        "UId": "ef11e995-ba92-40e9-9077-1a6fee8d4c35",
+        "PackageVersion": "7.8.0",
+        "Name": "Order"
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="fr-FR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Nouvelle approbation" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtres des sources de données" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Objet" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Objet" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Module d'ajout d'enregistrement" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Définir la valeur des colonnes" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Id de l'enregistrement créé" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Approbation accordée" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Annuler toutes les approbations précédentes" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Filtres des sources de données" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Objet" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Si l'objet remplit les conditions suivantes" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Définir la valeur des colonnes" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Les paramètres n'ont pas été passés" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Considérer l'approbation précédente" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="L'approbation a été accordée" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Erreur" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Préciser le résultat" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Préciser le résultat" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Préciser le résultat" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Préciser le résultat" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Préciser le résultat" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Approbation accordée" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="Approbation rejetée" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="Approbation annulée" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Touver un approbation positive" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Nom de la colonne de fonction agrégée" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Lire les données non validées" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Considérez l'heure dans le filtre" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Sources de données des filtres" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Colonnes à lire" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Type fonction Agrégat" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Ne pas lire les valeurs affichées des colonnes de la table de référence" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Nombre d'enregistrements à lire" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Ordre des colonnes" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Lire d'abord" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Ensemble d'enregistrements" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Nombre d'enregistrements" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Résultat de la fonction" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Premier élément de la collection résultante" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Collection résultante" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Résultat de la fonction" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Résultat de la fonction" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Nombre d'enregistrements lus" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Type de résultat" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Démarrage du processus" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Approbation accordée" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Approbation annulée" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Approbation rejetée" />
+			<Item Name="Caption" Value="Commande en cours de validation" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="Obtenir l'approbation de la facture" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="Ligne 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Délégation autorisée" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Considérer l'approbation précédente" />
+			<Item Name="Parameters.Order.Caption" Value="Commande" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Raison de l'approbation" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Approbateur" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Résultat" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Lead đủ điều kiện để xem là một liên hệ" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Bỏ khách hàng tiềm năng ra khỏi quy trình quản lý khách hàng tiềm năng" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Giai đoạn của lead đã thay đổi" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Đọc liên hệ" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Đọc lead" />
+			<Item Name="Caption" Value="Lead không đủ điều kiện" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Lead không đủ điều kiện" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Định danh cho quy trình đáp ứng tiêu chuẩn" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

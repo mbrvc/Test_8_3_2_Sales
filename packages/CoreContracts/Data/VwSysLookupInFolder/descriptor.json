@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "ef565c82-b2fd-4911-8964-6aac6b00e6ca",
+    "Name": "VwSysLookupInFolder",
+    "ModifiedOnUtc": "\/Date(1495616599000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "f7029804-00f9-4f74-aaca-0d9a93921533",
+      "Name": "VwSysLookupInFolder"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "9e46bb69-9788-423c-b7cd-4c624081082d",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Folder",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "b8e82469-336b-4300-8a0a-13bf9799d39d",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "VwSysLookup",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hu-HU">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Kapcsolattartónak minősülő érdeklődő" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Érdeklődő kizárása az érdeklődőkezelési folyamatból" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Az érdeklődő állapota megváltozott" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Névjegy olvasása" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Érdeklődő olvasása" />
+			<Item Name="Caption" Value="Érdeklődő kizárása" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="Érdeklődő kizárása" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="A minősítési folyamat azonosítója" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

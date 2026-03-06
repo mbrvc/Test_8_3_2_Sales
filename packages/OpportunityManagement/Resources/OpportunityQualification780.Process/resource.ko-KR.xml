@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="프리젠테이션 준비" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="프리젠테이션 준비" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="프리젠테이션 준비" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="고객에게 전화를 걸어 피드백을 받고 프레젠테이션에 동의합니다" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="고객과의 전화 : 관심사를 지정하고 프레젠테이션을 준비합니다" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="고객과의 전화 : 관심사를 지정하고 프레젠테이션을 준비합니다" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="스테이지를 프레젠테이션으로 설정" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="완료" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="회의 예정" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="나중에 전화" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="통화 고객 페이지 표시" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="기회 단계가 수정되었지만 자격 단계로 수정되지 않았습니다" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="기회 세부 정보 입력" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="기회 세부 정보 입력" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="기회 세부 정보 입력" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="기회 데이터 읽기" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="기회 단계가 자격 단계로 수정됨" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Record Id" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="종료" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="프레젠테이션 프로세스 시작" />
+			<Item Name="Caption" Value="자격 v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="차선 세트 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="차선1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="통화 고객 페이지 즉시 열기" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="틀린" />
+		</Items>
+	</Group>
+</Resources>

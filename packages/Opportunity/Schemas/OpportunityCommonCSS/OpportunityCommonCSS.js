@@ -1,0 +1,5 @@
+define("OpportunityCommonCss",
+	function() {
+		return {};
+	}
+);

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="hr-HR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Pripremi prezentaciju" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Pripremi prezentaciju" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Pripremi prezentaciju" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Nazovite kupca kako biste dobili povratnu informaciju i dogovorili prezentaciju" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Nazovite kupca: odredite interes, dogovorite prezentaciju" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Nazovite kupca: odredite interes, dogovorite prezentaciju" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Postavi fazu na Prezentacija" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Završeno" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Sastanak zakazan" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Nazovi kasnije" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Prikaži stranicu kupca poziva" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Faza prilike je promijenjena, ali ne u Fazu kvalifikacije" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Id zapisa" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Unesite detalje prilike" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Unesite detalje prilike" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Unesite detalje prilike" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Čitaj podatke o prilikama" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Faza mogućnosti izmijenjena je u kvalifikaciju" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Id zapisa" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Prekinuti" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Započnite proces prezentacije" />
+			<Item Name="Caption" Value="Kvalifikacija v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Traka 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Odmah otvorite stranicu poziva kupcu" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="netočno" />
+		</Items>
+	</Group>
+</Resources>

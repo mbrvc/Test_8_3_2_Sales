@@ -1,0 +1,21 @@
+﻿{
+  "Descriptor": {
+    "UId": "be841e0c-cb39-4f7c-96f7-2f1b50d8b5ee",
+    "PackageVersion": "7.8.0",
+    "Name": "PRMInvoice",
+    "ModifiedOnUtc": "\/Date(1732030536000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "62e2670f-4c32-43aa-bc37-36955a5d8127",
+        "PackageVersion": "7.8.0",
+        "Name": "PRMBase"
+      },
+      {
+        "UId": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+        "PackageVersion": "7.8.0",
+        "Name": "Invoice"
+      }
+    ]
+  }
+}

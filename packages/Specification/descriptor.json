@@ -1,0 +1,27 @@
+﻿{
+  "Descriptor": {
+    "UId": "9d3e9a5a-4f41-4914-9d13-234a68da2aae",
+    "PackageVersion": "7.8.0",
+    "Name": "Specification",
+    "ModifiedOnUtc": "\/Date(1732030537000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "4054de5c-91a4-6d40-7fad-e8dff26ee3a8",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtSpecification",
+        "Type": 1
+      },
+      {
+        "UId": "5be3998b-c5c3-42bb-a01c-2e4149059a97",
+        "PackageVersion": "7.8.0",
+        "Name": "Base"
+      },
+      {
+        "UId": "613fd913-be03-46ce-909b-f44e4225469e",
+        "PackageVersion": "7.8.0",
+        "Name": "UIv2"
+      }
+    ]
+  }
+}

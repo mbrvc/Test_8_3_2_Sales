@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ar-SA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="إعداد ورفع حساب الاقتراح" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="إعداد ورفع حساب الاقتراح" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="إعداد ورفع حساب الاقتراح" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="إعداد مقترح" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="إعداد مقترح" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="إعداد مقترح" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="لا" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="تم إلغاؤها، اكتمل" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="تم إلغاؤها، اكتمل" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="تم  تعديل المرحلة" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="تم تعديل مرحلة الفرصة" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="قراءة البيانات من &quot;شعبة المبيعات&quot; البحث" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Name:1:1" />
+			<Item Name="BaseElements.ReadOpportunityData.Caption" Value="قراءة بيانات الفرص" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow5.Caption" Value="نعم" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="هل حساب الاقتراح مطلوب؟" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;2f2b2cb9-f22b-4966-8f9b-47b437803b07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;ba47c6c2-59c7-48a7-9cb3-82748390f533&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="هل حساب الاقتراح مطلوب؟" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="هل حساب الاقتراح مطلوب؟" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="هل حساب الاقتراح مطلوب؟" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="صفحة لتحديد الإجابة على &quot;هل يتطلب حساب الاقتراح؟&quot; عنصر" />
+			<Item Name="Caption" Value="وضع المقترحات" />
+			<Item Name="LaneSets.PerceptionAnalysis.Caption" Value="وضع المقترحات" />
+			<Item Name="LaneSets.PerceptionAnalysis.Lanes.SalesManager.Caption" Value="مندوب مبيعات" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="الفرصة الحالية" />
+			<Item Name="Parameters.MainContact.Caption" Value="جهة الاتصال الأولية" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="تم  تعديل المرحلة" />
+		</Items>
+	</Group>
+</Resources>

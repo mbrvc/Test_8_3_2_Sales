@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ja-JP">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="分割払いプランページ" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="&quot;実際の金額&quot;の値をマイナスにすることはできません" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="金額は負の値にできません" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="&quot;予想金額&quot;の値をマイナスにすることはできません" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="配達予定または支払い金額。金額は注文率または分割払いプランのステップに追加された商品に基づいて計算されます。" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="支払いのための請求書が生成されました。請求書データを変更しますか？" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="請求書をキャンセルし、割引プランから切断してもよろしいですか？" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="通貨" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="為替レート" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="配送と支払いの期限。 日付は、前のステップと延期日数に基づいて自動的に計算されます。「固定日」の延期タイプを選択する場合は、値を手動で入力する必要があります。" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="支払いまたは配送の予定日を計算するための延期タイプ。「確定日」の値は予定日に手動で使用され、常に詳細の最初のレコードに指定されます。「期日から延期」および「実際の日付から延期」の延期タイプは、支払いまたは配送の予定日または実際の日付から自動的に日付を計算するために使用されます。これらの値が選択されている場合、[前のエントリ] フィールドは必須です。「実際の日付から延期」の延期タイプに、前のステップで指定された実際の日付が含まれていない場合、計算は前のステップの予定日で実行されます。" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="&quot;パーセンテージ、%&quot; フィールドは商品を含む支払いでは編集できません" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="&quot;パーセンテージ、%&quot; フィールドは配信では編集できません" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="注文合計の予定支払い率または配送率。このフィールドには、現在の注文の配送と支払いの間に配布されていないパーセンテージが自動的に入力されます。 配送または支払い段階中に追加された商品は計算に含まれます。" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="前回の支払い・納品日は、現在の支払い・納品の予定日を計算するために使用されます。このフィールドは、[Deferment type]フィールドで「支払期日から延期」または「実際の支払期日から延期」の値が指定されている場合は必須です。" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="製品" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Подзвонити клієнтові: з'ясувати інтерес, домовитися про презентацію" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. З'ясувати потребу і завдання клієнта. 2. З'ясувати термін прийняття рішення (це планова дата закриття). 3. З'ясувати бюджет клієнта. 4. Погодити дату і час презентації. 5. Вказати учасників презентації. 6. Вказати джерело продажу (як клієнт дізнався про нас). 7. Вказати наявність конкурентів." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Подзвонити клієнтові: з'ясувати інтерес, домовитися про презентацію" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Подзвонити клієнтові: з'ясувати інтерес, домовитися про презентацію" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Подзвонити клієнтові: з'ясувати інтерес, домовитися про презентацію" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. З'ясувати потребу і завдання клієнта. 2. З'ясувати термін прийняття рішення (це планова дата закриття). 3. З'ясувати бюджет клієнта. 4. Погодити дату і час презентації. 5. Вказати учасників презентації. 6. Вказати джерело продажу (як клієнт дізнався про нас). 7. Вказати наявність конкурентів." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Подзвонити клієнтові: з'ясувати інтерес, домовитися про презентацію" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Подзвонити клієнтові: з'ясувати інтерес, домовитися про презентацію" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Контакт" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Немає відповіді, передзвонити пізніше" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Передзвонити пізніше, Не вдалося додзвонитися" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Контрагент" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Змінено стадію" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Змінено стадія продажу" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Зібрати інформацію про клієнта з відкритих джерел" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Скласти список ОПР і власників. 2. Знайти статті про ОПР і власників, прикріпити статті на деталь &quot;Посилання&quot;. 3. Знайти профілі ОПР на Facebook, LinkedIn. 4. Знайти статті про розвиток компанії, прикріпити статті на деталь &quot;Посилання&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Зібрати інформацію про клієнта з відкритих джерел" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Зібрати інформацію про клієнта з відкритих джерел" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Зібрати інформацію про клієнта з відкритих джерел" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Скласти список ОПР і власників. 2. Знайти статті про ОПР і власників, прикріпити статті на деталь &quot;Посилання&quot;. 3. Знайти профілі ОПР на Facebook, LinkedIn. 4. Знайти статті про розвиток компанії, прикріпити статті на деталь &quot;Посилання&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Зібрати інформацію про клієнта з відкритих джерел" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Зібрати інформацію про клієнта з відкритих джерел" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Читати дані продажу" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Аналіз потреб" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Аналіз потреб" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Менеджер з продажу" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Поточний продаж" />
+			<Item Name="Parameters.MainContact.Caption" Value="Основний контакт" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Змінено стадію" />
+		</Items>
+	</Group>
+</Resources>

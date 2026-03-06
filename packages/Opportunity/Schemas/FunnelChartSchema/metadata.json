@@ -1,0 +1,63 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+      "A2": "FunnelChartSchema",
+      "A5": "331ebe45-2152-452a-9e4b-d72e7bcbf340",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "3e884542-e958-4f64-b6de-a1b587b3b7e5",
+      "B8": "7.8.0.0",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 2,
+      "HD6": "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.EDIT_VIEW_MODEL_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});",
+      "HD5": [
+        {
+          "UId": "d45072a3-b94e-4a74-96b1-28afa23be178",
+          "A2": "FunnelToFirstStageDataProvider",
+          "A3": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "A4": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "HW1": "0388bf54-8bb0-43c1-848d-93b49d7fa7de",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "5263fd87-c68b-4b81-8075-bd3b2349c60b",
+          "A2": "FunnelByCountDataProvider",
+          "A3": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "A4": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "HW1": "379add8e-70c4-4986-8abb-ecd3f14508dc",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "63143a59-0a63-4599-908c-1ce99ca6b24b",
+          "A2": "FunnelToPreviousStageDataProvider",
+          "A3": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "A4": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "HW1": "6184fb1c-8bb0-4536-9b61-8d1e1e74f4fe",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "986199de-04ad-42db-9aed-28830d3d075e",
+          "A2": "DashboardFunnelEnums",
+          "A3": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "A4": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "HW1": "e18a9f75-b0bd-48b5-b9cd-5d6e5b55b5d0",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "a8f673ab-6179-4130-bc53-749bf75be931",
+          "A2": "MaskHelper",
+          "A3": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "A4": "e50dc00b-3f66-4272-a87d-a5be6a03e6a3",
+          "HW1": "31d9c29b-a4f8-45de-b0eb-19cb8f2ae7c7",
+          "HW2": "ClientUnitSchemaManager"
+        }
+      ],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

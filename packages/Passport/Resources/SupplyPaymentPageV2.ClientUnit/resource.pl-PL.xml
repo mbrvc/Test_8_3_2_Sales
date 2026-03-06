@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pl-PL">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Strona planu ratalnego" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Wartość w &quot;Rzeczywista kwota&quot; nie może być ujemna" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Kwota nie może być ujemna" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Wartość w &quot;Oczekiwana kwota&quot; nie może być ujemna" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Oczekiwana kwota dostawy lub płatności. Kwota jest obliczana na podstawie stawki zamówienia lub produktów dodanych do etapu planu ratalnego" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="Faktura została wygenerowana dla płatności. Czy chcesz zmodyfikować dane faktury?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Czy na pewno chcesz anulować fakturę i odłączyć ją od planu rat?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Waluta" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Współczynnik wymiany" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Termin dostawy i płatności. Data jest obliczana automatycznie na podstawie poprzedniego kroku i liczby dni odroczenia. Musisz ręcznie wprowadzić wartość przy wyborze typu odroczenia „Data fixed”" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Typ odroczenia do obliczenia planowanej daty płatności lub dostawy. Wartość „Data stała” jest używana ręcznie dla planowanej daty i jest zawsze określana dla pierwszego wpisu w szczegółach. Typy odroczenia „Odroczenie od daty wymagalności” i „Odroczenie od daty rzeczywistej” są używane do automatycznego obliczania daty na podstawie planowanej lub rzeczywistej daty płatności lub dostawy. Pole [Poprzedni wpis] jest wymagane, gdy te wartości są wybrane. Jeśli typ odroczenia „Odroczenie od daty rzeczywistej” nie zawiera żadnej rzeczywistej daty określonej w kroku poprzednim, obliczenia są wykonywane według planowanej daty z kroku poprzedniego" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Pole &quot;Procent, %&quot; jest nieedytowalne dla płatności zawierających produkty" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Pole &quot;Procent, %&quot; jest nieedytowalne dla dostawy" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Planowana wartość procentowa płatności lub udział procentowy dostawy w zamówieniu ogółem. Pole automatycznie wypełnia wartość procentową, która nie jest rozdzielona pomiędzy dostawę i płatność za bieżące zamówienie. Produkty dodane podczas etapu dostawy lub płatności są uwzględniane w obliczeniach" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Poprzednia data płatności lub dostawy użyta do obliczenia planowanej daty bieżącej płatności lub dostawy. To pole jest wymagane, jeśli w polu [Typ odroczenia] określono wartość „Odrzuć od terminu płatności” lub „Odrzuć od daty rzeczywistej”" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Produkty" />
+		</Items>
+	</Group>
+</Resources>

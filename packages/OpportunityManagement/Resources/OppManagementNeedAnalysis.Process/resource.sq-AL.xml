@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sq-AL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Thirr klientin: specifiko interesin, planifiko prezantimin" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Specify customer's needs and requirements. 2. Specify timeframe. 3. Specify customer's budget. 4. Specify date and time of presentation. 5. Specify presentation participants. 6. Specify opportunity source. 7. Specify competitors if any." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Thirr klientin: specifiko interesin, planifiko prezantimin" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Thirr klientin: specifiko interesin, planifiko prezantimin" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Thirr klientin: specifiko interesin, planifiko prezantimin" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Specify customer's needs and requirements. 2. Specify timeframe. 3. Specify customer's budget. 4. Specify date and time of presentation. 5. Specify presentation participants. 6. Specify opportunity source. 7. Specify competitors if any." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Thirr klientin: specifiko interesin, planifiko prezantimin" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Thirr klientin: specifiko interesin, planifiko prezantimin" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Kontakt" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Thirr më vonë, Nuk ka përgjigje" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Thirr më vonë, Nuk ka përgjigje" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Subjekti" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Faza u modifikua" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Faza e mundësive u modifikua" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Mblidh informacione rreth klientit nga burime publike" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Krijo një listë vendimmarrësish dhe pronarësh të ndërmarrjeve.&#xA;2. Gjej informacion të vlefshëm rreth vendimmarrësve dhe pronarëve të ndërmarrjeve dhe bashkëlidhe te skeda &quot;Attachments&quot;.&#xA;3. Gjej profilet e vendimmarrësve në rrjetet sociale.&#xA;4. Gjej informacion të vlefshëm rreth historikut të ndërmarrjes dhe bashkëlidhe te skeda &quot;Attachments&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Mblidh informacione rreth klientit nga burime publike" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Mblidh informacione rreth klientit nga burime publike" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Mblidh informacione rreth klientit nga burime publike" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Krijo një listë vendimmarrësish dhe pronarësh të kompanive.&#xA;2. Gjej informacion të vlefshëm rreth vendimmarrësve dhe pronarëve të kompanive dhe bashkëlidhe te skeda &quot;Attachments&quot;.&#xA;3. Gjej profilet e vendimmarrësve në rrjetet sociale.&#xA;4. Gjej informacion të vlefshëm rreth historikut të kompanisë dhe bashkëlidhe te skeda &quot;Attachments&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Mblidh informacione rreth klientit nga burime publike" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Mblidh informacione rreth klientit nga burime publike" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Lexo të dhënat e mundësisë" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Analiza e nevojave" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Analiza e nevojave" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Përfaqësuesi i shitjeve" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Mundësia aktuale" />
+			<Item Name="Parameters.MainContact.Caption" Value="Kontakti parësor" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Faza u modifikua" />
+		</Items>
+	</Group>
+</Resources>

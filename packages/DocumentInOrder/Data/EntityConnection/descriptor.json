@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "011e12d1-600f-428e-8394-beffe93a3d43",
+    "Name": "EntityConnection",
+    "ModifiedOnUtc": "\/Date(1434117514000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "187a8e9a-6f0e-465d-aeb0-9556dfa93b7d",
+      "Name": "EntityConnection"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "2d2a1d06-fa97-4bb5-b37c-6af8782f7a07",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SysEntitySchemaUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "a79438c7-070f-4f50-b9c4-509c94770c82",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ColumnUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

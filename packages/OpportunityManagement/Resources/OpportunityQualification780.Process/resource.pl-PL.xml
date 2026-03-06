@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pl-PL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Przygotuj prezentacje" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Przygotuj prezentacje" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Przygotuj prezentacje" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Zadzwoń do klienta, aby otrzymać opinię i wyrazić zgodę na prezentację" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Zadzwoń do klienta: określ zainteresowanie, zorganizuj prezentację" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Zadzwoń do klienta: określ zainteresowanie, zorganizuj prezentację" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Ustaw etap Prezentacji" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Zakończone" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Spotkanie zaplanowane" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Zadzwoń później" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Pokaż stronę klienta połączenia" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Etap szans został zmodyfikowany, ale nie na Zakwalifikowana" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="ID Rekordu" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Wprowadź szczegóły szansy sprzedaży" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Wprowadź szczegóły szansy sprzedaży" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Wprowadź szczegóły szansy sprzedaży" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Odczyt danych szans sprzedaży" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Szansa sprzedaży została Zakwalifikowana" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="ID Rekordu" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Przerwać" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Rozpocznij proces prezentacji" />
+			<Item Name="Caption" Value="Kwalifikacja v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Pas 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Natychmiast otwórz stronę klienta z wezwaniem" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="fałsz" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,42 @@
+﻿{
+  "Descriptor": {
+    "UId": "b43d6bd6-b1c1-48dd-8013-90400696dd21",
+    "Name": "VwSysSSPEntitySchemaAccessList",
+    "ModifiedOnUtc": "\/Date(1519977444000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "a7982d2c-1ee2-43ce-a6e1-43d6c67c5a51",
+      "Name": "VwSysSSPEntitySchemaAccessList"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "229a3213-ff4e-4e32-a76d-b1098b341659",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "SysSchema",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "317015be-6ee9-410c-9498-b07b82cfb6f3",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "EntitySchemaUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "4fa3d6c4-bcbe-4a4f-b36d-de76dd97e2a9",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "WorkspaceId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

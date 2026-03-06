@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Prepare and upload proposal calculation" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ActivityCategory.DisplayValue" Value="Meeting" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Duration.DisplayValue" Value="60" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.OwnerId.DisplayValue" Value="[#Read data from &quot;Sales division&quot; lookup.First item of resulting collection.Manager#]" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Prepare and upload proposal calculation" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Prepare and upload proposal calculation" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.RemindBefore.DisplayValue" Value="5" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Prepare proposal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Duration.DisplayValue" Value="60" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.OwnerId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Prepare proposal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Prepare proposal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.RemindBefore.DisplayValue" Value="5" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="No" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Canceled, completed" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Canceled, completed" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stage modified" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Opportunity stage modified" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;94a72b9e-d505-4587-803b-619d9ea8a6a9&quot;,name:&quot;FilterEdit&quot;,items:[]}" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Parameters.RecordId.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read data from &quot;Sales division&quot; lookup" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Value" Value="{_isFilter:false,uId:&quot;eed8aa31-d94b-4345-b740-6477c7435963&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;5d8456b4-15e0-4de5-b0e5-afb10f6795c0&quot;,uId:&quot;c3443cf1-111f-456d-9511-b1cc71f5b2b8&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;ae0e45ca-c495-4fe7-a39d-3ab7278e1617&quot;,caption:&quot;Id&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Custom&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false},parameterValues:[{displayValue:&quot;&amp;quot;Read opportunity data.First item of resulting collection.Division&amp;quot;&quot;,parameterValue:&quot;\&quot;a0d5ba33-923f-4031-b6c0-51adad28f67d.bb080e41-77f3-4cde-8f54-28f530986932.15f0f091-e66f-42db-807b-f4c2ad6337b6\&quot;&quot;},{displayValue:&quot;&amp;quot;Read opportunity data.First item of resulting collection.Division&amp;quot;&quot;,parameterValue:&quot;\&quot;[IsOwnerSchema:false].[IsSchema:false].[Element:{a0d5ba33-923f-4031-b6c0-51adad28f67d}].[Parameter:{bb080e41-77f3-4cde-8f54-28f530986932}].[EntityColumn:{15f0f091-e66f-42db-807b-f4c2ad6337b6}]\&quot;&quot;}]}}]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Name:1:1" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadOpportunityData.Caption" Value="Read opportunity data" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.DataSourceFilters.Value" Value="{_isFilter:false,uId:&quot;b937a2aa-2ec1-4186-9571-92af0d65fc07&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,uId:&quot;ef4330b3-1fb8-4d59-b9fd-95649c323fb2&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;ae0e45ca-c495-4fe7-a39d-3ab7278e1617&quot;,caption:&quot;Id&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Custom&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false},parameterValues:[{displayValue:&quot;&amp;quot;Current opportunity&amp;quot;&quot;,parameterValue:&quot;\&quot;d027b201-fbd7-4889-8413-e3656350f7d8\&quot;&quot;},{displayValue:&quot;&amp;quot;Current opportunity&amp;quot;&quot;,parameterValue:&quot;\&quot;[IsOwnerSchema:false].[IsSchema:false].[Parameter:{d027b201-fbd7-4889-8413-e3656350f7d8}]\&quot;&quot;}]}}]}" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.ReadOpportunityData.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.SequenceFlow5.Caption" Value="Yes" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Is proposal calculation required?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;2f2b2cb9-f22b-4966-8f9b-47b437803b07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;ba47c6c2-59c7-48a7-9cb3-82748390f533&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.OwnerId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Is proposal calculation required?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Is proposal calculation required?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Is proposal calculation required?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Page for selecting answer to the &quot;Is proposal calculation required?&quot; item" />
+			<Item Name="Caption" Value="Proposal development" />
+			<Item Name="LaneSets.PerceptionAnalysis.Caption" Value="Proposal development" />
+			<Item Name="LaneSets.PerceptionAnalysis.Lanes.SalesManager.Caption" Value="Sales representative" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Current opportunity" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primary contact" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stage modified" />
+		</Items>
+	</Group>
+</Resources>

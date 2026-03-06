@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="bg-BG">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Страница с разсрочен план" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Стойността в &quot;Действителна сума&quot; не може да бъде отрицателна" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="Сумата не може да бъде отрицателна" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Стойността в &quot;Очаквана сума&quot; не може да бъде отрицателна" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Очаквана сума за доставка или плащане. Сумата се изчислява въз основа на тарифата на поръчката или продуктите, добавени към стъпката на плана на вноски" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="За плащането е генерирана фактура. Искаш ли да промениш данните за фактурата?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Сигурен ли си, че искаш да анулираш фактурата и да я изключиш от разсрочения план?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Валута" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Обменен курс" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Срок на доставка и плащане. Датата се изчислява автоматично въз основа на предходната стъпка и броя на дните на отлагане. Трябва да попълниш стойността ръчно при избор на тип отлагане „Фиксирана дата“" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Тип отлагане за изчисляване на планираната дата на плащане или доставка. Стойността „Фиксирана дата“ се използва ръчно за планираната дата и винаги се посочва за първия запис в детайла. Типовете отлагане „Отлагане от падежа“ и „Отлагане от действителната дата“ се използват за автоматично изчисляване на дата от планираната или действителната дата на плащане или доставка. Полето [Предишен запис] е задължително, когато са избрани тези стойности. Ако типът отлагане „Отлагане от действителната дата“ не съдържа действителна дата, посочена на предишната стъпка, изчислението се извършва с планираната дата на предишната стъпка" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="&quot;Процент, %&quot; полето не може да се редактира за плащания, съдържащи продукти" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="&quot;Процент, %&quot; полето за доставка не подлежи на редакция" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="Планираният процент на плащане или процент на доставка от общата поръчка. Полето се попълва автоматично с процента, който не е разпределен между доставката и плащането за текущата поръчка. Продуктите добавени по време на етапа на доставка или плащане, са включени в изчислението" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Дата на предишно плащане или доставка, използвана за изчисляване на планираната дата на текущото плащане или доставка. Това поле е задължително, ако стойността „Отлагане от падежа“ или „Отлагане от действителната дата“ е указана в полето [Тип отлагане]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Продукти" />
+		</Items>
+	</Group>
+</Resources>

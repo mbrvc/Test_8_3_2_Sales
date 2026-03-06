@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ro-RO">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="Aprobare noua" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="Filtre sursa date" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="Obiect" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="Obiect" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="Inregistreaza modul de adaugare" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="Seteaza valorile coloana" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="Id inregistrare creat" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Aprobare acordata" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="Anuleaza toate aprobarile anterioare" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="Filtre sursa date" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="Obiect" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="Daca obiectul indeplineste urmatoarele conditii" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="Seteaza valorile coloana" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Aprobare acordata identificata" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Parametrii nu au fost aprobati" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Considerati aprobarea anterioara" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Eroare" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="Identifica aprobare pozitiva" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="Nume de coloana functie agregata" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="Citeste date necombinate" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="Luați în considerare timpul în filtru" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="Sursa date pentru filtre" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="Coloane pentru citire" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="Aduna tip functie" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="Nu citi valorile afisate ale coloanelor de respectat" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="Numar de inregistrari de citit" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="Ordine coloane" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="Citeste intai" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="Colecție de înregistrări" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="Numar de inregistrari" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="Primul item al colectiei rezultante" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="Colectia care rezulta" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="Rezultat functie" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="Numar de inregistrari citite" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="Tip de rezultat" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Specificati rezultat" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Demarare proces" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Aprobare acordata" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="Aprobare acordata" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="Id-ul inregistrarii" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Aprobare anulata" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="Aprobare anulata" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="Id-ul inregistrarii" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Aprobare respinsa" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="Aprobare respinsa" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="Id-ul inregistrarii" />
+			<Item Name="Caption" Value="Obtinere aprobare factura" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="Obtinere aprobare factura" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Invoice.Caption" Value="Factura" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegare admisa" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Considerati aprobarea anterioara" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Scop aprobare" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Cel care aproba" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Rezultate" />
+		</Items>
+	</Group>
+</Resources>

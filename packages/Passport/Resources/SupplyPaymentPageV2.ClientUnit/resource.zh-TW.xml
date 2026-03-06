@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="分期付款計劃頁面" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="實際金額」中的值不能為負數" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="金額不能為負數" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="預期金額」中的值不能為負數" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="預計交貨或付款金額。金額根據訂單率或添加到分期計劃步驟的產品計算" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="已產生付款發票。您想修改發票資料嗎？" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="您確定要取消發票並將其與分期付款計劃斷開連接嗎？" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="貨幣" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="匯率" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="交貨和付款到期日。該日期是根據上一步和延期天數自動計算的。選擇“固定日期”延期類型時，您必須手動填寫該值" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="用於計算計劃付款或交貨日期的延期類型。 「固定日期」值手動用於計畫日期，並且始終為詳細資料中的第一筆記錄指定。 「延後到期日」和「延後實際日期」延期類型用於從計畫或實際付款或交貨日期自動計算日期。選擇這些值時，需要 [上一個輸入] 欄位。如果「延遲實際日期」延期類型不包含上一個步驟指定的實際日期，則按照上一個步驟的計畫日期進行計算" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="程式碼遮罩" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="最後號碼" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="對於包含產品的付款，「百分比，%」欄位不可編輯" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="百分比，%&quot; 欄位對於遞送是不可編輯的" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="總訂單的計劃付款百分比或交貨百分比。此欄位會自動填入目前訂單的交貨和付款之間未分配的百分比。在交貨或付款步驟中新增的產品包含在計算中" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="先前的付款或交貨日期用於計算當前付款或交貨的計劃日期。如果在[延期類型]欄位中指定了「延期到期日」或「延期實際日期」值，則需要此欄位" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="產品" />
+		</Items>
+	</Group>
+</Resources>

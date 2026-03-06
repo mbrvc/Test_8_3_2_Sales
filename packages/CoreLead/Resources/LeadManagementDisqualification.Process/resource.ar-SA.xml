@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ar-SA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="عميل مؤهل كجهة اتصال" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="استبعاد القيادة من عملية إدارة العميل المحتمل" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="تم تغيير مرحلة العميل" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="قراءة جهة الاتصال" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="قراءة ما يتعلق بالعميل" />
+			<Item Name="Caption" Value="منع القيادة" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="منع القيادة" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="معرف عملية التاهيل" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

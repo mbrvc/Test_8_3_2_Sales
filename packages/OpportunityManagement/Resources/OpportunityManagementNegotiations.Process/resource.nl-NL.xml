@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="nl-NL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Negotiate a deal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Negotiate a deal" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Negotiate a deal" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Ja" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Geannuleerd, voltooid" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Fase gewijzigd" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Verkoopkans fase gewijzigd modified" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Specify sales tactics and further actions" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Specify sales tactics and further actions" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Specify sales tactics and further actions" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="bespreek verkooptaktiek met de manager" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="bespreek verkooptaktiek met de manager" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="bespreek verkooptaktiek met de manager" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Lees verkoopkans gegevens" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Titel:1:1" />
+			<Item Name="BaseElements.SequenceFlow6.Caption" Value="Nee" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Is discussion with the manager on negotiation tactics required?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value" Value="{&quot;$type&quot;:&quot;System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;795844af-ba17-41de-b58b-4d80c120bc07&quot;,&quot;Name&quot;:&quot;Decision0&quot;,&quot;Caption&quot;:&quot;Yes&quot;,&quot;DefChecked&quot;:true},{&quot;$type&quot;:&quot;System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib&quot;,&quot;Id&quot;:&quot;48033e06-83a0-4656-b6ca-d75243a6907c&quot;,&quot;Name&quot;:&quot;Decision1&quot;,&quot;Caption&quot;:&quot;No&quot;,&quot;DefChecked&quot;:false}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Is discussion with the manager on negotiation tactics required?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Is discussion with the manager on negotiation tactics required?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Is discussion with the manager on negotiation tactics required?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Selectiepagina voor de &quot;Onderhandelingstactieken bespreken met de manager?&quot; item" />
+			<Item Name="Caption" Value="Onderhandelingen" />
+			<Item Name="LaneSets.Negotiations.Caption" Value="Onderhandelingen" />
+			<Item Name="LaneSets.Negotiations.Lanes.SalesManager.Caption" Value="Sales verantwoordelijke" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Huidige verkoopkans" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primair contactpersoon" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Fase gewijzigd" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,51 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ProcessUserTaskSchemaManager",
+      "UId": "c5d7981d-e1a3-42e4-93e7-ced58a337bba",
+      "A2": "StartOpportunityManagementProcessUserTask",
+      "A5": "7f1915c3-7f07-42fa-9d85-bbbe0c864173",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "75b64d44-f646-4025-b2dc-16a7526ff5fd",
+      "B8": "7.8.0.0",
+      "FJ1": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "ec041f05-fa90-43a4-af0d-a50b7cc4263e",
+          "A2": "ProcessSchemaUId",
+          "A3": "c5d7981d-e1a3-42e4-93e7-ced58a337bba",
+          "A4": "c5d7981d-e1a3-42e4-93e7-ced58a337bba",
+          "L1": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "L8": {},
+          "L6": true,
+          "L9": "842e74a2-e737-476c-b3d0-8aa3d5ddd229"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "53b1b56f-772a-4553-b19b-7cb34972c719",
+          "A2": "OpportunityId",
+          "A3": "c5d7981d-e1a3-42e4-93e7-ced58a337bba",
+          "A4": "c5d7981d-e1a3-42e4-93e7-ced58a337bba",
+          "L1": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "L8": {},
+          "L6": true,
+          "L9": "ae46fb87-c02c-4ae8-ad31-a923cdd994cf"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "71c068b3-6887-4bd1-be00-0685a2b7efc7",
+          "A2": "CustomPropertyValues",
+          "A3": "c5d7981d-e1a3-42e4-93e7-ced58a337bba",
+          "A4": "c5d7981d-e1a3-42e4-93e7-ced58a337bba",
+          "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+          "L8": {}
+        }
+      ],
+      "FK1": "ProcessSchemaManager processSchemaManager = UserConnection.ProcessSchemaManager;\nGuid uid = ProcessSchemaUId;\nif (processSchemaManager.FindItemByUId(ProcessSchemaUId) == null) {\n\tuid = ((Select)new Select(UserConnection).Top(1)\n\t\t.Column(\"UId\")\n\t\t.From(\"SysSchema\")\n\t\t.Where(\"Id\").IsEqual(Column.Parameter(ProcessSchemaUId)))\n\t\t.ExecuteScalar<Guid>();\n}\nProcessSchema processSchema = GetProcessSchema(uid);\nif (!processSchema.Enabled) {\n\treturn true;\n}\nDictionary<string, string> nameValueMap = new Dictionary<string, string>();\nif (!string.IsNullOrWhiteSpace(CustomPropertyValues)) {\n\tnameValueMap = Common.Json.Json.Deserialize<Dictionary<string, string>>(CustomPropertyValues);\n}\nnameValueMap[\"OpportunityId\"] = OpportunityId.ToString();\nif (CanUseFlowEngine(processSchema)) {\n\tRunFlowEngineProcess(processSchema, nameValueMap);\n} else {\n\tProcess process = processSchema.CreateProcess(UserConnection);\n\tforeach (KeyValuePair<string, string> keyValuePair in nameValueMap) {\n\t\tvar parameter = processSchema.Parameters.FindByName(keyValuePair.Key);\n\t\tif (parameter  != null){\n\t\t\tvar valueType = parameter.DataValueType.ValueType;\n\t\t\tSystem.ComponentModel.TypeConverter typeConverter = \n\t\t\t\tSystem.ComponentModel.TypeDescriptor.GetConverter(valueType);\n\t\t\tobject value = typeConverter.ConvertFromString(keyValuePair.Value);\n\t\t\tprocess.SetPropertyValue(keyValuePair.Key, value);\n\t\t}\n\t}\n\tprocess.Execute(UserConnection);\n}\nreturn true;",
+      "FK12": "#839DC3",
+      "FK16": true
+    }
+  }
+}

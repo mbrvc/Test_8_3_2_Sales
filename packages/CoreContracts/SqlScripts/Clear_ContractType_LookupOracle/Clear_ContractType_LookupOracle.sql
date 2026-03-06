@@ -1,0 +1,10 @@
+DECLARE
+	LookupId VARCHAR2(38) := '{AA732A7D-AdE1-4AF8-A715-0076BC16F0E0}';
+	LookupInFolderId VARCHAR2(38) := '{7FA66221-5555-4667-8FF4-5D39ECf2A3C2}';
+	CountRow INT:= 0;
+BEGIN
+	DELETE FROM "LookupInFolder" WHERE "Id" = LookupInFolderId;
+	DELETE FROM "Lookup" WHERE "Id" = LookupId;
+	COMMIT;
+END;
+/

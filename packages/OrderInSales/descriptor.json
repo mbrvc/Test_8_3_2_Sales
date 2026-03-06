@@ -1,0 +1,33 @@
+﻿{
+  "Descriptor": {
+    "UId": "b8e3670d-40ce-4674-8aa5-3d4805a5932d",
+    "PackageVersion": "7.8.0",
+    "Name": "OrderInSales",
+    "ModifiedOnUtc": "\/Date(1732030536000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "23109609-1650-4a4b-aecb-d0974c538074",
+        "PackageVersion": "7.8.0",
+        "Name": "OrderLead"
+      },
+      {
+        "UId": "3e884542-e958-4f64-b6de-a1b587b3b7e5",
+        "PackageVersion": "7.8.0",
+        "Name": "Opportunity"
+      },
+      {
+        "UId": "6f1525b3-7da8-0615-da18-21cae4420a1f",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOCMInLeadOppMgmt",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "ef11e995-ba92-40e9-9077-1a6fee8d4c35",
+        "PackageVersion": "7.8.0",
+        "Name": "Order"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+﻿{
+  "Descriptor": {
+    "UId": "918abdf5-9fbf-4cdb-ba2d-beb7a7c3c1af",
+    "PackageVersion": "7.8.0",
+    "Name": "OpportunityInvoice",
+    "ModifiedOnUtc": "\/Date(1732030536000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "3e884542-e958-4f64-b6de-a1b587b3b7e5",
+        "PackageVersion": "7.8.0",
+        "Name": "Opportunity"
+      },
+      {
+        "UId": "dd2f2d3a-4c77-648a-7561-de0191ee3b3e",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtOpportunityInvoice",
+        "Type": 1,
+        "InstallBehavior": 1
+      },
+      {
+        "UId": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+        "PackageVersion": "7.8.0",
+        "Name": "Invoice"
+      }
+    ]
+  }
+}

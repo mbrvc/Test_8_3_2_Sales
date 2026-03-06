@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="pt-BR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Coletar dados para preparação do contrato" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Coletar dados para preparação do contrato" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Coletar dados para preparação do contrato" />
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Preparar o contrato" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Preparar o contrato" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Preparar o contrato" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="Concordar e assinar o contrato com o cliente" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="Concordar e assinar o contrato com o cliente" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="Concordar e assinar o contrato com o cliente" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Fechar a oportunidade com resultado &quot;Ganha&quot;" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,&quot;ColumnMetaPath&quot;:&quot;797ac352-4979-4d28-906f-82feb6dbc9dc&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;DisplayValue&quot;:&quot;[#Lookup.Opportunity stage.Closed won#]&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#Lookup.ccf7d813-fc83-47ad-be61-8f3b3b98a54f.60d5310c-5be6-df11-971b-001d60e938c6#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;ccf7d813-fc83-47ad-be61-8f3b3b98a54f&quot;,&quot;ResourceItemName&quot;:null}},{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,&quot;ColumnMetaPath&quot;:&quot;c8f5d6d7-aa99-4295-ade0-4ff6e840655f&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;DisplayValue&quot;:&quot;[#System variable.Date and time current values#]&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#SysVariable.CurrentDateTime#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;d21e9ef4-c064-4012-b286-fa1a8171da44&quot;,&quot;ReferenceSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Concluído" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Documento requer revisão" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Concluído" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Cancelado" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Concluído" />
+			<Item Name="BaseElements.ConditionalFlow6.Caption" Value="Cancelado" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Estágio modificado" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Estágio da oportunidade modificado" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Ler os dados da oportunidade" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Title:1:1,Id:0:0" />
+			<Item Name="Caption" Value="Contratação" />
+			<Item Name="LaneSets.Contractation.Caption" Value="Contratação" />
+			<Item Name="LaneSets.Contractation.Lanes.SalesManager.Caption" Value="Representante de vendas" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Oportunidade atual" />
+			<Item Name="Parameters.MainContact.Caption" Value="Contato primário" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Estágio modificado" />
+		</Items>
+	</Group>
+</Resources>

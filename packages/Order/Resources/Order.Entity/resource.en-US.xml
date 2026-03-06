@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="EventsProcessSchema.BaseElements.ConditionalFlow1.Caption" Value="Empty number" />
+			<Item Name="EventsProcessSchema.BaseElements.EventSubProcess1.Caption" Value="Order saved" />
+			<Item Name="EventsProcessSchema.BaseElements.EventSubProcess2.Caption" Value="Before saving" />
+			<Item Name="EventsProcessSchema.BaseElements.GenerateNumberUserTask.Caption" Value="Generate ordinal number" />
+			<Item Name="EventsProcessSchema.BaseElements.GenerateNumberUserTask.Parameters.EntitySchema.Caption" Value="EntitySchema" />
+			<Item Name="EventsProcessSchema.BaseElements.GenerateNumberUserTask.Parameters.ResultCode.Caption" Value="ResultCode" />
+			<Item Name="EventsProcessSchema.BaseElements.Init.Caption" Value="Init" />
+			<Item Name="EventsProcessSchema.BaseElements.IntermediateThrowMessage2_04ad275234d14819a5cf2b741119275b.Caption" Value="OrderSaved" />
+			<Item Name="EventsProcessSchema.BaseElements.IntermediateThrowMessageEvent1.Caption" Value="OrderSaving" />
+			<Item Name="EventsProcessSchema.BaseElements.OrderSavedIntermediateThrowMessageEvent1.Caption" Value="OrderSaved" />
+			<Item Name="EventsProcessSchema.BaseElements.OrderSavedStartMessage.Caption" Value="OrderSaved" />
+			<Item Name="EventsProcessSchema.BaseElements.ScriptTask1.Caption" Value="Update product currencies, recalculate product amounts" />
+			<Item Name="EventsProcessSchema.BaseElements.ScriptTask2.Caption" Value="Check if product amounts must be recalculated, update the payment status" />
+			<Item Name="EventsProcessSchema.BaseElements.ScriptTask3.Caption" Value="Set number generation parameters" />
+			<Item Name="EventsProcessSchema.BaseElements.ScriptTask4.Caption" Value="Update number" />
+			<Item Name="EventsProcessSchema.BaseElements.ScriptTask5.Caption" Value="Calculate PrimaryAmount" />
+			<Item Name="EventsProcessSchema.BaseElements.StartMessage1.Caption" Value="OrderSaving" />
+			<Item Name="EventsProcessSchema.BaseElements.StartMessage3_fac02c993d3b476f9b40bee7a657b3ee.Caption" Value="OrderSaving" />
+			<Item Name="EventsProcessSchema.BaseElements.StartMessage4_281f5024435c4ec9a05a2c121240498d.Caption" Value="OrderSaved" />
+			<Item Name="EventsProcessSchema.BaseElements.UpdateRemindings.Caption" Value="Update reminders" />
+			<Item Name="EventsProcessSchema.Caption" Value="Order" />
+			<Item Name="EventsProcessSchema.LaneSets.LaneSet_a286696f7407455793dcca4ddf1574ef.Caption" Value="LaneSet 1" />
+			<Item Name="EventsProcessSchema.LaneSets.LaneSet_a286696f7407455793dcca4ddf1574ef.Lanes.Lane_3fe579a3841d42af83adfec61086ccf2.Caption" Value="Lane 1" />
+			<Item Name="EventsProcessSchema.Parameters.CanGenerateAnniversaryReminding.Caption" Value="CanGenerateAnniversaryReminding" />
+			<Item Name="EventsProcessSchema.Parameters.CanUseDcm.Caption" Value="CanUseDcm" />
+			<Item Name="EventsProcessSchema.Parameters.DcmEntityUtil.Caption" Value="DcmEntityUtil" />
+			<Item Name="EventsProcessSchema.Parameters.EntityChangedColumns.Caption" Value="EntityChangedColumns" />
+			<Item Name="EventsProcessSchema.Parameters.IsProcessModeSave.Caption" Value="IsProcessModeSave" />
+			<Item Name="EventsProcessSchema.Parameters.NeedFinRecalc.Caption" Value="NeedFinRecalc" />
+			<Item Name="EventsProcessSchema.Parameters.NextProcessElementReady.Caption" Value="NextProcessElementReady" />
+			<Item Name="EventsProcessSchema.Parameters.ProcessListeners.Caption" Value="ProcessListeners" />
+			<Item Name="EventsProcessSchema.Parameters.ProcessSchemaListeners.Caption" Value="ProcessSchemaListeners" />
+		</Items>
+	</Group>
+</Resources>

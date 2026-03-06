@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="Thay đổi dữ liệu của khách hàng tiềm năng" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Caption" Value="Thay đổi dữ liệu khách hàng tiềm năng - phân chia" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Đã đóng với kết quả dương" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="KHÔNG" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Đồng ý" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Đã đóng với kết quả âm" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Đọc dữ liệu cơ hội" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Đọc dữ liệu giai đoạn" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Cơ hội đã đóng" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="Nhu cầu của lead đã được đáp ứng chưa?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.0899f09b-c748-4fa2-bec9-78da0aa4f481.Caption" Value="Đồng ý" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.fb70b35b-100e-48e7-8ed3-5c24cb373651.Caption" Value="KHÔNG" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Nhu cầu của Lead được đáp ứng bằng cơ hội không&quot; + [# [IsOwnerSchema: false]. [IsSchema: false]. [Element: {b83c62d8-6c83-4638-8270-2aa30715adc3}]. -24988a0b714f}]. [EntityColumn: {790563cf-fd14-4d5d-a5fd-b6eddb10d6d3}] #] + &quot;?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Nhu cầu của lead đã được đáp ứng chưa?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Nhu cầu của lead đã được đáp ứng chưa?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="Answer selection page for item &quot;Is lead need fulfilled?&quot;" />
+			<Item Name="Caption" Value="Đóng cơ hội" />
+		</Items>
+	</Group>
+</Resources>

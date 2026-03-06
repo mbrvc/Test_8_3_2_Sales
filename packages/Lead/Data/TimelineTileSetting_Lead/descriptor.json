@@ -1,0 +1,42 @@
+﻿{
+  "Descriptor": {
+    "UId": "fe674c45-91d2-40ff-8a15-d4e5df46b1a9",
+    "Name": "TimelineTileSetting_Lead",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "d17a3a86-aa8a-4aea-8c3a-cda031f871bd",
+      "Name": "TimelineTileSetting"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "4adcf165-ec1c-4f2e-854c-462d2d8e6386",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Image",
+        "DataTypeValueUId": "fa6e6e49-b996-475e-a77e-73904e4c5a88"
+      },
+      {
+        "ColumnUId": "918342e9-dcff-4929-87f3-d9b49261f5e3",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Data",
+        "DataTypeValueUId": "b7342b7a-5dde-40de-aa7c-24d2a57b3202"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "f83c3cc5-20ec-402b-94ad-2fb679b7c388",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      }
+    ]
+  }
+}

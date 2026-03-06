@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="nl-NL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Klant bellen: interesse bepalen, presentatie regelen" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Specificeer de behoeften en vereisten van de klant. 2. Specificeer het tijdschema. 3. Specificeer het budget van de klant. 4. Geef de datum en tijd van presentatie op. 5. Specificeer de deelnemers aan de presentatie. 6. Geef de verkoopkansbron op. 7. Specificeer eventuele concurrenten." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Klant bellen: interesse bepalen, presentatie regelen" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Klant bellen: interesse bepalen, presentatie regelen" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Klant bellen: interesse bepalen, presentatie regelen" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Specificeer de behoeften en vereisten van de klant. 2. Specificeer het tijdschema. 3. Specificeer het budget van de klant. 4. Geef de datum en tijd van presentatie op. 5. Specificeer de deelnemers aan de presentatie. 6. Geef de verkoopkansbron op. 7. Specificeer eventuele concurrenten." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Klant bellen: interesse bepalen, presentatie regelen" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Klant bellen: interesse bepalen, presentatie regelen" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Contact" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Bel later, geen antwoord" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Bel later, geen antwoord" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Bedrijf" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Fase gewijzigd" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Verkoopkans fase gewijzigd modified" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Verzamel klantinformatie uit openbare bronnen" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Maak een lijst van beslissers en bedrijfseigenaren.&#xA;2. Vind nuttige informatie over besluitvormers en bedrijfseigenaren en voeg deze toe aan het tabblad &quot;Bijlagen&quot;.&#xA;3. Zoek profielen van beslissers in sociale netwerken.&#xA;4. Vind nuttige informatie over de bedrijfsgeschiedenis en voeg deze toe aan het tabblad &quot;Bijlagen&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Verzamel klantinformatie uit openbare bronnen" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Verzamel klantinformatie uit openbare bronnen" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Verzamel klantinformatie uit openbare bronnen" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Maak een lijst van beslissers en bedrijfseigenaren.&#xA;2. Vind nuttige informatie over besluitvormers en bedrijfseigenaren en voeg deze toe aan het tabblad &quot;Bijlagen&quot;.&#xA;3. Zoek profielen van beslissers in sociale netwerken.&#xA;4. Vind nuttige informatie over de bedrijfsgeschiedenis en voeg deze toe aan het tabblad &quot;Bijlagen&quot;." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Verzamel klantinformatie uit openbare bronnen" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Verzamel klantinformatie uit openbare bronnen" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Lees verkoopkans gegevens" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Titel:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="Behoefte analyse" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="Behoefte analyse" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Sales verantwoordelijke" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Huidige verkoopkans" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primair contactpersoon" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Fase gewijzigd" />
+		</Items>
+	</Group>
+</Resources>

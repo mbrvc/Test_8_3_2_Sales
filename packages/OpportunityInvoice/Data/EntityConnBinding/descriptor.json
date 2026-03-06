@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "6f555838-58dc-4f63-ae36-cba8a6b6db39",
+    "Name": "EntityConnBinding",
+    "ModifiedOnUtc": "\/Date(1430841027000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "cb0d1e59-1166-4bcc-80df-7d2747300fd1",
+      "Name": "EntityConnBinding"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "940f3fba-0b00-4792-be9e-0de8ca4a86e9",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "EntityConnectionParentId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "d8d3579c-43bc-46d9-9638-d392b54bac53",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "EntityConnectionChildId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

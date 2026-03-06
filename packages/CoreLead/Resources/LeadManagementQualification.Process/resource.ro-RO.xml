@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ro-RO">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAccountScriptTask.Caption" Value="Creaza sau actualizeaza cont in functie de rezultatul calificarii" />
+			<Item Name="BaseElements.ChangeContactAccount.Caption" Value="Ataseaza contactul contului" />
+			<Item Name="BaseElements.ChangeContactAccount.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;16be3651-8fe2-4159-8dd0-a803d4683dd3&quot;,&quot;ColumnMetaPath&quot;:&quot;5c6ca10e-1180-4c1e-8a50-55a72ff9bdd4&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{adff468f-5785-4238-a962-2d46a6df9207}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as account#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;25d7c1ab-1de0-4501-b402-02e0e5a72d6e&quot;,&quot;ResourceItemName&quot;:null,&quot;MetaDataCollectionValue&quot;:null}}]}" />
+			<Item Name="BaseElements.ChangeContactScriptTask.Caption" Value="Creaza sau actualizeaza contact in functie de rezultatul calificarii" />
+			<Item Name="BaseElements.ChangeLeadStageDistribution.Caption" Value="Etapa lead- distribuție" />
+			<Item Name="BaseElements.ChangeLeadStageDistribution.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;bc0c2d60-5a3d-4840-aa4e-c60ea776e206&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;DisplayValue&quot;:&quot;[#Lookup.Stage.Distribution#]&quot;,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#Lookup.22341cd1-5b33-4c40-9011-6f7693ef6e44.14cfc644-e3ed-497e-8279-ed4319bb8093#]&quot;,&quot;MetaPath&quot;:null,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;22341cd1-5b33-4c40-9011-6f7693ef6e44&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Da" />
+			<Item Name="BaseElements.ConditionalFlowLeadUndefined.Caption" Value="Nu" />
+			<Item Name="BaseElements.ExclusiveGatewayAccountConnection.Caption" Value="Ataseaza contactul contului?" />
+			<Item Name="BaseElements.ExclusiveGatewayIsLeadSet.Caption" Value="Leadul este specificat?" />
+			<Item Name="BaseElements.ExclusiveGatewayQualifiedAccount.Caption" Value="Contul exista?" />
+			<Item Name="BaseElements.LinkAccountToLead.Caption" Value="Ataseaza contul elementului conducator" />
+			<Item Name="BaseElements.LinkAccountToLead.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;32949ae4-ff13-48f5-9f5d-45a74558ea55&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{adff468f-5785-4238-a962-2d46a6df9207}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as account#]&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;25d7c1ab-1de0-4501-b402-02e0e5a72d6e&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.LinkContactToLead.Caption" Value="Ataseaza contactul elementului conducator" />
+			<Item Name="BaseElements.LinkContactToLead.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;41af89e9-750b-4ebb-8cac-ff39b64841ec&quot;,&quot;ColumnMetaPath&quot;:&quot;ad490d58-054a-4d85-9246-dd8466eb3983&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{21f03e5d-1b78-48dc-9e30-1c86f9161488}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Qualified as contact#]&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;16be3651-8fe2-4159-8dd0-a803d4683dd3&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.QualifiedAccountExistsSequenceFlow.Caption" Value="Da" />
+			<Item Name="BaseElements.QualifiedContactExistsSequenceFlow.Caption" Value="Contactul exista" />
+			<Item Name="BaseElements.ReadLeadData.Caption" Value="Cititi datele conducator" />
+			<Item Name="BaseElements.ReadLeadData.Parameters.OrderInfo.Value" Value="Id:0:0,LeadName:1:1" />
+			<Item Name="BaseElements.ReadSystemSettings.Caption" Value="Citeste setarile de sistem" />
+			<Item Name="BaseElements.ReadSystemSettings.Parameters.OrderInfo.Value" Value="SysSettings:1:1,Id:0:0" />
+			<Item Name="BaseElements.TerminateQualified.Caption" Value="Elementul conducator este calificat" />
+			<Item Name="Caption" Value="Calificare element conducator" />
+			<Item Name="LaneSets.LeadQualificationProcess.Caption" Value="Proces de calificare a elementului conducator" />
+			<Item Name="LaneSets.LeadQualificationProcess.Lanes.LeadQualification.Caption" Value="Calificare element conducator" />
+			<Item Name="Parameters.AccountId.Caption" Value="Calificat drept cont" />
+			<Item Name="Parameters.ContactId.Caption" Value="Calificat drept contact" />
+			<Item Name="Parameters.CreateAccountOnQualification.Caption" Value="Creati cont nou in calificarea conducatoare" />
+			<Item Name="Parameters.CreateAccountOnQualification.DisplayValue" Value="[#Citește setările de sistem.Primul element din colecția rezultată.Valoarea logică#]" />
+			<Item Name="Parameters.LeadAccountCategory.Caption" Value="LeadAccountCategory" />
+			<Item Name="Parameters.LeadAccountCategory.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Categorie#]" />
+			<Item Name="Parameters.LeadAccountId.Caption" Value="LeadAccountId" />
+			<Item Name="Parameters.LeadAccountId.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Account#]" />
+			<Item Name="Parameters.LeadAccountName.Caption" Value="LeadAccountName" />
+			<Item Name="Parameters.LeadAccountName.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Nume Account#]" />
+			<Item Name="Parameters.LeadAccountName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{85e56029-bf1f-46b8-9293-a6395e7f00f9}]#]" />
+			<Item Name="Parameters.LeadAddress.Caption" Value="LeadAddress" />
+			<Item Name="Parameters.LeadAddress.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Stradă#]" />
+			<Item Name="Parameters.LeadAddress.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{76b846c6-6af5-40c2-9576-5c5dbc0d6200}]#]" />
+			<Item Name="Parameters.LeadAddressType.Caption" Value="LeadAddressType" />
+			<Item Name="Parameters.LeadAddressType.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Tip adresă#]" />
+			<Item Name="Parameters.LeadAnnualRevenue.Caption" Value="LeadAnnualRevenue" />
+			<Item Name="Parameters.LeadAnnualRevenue.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Venit anual#]" />
+			<Item Name="Parameters.LeadBusinessPhone.Caption" Value="LeadBusinessPhone" />
+			<Item Name="Parameters.LeadBusinessPhone.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Telefon de business#]" />
+			<Item Name="Parameters.LeadBusinessPhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{94a3a853-08cb-485f-89f4-182878a5aaeb}]#]" />
+			<Item Name="Parameters.LeadCity.Caption" Value="LeadCity" />
+			<Item Name="Parameters.LeadCity.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Oraș#]" />
+			<Item Name="Parameters.LeadContactId.Caption" Value="LeadContactId" />
+			<Item Name="Parameters.LeadContactId.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Contact#]" />
+			<Item Name="Parameters.LeadContactName.Caption" Value="LeadContactName" />
+			<Item Name="Parameters.LeadContactName.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Nume contact#]" />
+			<Item Name="Parameters.LeadContactName.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{865eb25f-3941-423f-a4c0-c7834368a7af}]#]" />
+			<Item Name="Parameters.LeadCountry.Caption" Value="LeadCountry" />
+			<Item Name="Parameters.LeadCountry.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Țară#]" />
+			<Item Name="Parameters.LeadDear.Caption" Value="LeadDear" />
+			<Item Name="Parameters.LeadDear.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Salutare#]" />
+			<Item Name="Parameters.LeadDear.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{ee7282d6-232b-449f-bf7b-1bd2e1f36a58}]#]" />
+			<Item Name="Parameters.LeadDecisionRole.Caption" Value="LeadDecisionRole" />
+			<Item Name="Parameters.LeadDecisionRole.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Rol#]" />
+			<Item Name="Parameters.LeadDepartment.Caption" Value="LeadDepartment" />
+			<Item Name="Parameters.LeadDepartment.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Departament#]" />
+			<Item Name="Parameters.LeadEmail.Caption" Value="LeadEmail" />
+			<Item Name="Parameters.LeadEmail.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.email#]" />
+			<Item Name="Parameters.LeadEmail.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{fee32d81-7e24-4a34-91c7-3083e4d4938f}]#]" />
+			<Item Name="Parameters.LeadEmployeesNumber.Caption" Value="LeadEmployeesNumber" />
+			<Item Name="Parameters.LeadEmployeesNumber.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Nr. de angajați#]" />
+			<Item Name="Parameters.LeadFax.Caption" Value="LeadFax" />
+			<Item Name="Parameters.LeadFax.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Fax#]" />
+			<Item Name="Parameters.LeadFax.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{75485248-dedd-4fa5-ace4-787e2d097627}]#]" />
+			<Item Name="Parameters.LeadFullJobTitle.Caption" Value="LeadFullJobTitle" />
+			<Item Name="Parameters.LeadFullJobTitle.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Titlu job#]" />
+			<Item Name="Parameters.LeadFullJobTitle.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{4d0cc359-3e5f-481c-b8aa-117ca6b24c06}]#]" />
+			<Item Name="Parameters.LeadGender.Caption" Value="LeadGender" />
+			<Item Name="Parameters.LeadGender.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Gen#]" />
+			<Item Name="Parameters.LeadId.Caption" Value="Conducator" />
+			<Item Name="Parameters.LeadIndustry.Caption" Value="LeadIndustry" />
+			<Item Name="Parameters.LeadIndustry.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Industrie#]" />
+			<Item Name="Parameters.LeadJob.Caption" Value="LeadJob" />
+			<Item Name="Parameters.LeadJob.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Titlu job#]" />
+			<Item Name="Parameters.LeadMobilePhone.Caption" Value="LeadMobilePhone" />
+			<Item Name="Parameters.LeadMobilePhone.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Telefon mobil#]" />
+			<Item Name="Parameters.LeadMobilePhone.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{40fef1d9-f9d9-4246-a90f-389e256aacd4}]#]" />
+			<Item Name="Parameters.LeadOwnership.Caption" Value="LeadOwnership" />
+			<Item Name="Parameters.LeadOwnership.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Entitate business#]" />
+			<Item Name="Parameters.LeadRegion.Caption" Value="LeadRegion" />
+			<Item Name="Parameters.LeadRegion.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Stat/provincie#]" />
+			<Item Name="Parameters.LeadSalutation.Caption" Value="LeadSalutation" />
+			<Item Name="Parameters.LeadSalutation.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Salutare#]" />
+			<Item Name="Parameters.LeadWebsite.Caption" Value="LeadWebsite" />
+			<Item Name="Parameters.LeadWebsite.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.Web#]" />
+			<Item Name="Parameters.LeadWebsite.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e753916c-14d1-4213-bb77-9334d5e6bf7f}]#]" />
+			<Item Name="Parameters.LeadZip.Caption" Value="LeadZip" />
+			<Item Name="Parameters.LeadZip.DisplayValue" Value="[#Citire date lead.Primul element din colecția rezultată.ZIP/cod poștal#]" />
+			<Item Name="Parameters.LeadZip.Value" Value="[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8bf25d2e-0f4c-4ed1-b885-635952f9e063}].[Parameter:{724a8768-9516-4d2c-aa88-41a1bb2d5e37}].[EntityColumn:{e1f35c38-67f2-4da3-a3f6-d4294aada246}]#]" />
+		</Items>
+	</Group>
+</Resources>

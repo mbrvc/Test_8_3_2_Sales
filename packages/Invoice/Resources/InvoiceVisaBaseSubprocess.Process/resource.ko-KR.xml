@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="신규승인" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,&quot;ColumnMetaPath&quot;:&quot;a77a54ba-d2b3-4ddb-b195-2c2d14a375b6&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;DisplayValue&quot;:&quot;[#Invoice#]&quot;,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{3a0d5732-da62-4c3b-a064-34320b6b3b70}]#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;bfb313dd-bb55-4e1b-8e42-3d346e0da7c5&quot;,&quot;ResourceItemName&quot;:null}},{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,&quot;ColumnMetaPath&quot;:&quot;f33a75e0-7ed4-4b06-a410-b9e9323645b1&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;DisplayValue&quot;:&quot;[#Approver#]&quot;,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{c77907f0-2c9c-4bf7-8e77-d9e1cf50c135}]#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c&quot;,&quot;ResourceItemName&quot;:null}},{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,&quot;ColumnMetaPath&quot;:&quot;c282c824-7aa1-44b4-b8f0-dca0fe3d8b4b&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;DisplayValue&quot;:&quot;[#Approval objective#]&quot;,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{50d952fa-4e0b-414d-a1d6-444068fea4a1}]#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd&quot;,&quot;ReferenceSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;ResourceItemName&quot;:null}},{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,&quot;ColumnMetaPath&quot;:&quot;7d4534be-4800-4793-b848-6771da492076&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;DisplayValue&quot;:&quot;[#Delegation permitted#]&quot;,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{3cafec33-e6b4-4fdf-b420-5fa70f8373c2}]#]&quot;,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;90b65bf8-0ffc-4141-8779-2420877af907&quot;,&quot;ReferenceSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="승인됨" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="이전 모든 승인 취소" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ec034d19-5185-497d-9066-29f2973037f1&quot;,&quot;ColumnMetaPath&quot;:&quot;c7d206aa-401c-4095-ba43-757c8f1914e9&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;DisplayValue&quot;:&quot;true&quot;,&quot;MetaPath&quot;:null,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Value&quot;:&quot;true&quot;,&quot;Source&quot;:3,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;90b65bf8-0ffc-4141-8779-2420877af907&quot;,&quot;ReferenceSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="승인된 승인이 발견되었습니다" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="매개 변수가 전달되지 않음" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="이전 승인 고려" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="실수" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="긍정적인 승인 찾기" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Value" Value="ID" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Value" Value="목표:1:1, Id:0:0" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="결과 지정" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="프로세스 시작" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="승인됨" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="승인됨" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="레코드 ID" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="승인이 취소되었습니다" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="승인이 취소되었습니다" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="레코드 ID" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="승인 거부됨" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="승인 거부됨" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="레코드 ID" />
+			<Item Name="Caption" Value="송장 승인 받는 중" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="송장 승인 받는 중" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="Parameters.Invoice.Caption" Value="청구서" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="위임 허용됨" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="이전 승인 고려" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="승인목적" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="승인자" />
+			<Item Name="Parameters.VisaResult.Caption" Value="결과" />
+		</Items>
+	</Group>
+</Resources>

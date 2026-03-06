@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="tr-TR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddDataUserTask1.Caption" Value="Yeni onay" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Veri kaynağı filtreleri" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.EntitySchemaId.Caption" Value="Nesne" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.FilterEntitySchemaId.Caption" Value="Nesne" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordAddMode.Caption" Value="Kayıt ekleme modu" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordDefValues.Caption" Value="Sütün değerlerini belirle" />
+			<Item Name="BaseElements.AddDataUserTask1.Parameters.RecordId.Caption" Value="Kayıt numarası oluşturuldu" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Approval granted" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Önceki tüm onayları iptal edin" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Veri kaynağı filtreleri" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Nesne" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Eğer obje ilerideki kondisyonları sağlarsa" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Sütün değerlerini belirle" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Parameters not passed" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Önceki onayı düşünün" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Onay bulundu" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Hata" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Sonuç belirtin" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Sonuç belirtin" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Sonuç belirtin" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Sonuç belirtin" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Sonuç belirtin" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Onay verildi" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent2.Caption" Value="Onay reddedildi" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent3.Caption" Value="Onay iptal edildi" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Olumlu onay bulun" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Toplam işlev sütununun adı" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Taahhüt edilmemiş verileri oku" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Filtredeki zamanı göz önünde bulundurun" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Veri kaynaklarının filtreleri" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Okunacak sütun sayısı" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Toplu işlev türü" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Arama sütunlarının görüntülenen değerlerini okumayın" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Okunacak kayıt sayısı" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Okunacak sütun sayısı" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Önce oku" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Kayıtların koleksiyonu" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Kayıtların sayısı" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Fonksiyon sonucu" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Ortaya çıkan koleksiyonun ilk öğesi" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Sonuçlanan koleksiyon" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Fonksiyon sonucu" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Fonksiyon sonucu" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Okunan Kayıt sayısı" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Sonuç tipi" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Süreç başlangıcı" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Onay verildi" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Onay iptal edildi" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Onay reddedildi" />
+			<Item Name="Caption" Value="Sipariş onayları" />
+			<Item Name="LaneSets.OrderVisa.Caption" Value="Fatura Onayı Almak" />
+			<Item Name="LaneSets.OrderVisa.Lanes.Lane1.Caption" Value="Şerit 1" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[ÖzellikDeğeri:Başlık]#]" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Delegasyon İzin Verildi" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Önceki onayı düşünün" />
+			<Item Name="Parameters.Order.Caption" Value="Sipariş" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Görev" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Onaylayıcı" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Sonuç" />
+		</Items>
+	</Group>
+</Resources>

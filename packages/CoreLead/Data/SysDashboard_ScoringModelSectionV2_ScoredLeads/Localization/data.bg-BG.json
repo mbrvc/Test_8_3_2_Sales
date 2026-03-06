@@ -1,0 +1,23 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "ColumnName": "Id",
+          "Value": "df9e8b2a-81df-44fa-b9c0-14f82f7350ad"
+        },
+        {
+          "SchemaColumnUId": "a215f575-7283-41bd-8852-b2415a935051",
+          "ColumnName": "Caption",
+          "Value": "Анализ на точкуването"
+        },
+        {
+          "SchemaColumnUId": "551ce105-25dc-4a76-b318-cf37635e88c3",
+          "ColumnName": "Items",
+          "Value": "{\"Indicator0d4096a22eeb\":{\"parameters\":{\"caption\":\"Брой отбелязани нужди\",\"sectionBindingColumn\":null,\"sectionId\":\"5e00c0e0-9427-451a-9e0f-38e9d6d9e3a5\",\"entitySchemaName\":\"Lead\",\"filterData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"f5310f31-bf37-4fa8-ab5a-d0f9496eefa3\\\":{\\\"className\\\":\\\"Terrasoft.CompareFilter\\\",\\\"filterType\\\":1,\\\"comparisonType\\\":7,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Score\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"f5310f31-bf37-4fa8-ab5a-d0f9496eefa3\\\",\\\"dataValueType\\\":5,\\\"leftExpressionCaption\\\":\\\"Score\\\",\\\"rightExpression\\\":{\\\"className\\\":\\\"Terrasoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"Terrasoft.Parameter\\\",\\\"dataValueType\\\":5,\\\"value\\\":0}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Lead\\\",\\\"key\\\":\\\"\\\"}\",\"aggregationType\":1,\"columnName\":null,\"style\":\"widget-blue\",\"fontStyle\":\"default-indicator-font-size\",\"format\":{\"textDecorator\":\"{0}\",\"type\":4,\"decimalPrecision\":0}},\"widgetType\":\"Indicator\"}}"
+        }
+      ]
+    }
+  ]
+}

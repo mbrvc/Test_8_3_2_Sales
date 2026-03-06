@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="nl-NL">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Lead gekwalificeerd als contact" />
+			<Item Name="BaseElements.DetachLeadScriptTask.Caption" Value="Lead uitsluiten van lead management proces" />
+			<Item Name="BaseElements.LeadStageChangedStartSignal.Caption" Value="Lead fase gewijzigd" />
+			<Item Name="BaseElements.ReadContactDataUserTask.Caption" Value="Lees contact" />
+			<Item Name="BaseElements.ReadLeadDataUserTask.Caption" Value="Lees lead" />
+			<Item Name="Caption" Value="lead diskwalificatie" />
+			<Item Name="LaneSets.MainLaneSet.Caption" Value="lead diskwalificatie" />
+			<Item Name="Parameters.QualificationProcessId.Caption" Value="Identifier van het kwalificatieproces" />
+			<Item Name="Parameters.QualificationProcessId.DisplayValue" Value="[#Read lead.First item of resulting collection.QualificationProcessId#]" />
+		</Items>
+	</Group>
+</Resources>

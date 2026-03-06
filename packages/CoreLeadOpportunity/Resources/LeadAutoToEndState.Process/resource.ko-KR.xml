@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="리드 데이터 변경 - 요구 사항 충족" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Caption" Value="리드 데이터 변경 - 분포" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="결과가 긍정적이면서 닫힘" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="아니요" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="예" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="음의 결과로 닫힘" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="기회 데이터 읽기" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="단계 데이터 읽기" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="영업 기회가 종료되었습니다." />
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="리드의 요구 사항이 충족되었는가?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.0899f09b-c748-4fa2-bec9-78da0aa4f481.Caption" Value="예" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.fb70b35b-100e-48e7-8ed3-5c24cb373651.Caption" Value="아니요" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="&quot;기회에 의해 리드 요구사항이 충족되는지 여부&quot; + [#[IsOwnerSchema:false].[IsSchema:false].[Element:{b83c62d8-6c83-4638-8270-2aa30715adc3}].[Parameter:{d3d56bf1-777a-4bc7-aa00-24988a0b714f}].[EntityColumn:{790563cf-fd14-4d5d-a5fd-b6eddb10d6d3}]#] +&quot;?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="리드의 요구 사항이 충족되었는가?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="리드의 요구 사항이 충족되었는가?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Value" Value="항목 &quot;에 대한 답변 선택 페이지납이 필요합니까?&quot;" />
+			<Item Name="Caption" Value="기회마감" />
+		</Items>
+	</Group>
+</Resources>

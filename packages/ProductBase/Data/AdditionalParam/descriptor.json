@@ -1,0 +1,42 @@
+﻿{
+  "Descriptor": {
+    "UId": "4fc567c9-dd19-48f4-8370-5f2718323574",
+    "Name": "AdditionalParam",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "d066f42d-ebdf-4672-b739-e506edba751b",
+      "Name": "AdditionalParam"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "d46b7714-0da0-4977-9f70-84c67f8793dc",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SubjectSchemaUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "eebe8b0c-7eb9-4fa0-97dc-03f64aa07e7e",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ColumnCaption",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "fcf623a4-5a83-4315-82f5-c4a69e0846af",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SubjectColumnUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

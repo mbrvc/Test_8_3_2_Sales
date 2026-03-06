@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="OrderPassportHelper" />
+			<Item Name="LocalizableStrings.CannotSetProductCountMessage.Value" Value="Для одного из продуктов количество больше чем в заказе" />
+			<Item Name="LocalizableStrings.CascadeCycleMessage.Value" Value="Невозможно привязать указанный шаг, так как это приведёт к зацикливанию графика" />
+			<Item Name="LocalizableStrings.ValidateOrderProductQuantityErrorMessage.Value" Value="Неверное количество. {0} уже распределено по шагам графика поставок и оплат с типом &quot;{1}&quot;" />
+			<Item Name="LocalizableStrings.ValidateTotalAmountPlanErrorMessage.Value" Value="Суммарное значение полей &quot;Сумма план&quot; в оплатах не может превышать сумму заказа. Максимальное доступное значение - {0}" />
+			<Item Name="LocalizableStrings.ValidateTotalPercentageErrorMessage.Value" Value="Суммарное значение полей &quot;Доля, %&quot; в оплатах не может превышать 100%. Максимальное доступное значение - {0}%" />
+		</Items>
+	</Group>
+</Resources>

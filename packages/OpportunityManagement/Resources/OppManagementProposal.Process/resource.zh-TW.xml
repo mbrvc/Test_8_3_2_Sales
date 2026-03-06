@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="zh-TW">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="準備提交提案的資料" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Value" Value="檢查所有材料是否準備就： 1.簡報。 2.講義。 3.名片。 4.印刷品。" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="準備提交提案的資料" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="準備提交提案的資料" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="提交提案" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="提交提案" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="提交提案" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="已取消，已完成" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="已完成、已取消" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="改期" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="階段修改" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="機會階段已修改" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="與經理討論銷售策略" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="與經理討論銷售策略" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="與經理討論銷售策略" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="讀取機會資料" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="提案提交" />
+			<Item Name="LaneSets.Proposal.Caption" Value="提案提交" />
+			<Item Name="LaneSets.Proposal.Lanes.SalesManager.Caption" Value="銷售代表" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="當前機會" />
+			<Item Name="Parameters.MainContact.Caption" Value="主要聯絡人" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="階段修改" />
+		</Items>
+	</Group>
+</Resources>

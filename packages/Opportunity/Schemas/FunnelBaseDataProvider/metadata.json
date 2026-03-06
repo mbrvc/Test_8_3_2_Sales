@@ -1,0 +1,91 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+      "A2": "FunnelBaseDataProvider",
+      "A5": "331ebe45-2152-452a-9e4b-d72e7bcbf340",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "b0ad1d71-9186-424d-b477-a972c0902a6c",
+          "A2": "Amount",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A5": "331ebe45-2152-452a-9e4b-d72e7bcbf340"
+        },
+        {
+          "UId": "de178357-3219-4bae-bfd6-b61e0445fdf3",
+          "A2": "Count",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A5": "331ebe45-2152-452a-9e4b-d72e7bcbf340"
+        },
+        {
+          "UId": "11029dbb-c609-423a-b091-f731b3c09c8c",
+          "A2": "NoData",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A5": "331ebe45-2152-452a-9e4b-d72e7bcbf340"
+        },
+        {
+          "UId": "bcf1443f-26b9-4fc4-867a-ecc4b054ee0a",
+          "A2": "Conversion",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A5": "331ebe45-2152-452a-9e4b-d72e7bcbf340"
+        },
+        {
+          "UId": "54ec40a8-3259-43a1-ba8a-46653eefc800",
+          "A2": "CntOpportunity",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A5": "331ebe45-2152-452a-9e4b-d72e7bcbf340"
+        }
+      ],
+      "B3": [],
+      "B6": "3e884542-e958-4f64-b6de-a1b587b3b7e5",
+      "B8": "7.8.0.0",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 2,
+      "HD6": "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.EDIT_VIEW_MODEL_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});",
+      "HD5": [
+        {
+          "UId": "7561b02c-0918-4509-bb8d-6491804eecfc",
+          "A2": "ChartDrillDownProvider",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "HW1": "d8193229-1db2-4da0-8a7d-65e9bd3b016c",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "32eb4182-d179-480f-9f39-b39776a6e513",
+          "A2": "DashboardEnums",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "HW1": "bc799ddf-5b9e-408e-8414-69bb91a8af1e",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "5f02d0df-f5ec-45f2-8863-e54726250f31",
+          "A2": "ChartModuleHelper",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "HW1": "e5c52dde-b20b-4c6e-ab6d-475f388493ae",
+          "HW2": "ClientUnitSchemaManager"
+        },
+        {
+          "UId": "7a8c4dc9-855b-4dd9-b08a-c73ba6f05d3b",
+          "A2": "DashboardFunnelEnums",
+          "A3": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "A4": "fe3d1f50-c4cd-4a5a-a8d7-edb6b26a343d",
+          "HW1": "e18a9f75-b0bd-48b5-b9cd-5d6e5b55b5d0",
+          "HW2": "ClientUnitSchemaManager"
+        }
+      ],
+      "HD7": [],
+      "HD8": [],
+      "HD11": []
+    }
+  }
+}

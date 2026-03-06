@@ -1,0 +1,2 @@
+delete FROM [SysModule]
+	where Id = '3AFD77D6-F47F-4F92-96A0-73ABC1012A66'

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="sv-SE">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask2.Caption" Value="Förbered presentation" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.DisplayValue" Value="Förbered presentation" />
+			<Item Name="BaseElements.ActivityUserTask2.Parameters.Recommendation.Value" Value="Förbered presentation" />
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Ring kund för att ta emot feedback och komma överens om presentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Ring kund: ange intresse, arrangera presentation" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Ring kund: ange intresse, arrangera presentation" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Ställ in fas till presentation" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Slutförd" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Möte har schemalagts" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="Ring senare" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Visa kundsamtalssida" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Caption" Value="Möjlighetsfas ändrades men inte till Kvalificering" />
+			<Item Name="BaseElements.IntermediateCatchSignal1.Parameters.RecordId.Caption" Value="Post-ID" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Ange affärsmöjlighetsdetaljer" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DecisionalColumnMetaPath.Value" Value="null" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Ange affärsmöjlighetsdetaljer" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Ange affärsmöjlighetsdetaljer" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Läs affärsmöjlighetsdata" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Möjlighetsfas har ändrats till Kvalificering" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Post-ID" />
+			<Item Name="BaseElements.TerminateEvent1.Caption" Value="Avsluta" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Starta presentationsprocess" />
+			<Item Name="Caption" Value="Kvalificering v7.8.0" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Bana 1" />
+			<Item Name="Parameters.OpenCallCustomerPage.Caption" Value="Öppna samtalskundsida omedelbart" />
+			<Item Name="Parameters.OpenCallCustomerPage.DisplayValue" Value="falskt" />
+		</Items>
+	</Group>
+</Resources>

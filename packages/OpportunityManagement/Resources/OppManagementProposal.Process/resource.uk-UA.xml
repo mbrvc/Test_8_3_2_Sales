@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ActivityUserTask1.Caption" Value="Підготувати матеріали для презентації комерційної пропозиції" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.InformationOnStep.Value" Value="Перевірте, що Ви підготували всі матеріали для презентації комерційної пропозиції: 1. Презентація. 2. Роздавальні матеріали. 3. Візитки. 4. Буклети." />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.DisplayValue" Value="Підготувати матеріали для презентації комерційної пропозиції" />
+			<Item Name="BaseElements.ActivityUserTask1.Parameters.Recommendation.Value" Value="Підготувати матеріали для презентації комерційної пропозиції" />
+			<Item Name="BaseElements.ActivityUserTask3.Caption" Value="Презентувати комерційну пропозицію" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.DisplayValue" Value="Презентувати комерційну пропозицію" />
+			<Item Name="BaseElements.ActivityUserTask3.Parameters.Recommendation.Value" Value="Презентувати комерційну пропозицію" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Скасовано, Виконано" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Виконана, Скасована" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Перенесена" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Змінено стадію" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Змінено стадія продажу" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Обговорити з керівником тактику ведення операції" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Обговорити з керівником тактику ведення операції" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Обговорити з керівником тактику ведення операції" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Читати дані продажу" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="Caption" Value="Презентація комерційної пропозиції" />
+			<Item Name="LaneSets.Proposal.Caption" Value="Презентація комерційної пропозиції" />
+			<Item Name="LaneSets.Proposal.Lanes.SalesManager.Caption" Value="Менеджер з продажу" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Поточний продаж" />
+			<Item Name="Parameters.MainContact.Caption" Value="Основний контакт" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Змінено стадію" />
+		</Items>
+	</Group>
+</Resources>

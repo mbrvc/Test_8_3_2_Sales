@@ -1,0 +1,16 @@
+﻿{
+  "SqlScript": {
+    "UId": "4db2505d-87db-4532-b3fa-039eb5406f20",
+    "Name": "AddOmniChatToSalesWorkplacesOracle",
+    "DBEngineType": 1,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1605258209000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "db84832a-1675-4aa4-9686-4ae3ec76681d",
+        "Name": "tsp_AddChatInWorkplaceOracle"
+      }
+    ]
+  }
+}

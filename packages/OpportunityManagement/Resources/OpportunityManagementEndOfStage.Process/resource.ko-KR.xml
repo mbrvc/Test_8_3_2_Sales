@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ko-KR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="공정별 스테이지 변경" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="종료 페이지 표시 안 함" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="&gt; 0" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="단계가 수동으로 변경됨" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Caption" Value="완료되지 않은 작업 읽기 수" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Parameters.AggregationColumnName.Value" Value="ID" />
+			<Item Name="BaseElements.ReadCountNotFinishedActivities.Parameters.OrderInfo.Value" Value="ID:0:0, 제목:1:1" />
+			<Item Name="BaseElements.ReadCurrentStage.Caption" Value="기회 단계 조회에서 데이터 읽기" />
+			<Item Name="BaseElements.ReadCurrentStage.Parameters.OrderInfo.Value" Value="ID:0:0, 이름:1:1" />
+			<Item Name="BaseElements.ReadNextStage.Caption" Value="다음 기회 단계의 조회 데이터 읽기" />
+			<Item Name="BaseElements.ReadNextStage.Parameters.OrderInfo.Value" Value="ID:0:0, 이름:1:1" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="기회 데이터 읽기" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Value" Value="제목:1:1,Id:0:0" />
+			<Item Name="BaseElements.SetNextStageByProcess.Caption" Value="다음 단계 기억" />
+			<Item Name="BaseElements.SetNextStageByUser.Caption" Value="다음 단계 기억" />
+			<Item Name="BaseElements.SetNextStageNumber.Caption" Value="다음 단계 값 계산" />
+			<Item Name="BaseElements.SetShowEndOfStagePage.Caption" Value="스테이지 종료 페이지 표시 안 함" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Caption" Value="단계 종료" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.CurrentStageId.Caption" Value="현재 단계" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.IsStageChangedByUser.Caption" Value="Stage changed by userStage changed by user사용자가 변경한 단계" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.NextStageId.Caption" Value="다음 단계" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.NextStageResult.Caption" Value="결과" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.OpportunityId.Caption" Value="기회" />
+			<Item Name="BaseElements.ShowEndOfStagePage.Parameters.Title.Value" Value="단계 종료" />
+			<Item Name="BaseElements.UpdateOpportunityStage.Caption" Value="기회 단계 변경" />
+			<Item Name="BaseElements.UpdateOpportunityStage.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingItem, Terrasoft.Core&quot;,&quot;SchemaUId&quot;:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,&quot;ColumnMetaPath&quot;:&quot;797ac352-4979-4d28-906f-82feb6dbc9dc&quot;,&quot;Value&quot;:{&quot;$type&quot;:&quot;Terrasoft.Core.Process.ProcessSchemaParameterValue, Terrasoft.Core&quot;,&quot;Source&quot;:3,&quot;ModifiedInSchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;Value&quot;:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{d26c5f94-b96a-4031-8d1a-d32b0b0bd489}].[Parameter:{f3923742-d7d7-43e1-8429-ef222561e1eb}]#]&quot;,&quot;DisplayValue&quot;:&quot;[#Stage end.Next stage#]&quot;,&quot;MetaPath&quot;:null,&quot;SchemaUId&quot;:&quot;00000000-0000-0000-0000-000000000000&quot;,&quot;SchemaManagerName&quot;:&quot;&quot;,&quot;DataValueTypeUId&quot;:&quot;b295071f-7ea9-4e62-8d1a-919bf3732ff2&quot;,&quot;ReferenceSchemaUId&quot;:&quot;ccf7d813-fc83-47ad-be61-8f3b3b98a54f&quot;,&quot;ResourceItemName&quot;:null}}]}" />
+			<Item Name="Caption" Value="단계 종료" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="풀 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="차선1" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="현재 기회" />
+			<Item Name="Parameters.CurrentStage.Caption" Value="현재 단계" />
+			<Item Name="Parameters.CurrentStage.DisplayValue" Value="[#기회 단계 룩업에서 데이터를 읽습니다.결과 컬렉션의 첫 번째 항목입니다.ID#]" />
+			<Item Name="Parameters.DontShowPageEndOfStage.Caption" Value="스테이지 종료 페이지 표시 안 함" />
+			<Item Name="Parameters.IsStageChangedByUser.Caption" Value="Stage changed by userStage changed by user사용자가 변경한 단계" />
+			<Item Name="Parameters.NextOpportunityStageNumber.Caption" Value="다음 단계 번호" />
+			<Item Name="Parameters.NextStage.Caption" Value="다음 단계" />
+			<Item Name="Parameters.Recommendation.Caption" Value="권고" />
+			<Item Name="Parameters.Recommendation.DisplayValue" Value="&quot;&quot;&quot;&quot; + [#기회 단계에서 데이터 읽기]의 모든 단계를 완료했습니다.결과 컬렉션의 첫 번째 항목입니다.이름 #] + &quot;\&quot;. 다음 작업 선택:&quot;" />
+			<Item Name="Parameters.Recommendation.Value" Value="&quot;&quot;&quot;의 모든 단계를 완료했습니다.&quot; + [#[IsOwnerSchema:false][IsSchema: false][요소: {456fe102-f895-4fd8-8351-a77859d709e}][매개 변수: {e11d0fd9-aca0-4ee9-b9cf-f8d97c1fc2ba}][엔티티 열: {736c30a7-c0ec-4fa9-b034-2552b319b633)]#] + &quot;&quot;. 다음 작업 선택:&quot;" />
+		</Items>
+	</Group>
+</Resources>

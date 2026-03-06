@@ -1,0 +1,63 @@
+﻿{
+  "Descriptor": {
+    "UId": "cef69d59-b91f-4185-a43d-d9caa3ad7982",
+    "Name": "QuickAddMenuItem_Opportunity",
+    "ModifiedOnUtc": "\/Date(1768390740000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "a526ee14-e5f7-4174-8f48-ad030d8862af",
+      "Name": "QuickAddMenuItem"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "055b00cf-3a59-407c-810c-4c4642774ef7",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SysModuleEdit",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "17031297-a36e-490d-b08f-9ae1088678dd",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      },
+      {
+        "ColumnUId": "2326f2b8-6c93-4b44-9760-d043a3b4a6fe",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+      },
+      {
+        "ColumnUId": "46eb4526-ff5c-4fe0-80d0-5c5fae89ecbc",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "ModuleUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "881e0a65-a92c-4a78-af62-796dc72312ba",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Position",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "b743c56b-8c92-4c20-8fc7-fa62299d16fe",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "QuickAddMenuSettings",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

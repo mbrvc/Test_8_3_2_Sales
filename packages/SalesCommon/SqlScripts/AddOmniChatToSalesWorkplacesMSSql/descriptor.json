@@ -1,0 +1,16 @@
+﻿{
+  "SqlScript": {
+    "UId": "a7085ca1-55e3-4117-bab9-7a9f071409e7",
+    "Name": "AddOmniChatToSalesWorkplacesMSSql",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1605258143000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "b5fa8bce-6294-4eb5-a1a9-e6d6b510f4f1",
+        "Name": "tsp_AddChatInWorkplaceMSSQL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="it-IT">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Pagina piano dei pagamenti" />
+			<Item Name="LocalizableStrings.AmountFactNegative.Value" Value="Il valore di &quot;Importo effettivo&quot; non può essere negativo" />
+			<Item Name="LocalizableStrings.AmountNegative.Value" Value="L'importo non può essere negativo" />
+			<Item Name="LocalizableStrings.AmountPlanNegative.Value" Value="Il valore di &quot;Importo atteso&quot; non può essere negativo" />
+			<Item Name="LocalizableStrings.AmountPlanTip.Value" Value="Attesa consegna o importo del pagamento. L'importo è calcolato in base all'ordine o ai prodotti aggiunti al passo del piano dei pagamenti" />
+			<Item Name="LocalizableStrings.ChangeInvoice.Value" Value="E' stata prodotta una fattura per il pagamento. Vuoi modificare i dati della fattura?" />
+			<Item Name="LocalizableStrings.ChangeInvoiceStatusWarning.Value" Value="Sei sicuro di voler annullare la fattura e scollegarla dal piano di fatturazione?" />
+			<Item Name="LocalizableStrings.Currency.Value" Value="Valuta" />
+			<Item Name="LocalizableStrings.CurrencyRate.Value" Value="Tasso di cambio" />
+			<Item Name="LocalizableStrings.DatePlanTip.Value" Value="Data di scadenza consegna e pagamento. La data è calcolata automaticamente sulla base del passo precedente e del numero di giorni di differimento. E' necessario inserire il valore manualmente quando si seleziona il tipo di differimento “Data fissa”" />
+			<Item Name="LocalizableStrings.DelayTypeTip.Value" Value="Tipo di differimento per calcolare la data di pagamento o di consegna. Il valore &quot;Data fissa&quot; viene utilizzato manualmente per la data pianificata e va sempre specificato per il primo record del dettaglio. I titpi di differimento &quot;Posticipa da data di scadenza&quot; e &quot;Posticipa da data effettiva&quot; vengono utilizzati per il calcolo automatico della data a partire dalla data pianificata o effettiva di pagamento o di consegna. Il campo [elemento precedente] è obbligatorio quando sono stati selezionati quei valori. Se il tipo di differimento &quot;Posticipa da data effettiva&quot; non contiene una data effettiva specificata dal passo precedente, la data viene calcolata utilizzando quella pianificata al passo precedente" />
+			<Item Name="LocalizableStrings.IncrementMaskSuffix.Value" Value="CodeMask" />
+			<Item Name="LocalizableStrings.IncrementNumberSuffix.Value" Value="LastNumber" />
+			<Item Name="LocalizableStrings.PercentageForPaymentsWithProductIsNotEditableHint.Value" Value="Il campo &quot;Percentuale, %&quot; non è editabile per pagamenti riferiti a prodotti" />
+			<Item Name="LocalizableStrings.PercentageForSupplyIsNotEditableHint.Value" Value="Il campo &quot;Percentuale, %&quot; non è editabile per la consegna" />
+			<Item Name="LocalizableStrings.PercentageTip.Value" Value="La percentuale di pagamento pianificata o la percentuale di evasione dell'ordine complessivo. Il campo si compila in automatico con la percentuale che non è distribuita tra consegna e pagamento per l'ordine corrente. I prodotti aggiunti durante la consegna o il pagamento sono inclusi nel calcolo" />
+			<Item Name="LocalizableStrings.PreviousElementTip.Value" Value="Pagamento precedente o data di consegna utilizzati per calcolare la data pianificata per il pagamento o la consegna attuali. Questo campo è necessario se il valore di  “Ritarda da data scadenza” o “Ritarda da data effettiva” è specificato nel campo [Tipo di ritardo]" />
+			<Item Name="LocalizableStrings.ProductTab.Value" Value="Prodotti" />
+		</Items>
+	</Group>
+</Resources>

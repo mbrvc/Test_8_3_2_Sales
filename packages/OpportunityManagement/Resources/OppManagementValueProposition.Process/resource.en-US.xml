@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Yes" />
+			<Item Name="BaseElements.ConditionalFlow4.Caption" Value="Canceled" />
+			<Item Name="BaseElements.ConditionalFlow5.Caption" Value="Canceled" />
+			<Item Name="BaseElements.ExclusiveGateway1.Caption" Value="Has the presentation been already scheduled?" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Stage modified" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Opportunity stage modified" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;966adef1-2485-49bf-b41d-20bf6187bd62&quot;,name:&quot;FilterEdit&quot;,items:[]}" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Parameters.RecordId.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.MakePresentation2.Caption" Value="Conduct presentation" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.ActivityCategory.DisplayValue" Value="Meeting" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Duration.DisplayValue" Value="2" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.DurationPeriod.DisplayValue" Value="Hours" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.OwnerId.DisplayValue" Value="[#Read opportunity data.First item of resulting collection.Owner#]" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.DisplayValue" Value="Conduct presentation" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.Recommendation.Value" Value="Conduct presentation" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.RemindBefore.DisplayValue" Value="5" />
+			<Item Name="BaseElements.MakePresentation2.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Update opportunity information with presentation results" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Account.DisplayValue" Value="[#Read opportunity data.First item in resulting collection.Account#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ActivityCategory.DisplayValue" Value="To do" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Contact.DisplayValue" Value="[#Primary contact#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Duration.DisplayValue" Value="30" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.DurationPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.DisplayValue" Value="1. Update contact list with participant details.&#xA;2. Specify decision makers and add them to the &quot;Contacts&quot;.&#xA;3. Fill out customer's budget.&#xA;4. Fill out information about competitors.&#xA;5. Specify customer's needs and opportunity tactics.&#xA;6. Fill out products on the &quot;Products&quot; tab." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Update contact list with participant details.&#xA;2. Specify decision makers and add them to the &quot;Contacts&quot;.&#xA;3. Fill out customer's budget.&#xA;4. Fill out information about competitors.&#xA;5. Specify customer's needs and opportunity tactics.&#xA;6. Fill out products on the &quot;Products&quot; tab." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Opportunity.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.PageSchemaId.DisplayValue" Value="df249c13-df7a-48d2-b128-85183c4a0e10" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Update opportunity information with presentation results" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Update opportunity information with presentation results" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordId.DisplayValue" Value="[#Current opportunity#]" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RemindBefore.DisplayValue" Value="5" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="true" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.StartInPeriod.DisplayValue" Value="minutes" />
+			<Item Name="BaseElements.PresentationStateChanged.Caption" Value="Presentation status modified" />
+			<Item Name="BaseElements.PresentationStateChanged.EntityFilters.Value" Value="{_isFilter:false,uId:&quot;85320e2e-bc37-46ec-95eb-f010f67ab36f&quot;,name:&quot;FilterEdit&quot;,items:[]}" />
+			<Item Name="BaseElements.PresentationStateChanged.Parameters.RecordId.DisplayValue" Value="[#Presentation#]" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Read opportunity data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Value" Value="{_isFilter:false,uId:&quot;54ef1300-fea4-4e6d-8e69-ccdb5b33e95d&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;ae46fb87-c02c-4ae8-ad31-a923cdd994cf&quot;,uId:&quot;b72a79cc-30dc-41fb-9dbb-b4bba5f6d47e&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;ae0e45ca-c495-4fe7-a39d-3ab7278e1617&quot;,caption:&quot;Id&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Custom&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false},parameterValues:[{displayValue:&quot;&amp;quot;Current opportunity&amp;quot;&quot;,parameterValue:&quot;\&quot;f1f901bf-0e18-4fb0-b9f1-907736da45ae\&quot;&quot;},{displayValue:&quot;&amp;quot;Current opportunity&amp;quot;&quot;,parameterValue:&quot;\&quot;[IsOwnerSchema:false].[IsSchema:false].[Parameter:{f1f901bf-0e18-4fb0-b9f1-907736da45ae}]\&quot;&quot;}]}}]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Title:1:1,Id:0:0" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadPresentation.Caption" Value="Read presentation" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.DataSourceFilters.Value" Value="{_isFilter:false,uId:&quot;ad811578-c6c0-4103-ad09-977366fe6235&quot;,name:&quot;FilterEdit&quot;,items:[{_isFilter:true,_filterSchemaUId:&quot;c449d832-a4cc-4b01-b9d5-8a12c42a9f89&quot;,uId:&quot;e7d7c734-7c4e-49c7-a1ee-e436b79e80f9&quot;,leftExpression:{expressionType:&quot;SchemaColumn&quot;,metaPath:&quot;ae0e45ca-c495-4fe7-a39d-3ab7278e1617&quot;,caption:&quot;Id&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false}},comparisonType:&quot;Equal&quot;,rightExpression:{expressionType:&quot;Custom&quot;,dataValueType:{id:&quot;23018567-a13c-4320-8687-fd6f9e3699bd&quot;,name:&quot;Guid&quot;,isNumeric:false,editor:{controlTypeName:&quot;TextEdit&quot;,controlXType:&quot;textedit&quot;},useClientEncoding:false},parameterValues:[{displayValue:&quot;&amp;quot;Presentation&amp;quot;&quot;,parameterValue:&quot;\&quot;e7418c6f-8a38-4d3f-9d94-6abee91e1756\&quot;&quot;},{displayValue:&quot;&amp;quot;Presentation&amp;quot;&quot;,parameterValue:&quot;\&quot;[IsOwnerSchema:false].[IsSchema:false].[Parameter:{e7418c6f-8a38-4d3f-9d94-6abee91e1756}]\&quot;&quot;}]}}]}" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.FunctionType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.OrderInfo.Value" Value="Id:0:0" />
+			<Item Name="BaseElements.ReadPresentation.Parameters.ResultType.DisplayValue" Value="0" />
+			<Item Name="BaseElements.SequenceFlow7.Caption" Value="No" />
+			<Item Name="Caption" Value="Presentation" />
+			<Item Name="LaneSets.ValueProposition.Caption" Value="Presentation" />
+			<Item Name="LaneSets.ValueProposition.Lanes.SalesManager.Caption" Value="Sales representative" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Current opportunity" />
+			<Item Name="Parameters.MainContact.Caption" Value="Primary contact" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Stage modified" />
+			<Item Name="Parameters.Presentation.Caption" Value="Presentation" />
+		</Items>
+	</Group>
+</Resources>

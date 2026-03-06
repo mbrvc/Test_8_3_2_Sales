@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="tr-TR">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="Müşteriyi arayın: İlgi belirtin, sunum düzenleyin" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. Specify customer's needs and requirements.&#xA;2. Specify timeframe.&#xA;3. Specify customer's budget.&#xA;4. Specify date and time of presentation.&#xA;5. Specify presentation participants.&#xA;6. Specify opportunity source.&#xA;7. Specify competitors if any." />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="Müşteriyi arayın: İlgi belirtin, sunum düzenleyin" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="Müşteriyi arayın: İlgi belirtin, sunum düzenleyin" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="Müşteriyi arayın: İlgi belirtin, sunum düzenleyin" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. Specify customer's needs and requirements.&#xA;2. Specify timeframe.&#xA;3. Specify customer's budget.&#xA;4. Specify date and time of presentation.&#xA;5. Specify presentation participants.&#xA;6. Specify opportunity source.&#xA;7. Specify competitors if any." />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="Müşteriyi arayın: İlgi belirtin, sunum düzenleyin" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="Müşteriyi arayın: İlgi belirtin, sunum düzenleyin" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Kişi" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="Daha sonra ara, cevap yok" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="Daha sonra ara, cevap yok" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="Hesap" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Sahne değiştirildi" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="Fırsat aşaması değiştirildi" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="Kamu kaynaklarından müşteri bilgilerini toplayın" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. Karar vericilerinin ve şirket sahiplerinin listesini oluşturun.&#xA;2. Karar vericiler ve şirket sahipleri hakkında yararlı bilgiler bulun ve bunları &quot;Ekler&quot; sekmesine ekleyin.&#xA;3. Sosyal ağlarda karar vericilerin profillerini bulun.&#xA;4. Şirket geçmişi hakkında yararlı bilgiler bulun ve bunları &quot;Ekler&quot; sekmesine ekleyin." />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="Kamu kaynaklarından müşteri bilgilerini toplayın" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="Kamu kaynaklarından müşteri bilgilerini toplayın" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="Kamu kaynaklarından müşteri bilgilerini toplayın" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. Karar vericilerinin ve şirket sahiplerinin listesini oluşturun.&#xA;2. Karar vericiler ve şirket sahipleri hakkında yararlı bilgiler bulun ve bunları &quot;Ekler&quot; sekmesine ekleyin.&#xA;3. Sosyal ağlarda karar vericilerin profillerini bulun.&#xA;4. Şirket geçmişi hakkında yararlı bilgiler bulun ve bunları &quot;Ekler&quot; sekmesine ekleyin." />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="Kamu kaynaklarından müşteri bilgilerini toplayın" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="Kamu kaynaklarından müşteri bilgilerini toplayın" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Fırsat Verilerini Oku" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="İhtiyaç analizi" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="İhtiyaç analizi" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="Satış Temsilcis" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="Mevcut fırsat" />
+			<Item Name="Parameters.MainContact.Caption" Value="Birincil ilgili kişi" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="Sahne değiştirildi" />
+		</Items>
+	</Group>
+</Resources>

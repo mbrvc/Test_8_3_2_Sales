@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ja-JP">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.CallUserTask1.Caption" Value="顧客へ電話：関心を指定し、プレゼンテーションを準備" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.InformationOnStep.Value" Value="1. お客様のニーズと要件を指定します。 &#xA;2. 時間枠を指定します。 &#xA;3. お客様の予算を指定します。 &#xA;4. プレゼンテーションの日時を指定します。 #xA;5. プレゼンテーション参加者を指定します。 &#xA;6. 案件ソースを指定します。 &#xA;7. 競合他社がある場合は指定します。" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.DisplayValue" Value="顧客へ電話：関心を指定し、プレゼンテーションを準備" />
+			<Item Name="BaseElements.CallUserTask1.Parameters.Recommendation.Value" Value="顧客へ電話：関心を指定し、プレゼンテーションを準備" />
+			<Item Name="BaseElements.CallUserTask2.Caption" Value="顧客へ電話：関心を指定し、プレゼンテーションを準備" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.InformationOnStep.Value" Value="1. お客様のニーズと要件を指定します。 &#xA;2. 時間枠を指定します。 &#xA;3. お客様の予算を指定します。 &#xA;4. プレゼンテーションの日時を指定します。 #xA;5. プレゼンテーション参加者を指定します。 &#xA;6. 案件ソースを指定します。 &#xA;7. 競合他社がある場合は指定します。" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.DisplayValue" Value="顧客へ電話：関心を指定し、プレゼンテーションを準備" />
+			<Item Name="BaseElements.CallUserTask2.Parameters.Recommendation.Value" Value="顧客へ電話：関心を指定し、プレゼンテーションを準備" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="連絡先" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="後で電話、応答なし" />
+			<Item Name="BaseElements.ConditionalSequenceFlow2.Caption" Value="後で電話、応答なし" />
+			<Item Name="BaseElements.DefaultSequenceFlow1.Caption" Value="企業" />
+			<Item Name="BaseElements.DefaultSequenceFlow2.Caption" Value="DefaultSequenceFlow2" />
+			<Item Name="BaseElements.DefaultSequenceFlow3.Caption" Value="DefaultSequenceFlow3" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="ステージが変更されました" />
+			<Item Name="BaseElements.IntermediateCatchSignalEvent1.Caption" Value="変更された案件ステージ" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Caption" Value="パブリックソースから顧客情報を収集" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.InformationOnStep.Value" Value="1. 意思決定者と会社担当者のリストを作成する。&#xA;2. 意思決定者と会社担当者の役立つ情報を見つけ、それらを&quot;添付ファイル&quot;タブに添付する。&#xA;3. ソーシャル・ネットワークで意思決定者のプロフィールを見つける。&#xA;4. 会社沿革に関する役立つ情報を見つけ、&quot;添付ファイル&quot;タブに添付する。" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.DisplayValue" Value="パブリックソースから顧客情報を収集" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.Recommendation.Value" Value="パブリックソースから顧客情報を収集" />
+			<Item Name="BaseElements.OpenEditPageUserTask1.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Caption" Value="パブリックソースから顧客情報を収集" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.InformationOnStep.Value" Value="1. 意思決定者と会社担当者のリストを作成する。&#xA;2. 意思決定者と会社担当者の役立つ情報を見つけ、それらを&quot;添付ファイル&quot;タブに添付する。&#xA;3. ソーシャル・ネットワークで意思決定者のプロフィールを見つける。&#xA;4. 会社沿革に関する役立つ情報を見つけ、&quot;添付ファイル&quot;タブに添付する。" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.DisplayValue" Value="パブリックソースから顧客情報を収集" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.Recommendation.Value" Value="パブリックソースから顧客情報を収集" />
+			<Item Name="BaseElements.OpenEditPageUserTask2.Parameters.RecordColumnValues.Value" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.EntityColumnMappingCollection, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="案件データを読み込む" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Value" Value="Id:0:0,Title:1:1" />
+			<Item Name="BaseElements.SequenceFlow3.Caption" Value="SequenceFlow3" />
+			<Item Name="BaseElements.SequenceFlow9.Caption" Value="SequenceFlow9" />
+			<Item Name="Caption" Value="ニーズ分析" />
+			<Item Name="LaneSets.NeedAnalysis.Caption" Value="ニーズ分析" />
+			<Item Name="LaneSets.NeedAnalysis.Lanes.SalesManager.Caption" Value="営業担当者" />
+			<Item Name="Parameters.CurrentOpportunity.Caption" Value="現在の営業案件" />
+			<Item Name="Parameters.MainContact.Caption" Value="代表連絡先" />
+			<Item Name="Parameters.OpportunityStageChanged.Caption" Value="ステージが変更されました" />
+		</Items>
+	</Group>
+</Resources>

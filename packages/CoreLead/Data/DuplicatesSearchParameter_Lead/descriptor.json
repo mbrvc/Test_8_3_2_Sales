@@ -1,0 +1,49 @@
+﻿{
+  "Descriptor": {
+    "UId": "819867e3-7417-4834-b9b4-647763d36f3f",
+    "Name": "DuplicatesSearchParameter_Lead",
+    "ModifiedOnUtc": "\/Date(1547213321000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "01bff6c2-1ae4-4430-ba9f-1f77bade9c3a",
+      "Name": "DuplicatesSearchParameter"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "1c6bfa4f-0ac6-4408-b832-ea48841f7989",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SearchTime",
+        "DataTypeValueUId": "04cc757b-8f06-482c-8a1a-0c0e171d2410"
+      },
+      {
+        "ColumnUId": "9e03ae6d-244b-4439-98cc-01c71eb220a0",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SchemaToSearchName",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": true,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "f304f0b5-31de-4d89-b3bc-e7b617e264eb",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "SchemaToSearch",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "f9f0e6eb-dd6e-4894-af0e-f6654c51fbb0",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Days",
+        "DataTypeValueUId": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+      }
+    ]
+  }
+}

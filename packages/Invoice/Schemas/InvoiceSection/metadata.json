@@ -1,0 +1,68 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ClientUnitSchemaManager",
+      "UId": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+      "A2": "InvoiceSection",
+      "A5": "b85710ff-ea7b-435e-8c26-df40c9e1a6fd",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "09c037d6-b8bb-46d1-b914-1b24430cd0f7",
+          "A2": "PeriodFilterCaption",
+          "A3": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A4": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A5": "882789d0-ef92-47ff-aba1-d08210221ec0"
+        },
+        {
+          "UId": "7f786948-b31d-4f72-aa3a-d59ad3de9333",
+          "A2": "OwnerFilterCaption",
+          "A3": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A4": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A5": "882789d0-ef92-47ff-aba1-d08210221ec0"
+        },
+        {
+          "UId": "c1a3a8fb-cf70-4110-9604-41b345ab20ad",
+          "A2": "PrintButtonCaption",
+          "A3": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A4": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A5": "5af8fc1f-99e6-4265-b65c-5e9401c4c7dd"
+        }
+      ],
+      "B3": [],
+      "B6": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD4": 3,
+      "HD6": "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.MODULE_VIEW_MODEL_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});",
+      "HD5": [
+        {
+          "UId": "72d71754-60ed-4687-862a-b1d232717d22",
+          "A2": "Invoice",
+          "A3": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A4": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "HW1": "bfb313dd-bb55-4e1b-8e42-3d346e0da7c5",
+          "HW2": "EntitySchemaManager"
+        },
+        {
+          "UId": "a731591e-eb3c-4029-80e8-254cf0b0448c",
+          "A2": "VisaHelper",
+          "A3": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A4": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "HW1": "16093739-da67-4b8b-913e-9775a118c5a0",
+          "HW2": "ClientUnitSchemaManager"
+        }
+      ],
+      "HD7": [],
+      "HD8": [
+        {
+          "UId": "dcae3726-f33d-4878-b127-20e185a0d1e1",
+          "A2": "PrintButtonImage",
+          "A3": "2a741c21-e266-4a68-95bb-411f34adc6d8",
+          "A4": "2a741c21-e266-4a68-95bb-411f34adc6d8"
+        }
+      ],
+      "HD11": [],
+      "HD9": "null"
+    }
+  }
+}

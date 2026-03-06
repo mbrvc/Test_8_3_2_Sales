@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="vi-VN">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddVisa.Caption" Value="Phê duyệt mới" />
+			<Item Name="BaseElements.AddVisa.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.AddVisa.Parameters.EntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.AddVisa.Parameters.FilterEntitySchemaId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordAddMode.Caption" Value="Chế độ thêm bản ghi" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordDefValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.AddVisa.Parameters.RecordId.Caption" Value="Id bản ghi đã được tạo" />
+			<Item Name="BaseElements.AlreadyExistsVisaEndProcess.Caption" Value="Chấp thuận được cấp" />
+			<Item Name="BaseElements.CancelPreviousVisas.Caption" Value="Hủy bỏ tất cả những chấp thuận trước" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.DataSourceFilters.Caption" Value="Bộ lọc nguồn dữ liệu" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.EntitySchemaUId.Caption" Value="Đối tượng" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.IsMatchConditions.Caption" Value="Nếu đối tượng đạt các điều kiện sau" />
+			<Item Name="BaseElements.CancelPreviousVisas.Parameters.RecordColumnValues.Caption" Value="Cài đặt giá trị cột" />
+			<Item Name="BaseElements.ConditionalFlow1.Caption" Value="Đã tìm thấy chấp thuận được cấp phép" />
+			<Item Name="BaseElements.ConditionalFlow2.Caption" Value="Các tham số chưa được nhận" />
+			<Item Name="BaseElements.ConditionalFlow3.Caption" Value="Xem xét chấp thuận trước" />
+			<Item Name="BaseElements.ErrorEndProcess.Caption" Value="Lỗi" />
+			<Item Name="BaseElements.FindPositiveVisa.Caption" Value="Tìm chấp thuận tích cực" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.AggregationColumnName.Caption" Value="Tên của cột hàm kết hợp" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.CanReadUncommitedData.Caption" Value="Đọc dữ liệu chưa được cam kết" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ConsiderTimeInFilter.Caption" Value="Xem xét thời gian trong bộ lọc" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.DataSourceFilters.Caption" Value="Nguồn dữ liệu của các bộ lọc" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.EntityColumnMetaPathes.Caption" Value="Cột để đọc" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.FunctionType.Caption" Value="Kết hợp kiểu hàm" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.IgnoreDisplayValues.Caption" Value="Không đọc các giá trị được hiển thị của cột lookup" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.NumberOfRecords.Caption" Value="Số lượng các bản ghi để đọc" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.OrderInfo.Caption" Value="Thứ tự cột" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ReadSomeTopRecords.Caption" Value="Đọc trước tiên" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCompositeObjectList.Caption" Value="Tập hợp của các bản ghi" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultCount.Caption" Value="Số lượng bản ghi" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultDateTimeFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntity.Caption" Value="Mục đầu tiên của tập hợp cho kết quả" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultEntityCollection.Caption" Value="Đang cho kết quả tập hợp" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultFloatFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultIntegerFunction.Caption" Value="Kết quả hàm" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultRowsCount.Caption" Value="Số lượng các bản ghi đã đọc" />
+			<Item Name="BaseElements.FindPositiveVisa.Parameters.ResultType.Caption" Value="Kiểu kết quả" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Xác định kết quả" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Xác định kết quả" />
+			<Item Name="BaseElements.FormulaTask3.Caption" Value="Xác định kết quả" />
+			<Item Name="BaseElements.FormulaTask4.Caption" Value="Xác định kết quả" />
+			<Item Name="BaseElements.FormulaTask5.Caption" Value="Xác định kết quả" />
+			<Item Name="BaseElements.StartProcess.Caption" Value="Khởi đầu quy trình" />
+			<Item Name="BaseElements.VisaApprovedEndProcess.Caption" Value="Chấp thuận được cấp" />
+			<Item Name="BaseElements.VisaApprovedEvent.Caption" Value="Chấp thuận được cấp" />
+			<Item Name="BaseElements.VisaApprovedEvent.Parameters.RecordId.Caption" Value="Id bản ghi" />
+			<Item Name="BaseElements.VisaCanceledEndProcess.Caption" Value="Chấp thuận đã bị hủy" />
+			<Item Name="BaseElements.VisaCanceledEvent.Caption" Value="Chấp thuận đã bị hủy" />
+			<Item Name="BaseElements.VisaCanceledEvent.Parameters.RecordId.Caption" Value="Id bản ghi" />
+			<Item Name="BaseElements.VisaRejectedEndProcess.Caption" Value="Phê duyệt bị từ chối" />
+			<Item Name="BaseElements.VisaRejectedEvent.Caption" Value="Phê duyệt bị từ chối" />
+			<Item Name="BaseElements.VisaRejectedEvent.Parameters.RecordId.Caption" Value="Id bản ghi" />
+			<Item Name="Caption" Value="Lấy chấp thuận hóa đơn" />
+			<Item Name="LaneSets.InvoiceVisa.Caption" Value="Lấy chấp thuận hóa đơn" />
+			<Item Name="LaneSets.InvoiceVisa.Lanes.BPMonline.Caption" Value="Creatio" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#[PropertyValue:Caption]#]" />
+			<Item Name="Parameters.Invoice.Caption" Value="Hóa đơn" />
+			<Item Name="Parameters.IsAllowedToDelegate.Caption" Value="Cho phép ủy quyền" />
+			<Item Name="Parameters.IsPreviousVisaCounts.Caption" Value="Xem xét chấp thuận trước" />
+			<Item Name="Parameters.VisaObjective.Caption" Value="Mục đích phê duyệt" />
+			<Item Name="Parameters.VisaOwner.Caption" Value="Người phê duyệt" />
+			<Item Name="Parameters.VisaResult.Caption" Value="Kết quả" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,16 @@
+﻿{
+  "SqlScript": {
+    "UId": "f92e14d5-4481-4102-b57f-a439f426f8e9",
+    "Name": "Lead_TRLeadSearchNumberIUMSSQL",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1445248551000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": [
+      {
+        "UId": "487581fb-db39-48a5-b694-80e9eb370759",
+        "Name": "fn_GetPhoneNumberSearchFormMSSql"
+      }
+    ]
+  }
+}

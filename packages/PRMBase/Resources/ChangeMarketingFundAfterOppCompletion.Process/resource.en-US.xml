@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.AddCashflow.Caption" Value="Add cashflow" />
+			<Item Name="BaseElements.AddCashflow.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.AddCashflow.Parameters.EntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddCashflow.Parameters.FilterEntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordAddMode.Caption" Value="Record adding mode" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordDefValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordDefValues.DisplayValue" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.LocalizableParameterValuesList, Terrasoft.Core&quot;,&quot;$values&quot;:[]}" />
+			<Item Name="BaseElements.AddCashflow.Parameters.RecordId.Caption" Value="Created record Id" />
+			<Item Name="BaseElements.AddOperationReadFeature.Caption" Value="Read feature for add operation" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.AddOperationReadFeature.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ConditionalSequenceFlow10.Caption" Value="New cashflow should be added" />
+			<Item Name="BaseElements.ConditionalSequenceFlow5.Caption" Value="Synchronization feature enabled" />
+			<Item Name="BaseElements.ConditionalSequenceFlow6.Caption" Value="Synchronization feature enabled" />
+			<Item Name="BaseElements.DeleteCashflow.Caption" Value="Delete connected cashflow" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.DataSourceFilters.DisplayValue" Value="{&quot;className&quot;:&quot;Terrasoft.FilterGroup&quot;,&quot;serializedFilterEditData&quot;:&quot;{\&quot;className\&quot;:\&quot;Terrasoft.FilterGroup\&quot;,\&quot;items\&quot;:{\&quot;fffcc8e8-315b-4a8c-ab6d-8c6e07dee68e\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.CompareFilter\&quot;,\&quot;filterType\&quot;:1,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ColumnExpression\&quot;,\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;RecordId\&quot;},\&quot;isAggregative\&quot;:false,\&quot;key\&quot;:\&quot;fffcc8e8-315b-4a8c-ab6d-8c6e07dee68e\&quot;,\&quot;dataValueType\&quot;:0,\&quot;leftExpressionCaption\&quot;:\&quot;Record identifier\&quot;,\&quot;rightExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ParameterExpression\&quot;,\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.Parameter\&quot;,\&quot;dataValueType\&quot;:26,\&quot;value\&quot;:{\&quot;value\&quot;:\&quot;[IsOwnerSchema:false].[IsSchema:false].[Element:{6b965f46-5535-4a60-8f78-6609aebe78ce}].[Parameter:{cf35ff9c-669e-4abf-8622-901191627a51}]\&quot;,\&quot;displayValue\&quot;:\&quot;Opportunity deleted.Unique identifier of record\&quot;}}}}},\&quot;logicalOperation\&quot;:0,\&quot;isEnabled\&quot;:true,\&quot;filterType\&quot;:6,\&quot;rootSchemaName\&quot;:\&quot;PRMTransaction\&quot;,\&quot;key\&quot;:\&quot;\&quot;}&quot;,&quot;dataSourceFilters&quot;:&quot;{\&quot;items\&quot;:{\&quot;fffcc8e8-315b-4a8c-ab6d-8c6e07dee68e\&quot;:{\&quot;filterType\&quot;:1,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;RecordId\&quot;},\&quot;rightExpression\&quot;:{\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;dataValueType\&quot;:26,\&quot;value\&quot;:{\&quot;value\&quot;:\&quot;[IsOwnerSchema:false].[IsSchema:false].[Element:{6b965f46-5535-4a60-8f78-6609aebe78ce}].[Parameter:{cf35ff9c-669e-4abf-8622-901191627a51}]\&quot;}}}}},\&quot;logicalOperation\&quot;:0,\&quot;isEnabled\&quot;:true,\&quot;filterType\&quot;:6,\&quot;rootSchemaName\&quot;:\&quot;PRMTransaction\&quot;}&quot;}" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.EntitySchemaId.DisplayValue" Value="3fd4e44d-f373-4dea-8263-6bcfb3f64d26" />
+			<Item Name="BaseElements.DeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Object must meet the following conditions" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Caption" Value="Read feature for delete operation" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.DeleteOperationReadFeature.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Caption" Value="Delete cashflow" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.DataSourceFilters.DisplayValue" Value="{&quot;className&quot;:&quot;Terrasoft.FilterGroup&quot;,&quot;serializedFilterEditData&quot;:&quot;{\&quot;className\&quot;:\&quot;Terrasoft.FilterGroup\&quot;,\&quot;items\&quot;:{\&quot;9e533ad5-d82a-4202-802e-ed6919b24641\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.CompareFilter\&quot;,\&quot;filterType\&quot;:1,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ColumnExpression\&quot;,\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;EntityId\&quot;},\&quot;isAggregative\&quot;:false,\&quot;key\&quot;:\&quot;9e533ad5-d82a-4202-802e-ed6919b24641\&quot;,\&quot;dataValueType\&quot;:0,\&quot;leftExpressionCaption\&quot;:\&quot;Entity identifier\&quot;,\&quot;rightExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ParameterExpression\&quot;,\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.Parameter\&quot;,\&quot;dataValueType\&quot;:26,\&quot;value\&quot;:{\&quot;value\&quot;:\&quot;[IsOwnerSchema:false].[IsSchema:false].[Parameter:{36d93761-4ba6-4eff-932f-eb7d6d5f1517}]\&quot;,\&quot;displayValue\&quot;:\&quot;Opportunity schema UId\&quot;}}}},\&quot;af7deed0-6b7c-4b00-b329-fdbd3a95f3d4\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.CompareFilter\&quot;,\&quot;filterType\&quot;:1,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ColumnExpression\&quot;,\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;RecordId\&quot;},\&quot;isAggregative\&quot;:false,\&quot;key\&quot;:\&quot;af7deed0-6b7c-4b00-b329-fdbd3a95f3d4\&quot;,\&quot;dataValueType\&quot;:0,\&quot;leftExpressionCaption\&quot;:\&quot;Record identifier\&quot;,\&quot;rightExpression\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.ParameterExpression\&quot;,\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;className\&quot;:\&quot;Terrasoft.Parameter\&quot;,\&quot;dataValueType\&quot;:26,\&quot;value\&quot;:{\&quot;value\&quot;:\&quot;[IsOwnerSchema:false].[IsSchema:false].[Element:{f0c44674-27d3-4a59-a2df-cbe2013c6d41}].[Parameter:{8a8ec45a-7849-4050-968f-c30964db3f42}]\&quot;,\&quot;displayValue\&quot;:\&quot;Opportunity edited.Unique identifier of record\&quot;}}}}},\&quot;logicalOperation\&quot;:0,\&quot;isEnabled\&quot;:true,\&quot;filterType\&quot;:6,\&quot;rootSchemaName\&quot;:\&quot;PRMTransaction\&quot;,\&quot;key\&quot;:\&quot;\&quot;}&quot;,&quot;dataSourceFilters&quot;:&quot;{\&quot;items\&quot;:{\&quot;9e533ad5-d82a-4202-802e-ed6919b24641\&quot;:{\&quot;filterType\&quot;:1,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;EntityId\&quot;},\&quot;rightExpression\&quot;:{\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;dataValueType\&quot;:26,\&quot;value\&quot;:{\&quot;value\&quot;:\&quot;[IsOwnerSchema:false].[IsSchema:false].[Parameter:{36d93761-4ba6-4eff-932f-eb7d6d5f1517}]\&quot;}}}},\&quot;af7deed0-6b7c-4b00-b329-fdbd3a95f3d4\&quot;:{\&quot;filterType\&quot;:1,\&quot;comparisonType\&quot;:3,\&quot;isEnabled\&quot;:true,\&quot;trimDateTimeParameterToDate\&quot;:false,\&quot;leftExpression\&quot;:{\&quot;expressionType\&quot;:0,\&quot;columnPath\&quot;:\&quot;RecordId\&quot;},\&quot;rightExpression\&quot;:{\&quot;expressionType\&quot;:2,\&quot;parameter\&quot;:{\&quot;dataValueType\&quot;:26,\&quot;value\&quot;:{\&quot;value\&quot;:\&quot;[IsOwnerSchema:false].[IsSchema:false].[Element:{f0c44674-27d3-4a59-a2df-cbe2013c6d41}].[Parameter:{8a8ec45a-7849-4050-968f-c30964db3f42}]\&quot;}}}}},\&quot;logicalOperation\&quot;:0,\&quot;isEnabled\&quot;:true,\&quot;filterType\&quot;:6,\&quot;rootSchemaName\&quot;:\&quot;PRMTransaction\&quot;}&quot;}" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.EntitySchemaId.Caption" Value="Object" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.EntitySchemaId.DisplayValue" Value="3fd4e44d-f373-4dea-8263-6bcfb3f64d26" />
+			<Item Name="BaseElements.EditOppDeleteCashflow.Parameters.IsMatchConditions.Caption" Value="Object must meet the following conditions" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Set opportunity identifier" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Set opportunity identifier" />
+			<Item Name="BaseElements.OppAdded.Caption" Value="Opportunity added" />
+			<Item Name="BaseElements.OppAdded.Parameters.RecordId.Caption" Value="Unique identifier of record" />
+			<Item Name="BaseElements.OppDeleted.Caption" Value="Opportunity deleted" />
+			<Item Name="BaseElements.OppDeleted.Parameters.RecordId.Caption" Value="Unique identifier of record" />
+			<Item Name="BaseElements.OppEdited.Caption" Value="Opportunity edited" />
+			<Item Name="BaseElements.OppEdited.Parameters.RecordId.Caption" Value="Unique identifier of record" />
+			<Item Name="BaseElements.ReadMarketingFund.Caption" Value="Read marketing fund data" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadMarketingFund.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadOpportunity.Caption" Value="Read opportunity" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadOpportunity.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadPartnership.Caption" Value="Read partnership" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadPartnership.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Caption" Value="Read partnership marketing parameter" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.CanReadUncommitedData.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ConsiderTimeInFilter.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultDateTimeFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultFloatFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultIntegerFunction.Caption" Value="Function result" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadPartnershipMarketingParam.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="Caption" Value="Change marketing fund after opportunity completion" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Process instance caption" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Process name#]" />
+			<Item Name="Parameters.DebitTransactionType.Caption" Value="Debit transaction type" />
+			<Item Name="Parameters.DebitTransactionType.DisplayValue" Value="new Guid(&quot;BC975A02-CFFE-4DC6-A136-DDD0219C711A&quot;)" />
+			<Item Name="Parameters.OpportunityId.Caption" Value="Opportunity identifier" />
+			<Item Name="Parameters.OpportunityUid.Caption" Value="Opportunity schema UId" />
+			<Item Name="Parameters.OpportunityUid.DisplayValue" Value="new Guid(&quot;AE46FB87-C02C-4AE8-AD31-A923CDD994CF&quot;)" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,1 @@
+(self.webpackChunkapp_studio_enterprise_confidence_level_widget=self.webpackChunkapp_studio_enterprise_confidence_level_widget||[]).push([[8344,5963],{78344:(c,s,e)=>{e.r(s),e.d(s,{coerceObservable:()=>_});var r=e(62278);function _(n){return(0,r.isObservable)(n)?n:(0,r.of)(n)}}}]);

@@ -1,0 +1,22 @@
+﻿{
+  "Descriptor": {
+    "UId": "1da54b45-dc3f-448e-9444-a8c700733642",
+    "PackageVersion": "7.8.0",
+    "Name": "ProductCatalogueInInvoice",
+    "ModifiedOnUtc": "\/Date(1749651260000)\/",
+    "Maintainer": "Creatio",
+    "DependsOn": [
+      {
+        "UId": "34fc940a-4edc-df89-ae19-ecabba4315c7",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtProductCatalogueInInvoice",
+        "Type": 1
+      },
+      {
+        "UId": "e7a2c20a-9591-484e-bf77-5953f2dc592e",
+        "PackageVersion": "7.8.0",
+        "Name": "Invoice"
+      }
+    ]
+  }
+}
